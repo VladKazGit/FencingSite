@@ -225,58 +225,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 <body class="bg-light-surface text-light-on-surface font-classical-body antialiased">
   <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
     <!-- Top Horizontal Navigation Bar -->
-    <nav aria-label="Основная навигация" class="sticky top-0 z-30 bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant/60">
-      <div class="max-w-7xl w-full mx-auto px-gutter-lg py-3 flex flex-wrap lg:flex-nowrap items-center justify-between gap-3">
-        <!-- Brand Mark -->
-        <a href="student-dashboard.html" class="flex items-center gap-2.5 shrink-0 whitespace-nowrap">
-          <span class="w-8 h-8 chamfer-sm bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
-            <span class="material-symbols-outlined text-title-md" aria-hidden="true">swords</span>
-          </span>
-          <span data-design-text-token="title-md" class="font-classical-display text-title-md text-light-on-surface leading-tight">Кристина Коршунова</span>
-        </a>
-
-        <!-- Primary Navigation Links -->
-        <div class="flex flex-wrap items-center gap-1">
-          <a href="student-dashboard.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg transition-colors whitespace-nowrap">
-            <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
-            <span data-design-text-token="label-lg">Обучение</span>
-          </a>
-          <a href="video-catalog.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg transition-colors whitespace-nowrap">
-            <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
-            <span data-design-text-token="label-lg">Видеоуроки</span>
-          </a>
-          <a href="topic-quiz-exercises.html" class="flex items-center gap-1.5 px-3.5 py-1.5 notched-btn-primary font-label text-label-lg transition-colors whitespace-nowrap">
-            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">assignment_turned_in</span>
-            <span data-design-text-token="label-lg">Задания и тесты</span>
-          </a>
-          <a href="mentor-messages.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg transition-colors whitespace-nowrap">
-            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
-            <span data-design-text-token="label-lg">Наставник</span>
-            <!-- COMPONENT: badge-numeric -->
-            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 chamfer-sm bg-light-secondary text-light-on-secondary font-mono tabular-nums">
-              <span data-design-text-token="label-sm" class="text-label-sm">2</span>
-            </span>
-          </a>
-          <a href="user-profile.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg transition-colors whitespace-nowrap">
-            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
-            <span data-design-text-token="label-lg">Профиль</span>
-          </a>
-        </div>
-
-        <!-- Right Utility Cluster -->
-        <div class="flex items-center gap-2 shrink-0">
-          <a href="registration-onboarding.html" class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline text-label-md font-label transition-colors whitespace-nowrap">
-            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">explore</span>
-            <span data-design-text-token="label-md">Гид</span>
-          </a>
-
-          <a href="user-profile.html" data-component-id="avatar-editable" data-component-type="avatar" data-component-variant="editable" aria-label="Профиль ученика" class="flex items-center gap-2 pl-1 pr-3 py-1 notched-btn-outline transition-colors whitespace-nowrap">
-            <img src="img/topic-quiz-exercises/image_1.png" alt="Артём Волков" class="w-7 h-7 object-cover chamfer-sm border border-light-primary/40">
-            <span data-design-text-token="title-sm" class="hidden sm:inline font-classical-body text-title-sm text-light-on-surface">Артём Волков</span>
-          </a>
-        </div>
-      </div>
-    </nav>
+    <header data-site-header class="sticky top-0 z-40 bg-[#FFFCF6]/95 backdrop-blur-sm border-b border-[#806653]/50"><div class="max-w-7xl mx-auto px-6 lg:px-10 py-3 flex flex-wrap items-center justify-between gap-4"><a href="home-landing.html" class="flex items-center gap-3 no-underline shrink-0"><span class="w-10 h-10 bg-[#8F293C] text-[#FFFCF6] flex items-center justify-center rounded-md"><span class="material-symbols-outlined text-xl" aria-hidden="true">swords</span></span><span class="flex flex-col"><span class="text-lg font-bold uppercase tracking-[0.1em] text-[#29221F] leading-tight" style="font-family:'Cormorant Garamond',serif">Кристина Коршунова</span><span class="text-xs italic text-[#5E493A]" style="font-family:'PT Serif',serif">Историческое фехтование</span></span></a><nav aria-label="Навигация по сервису" class="hidden md:flex items-center gap-6 text-xs font-semibold uppercase tracking-[0.1em]" style="font-family:'Cormorant Garamond',serif"><a href="topics-hub.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Темы</a><a href="video-catalog.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Уроки</a><a href="topic-quiz-exercises.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Тесты</a><a href="tips-hub.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Советы</a><a href="mentor-messages.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Наставник</a></nav><div class="flex items-center gap-3 shrink-0"><a href="student-dashboard.html" class="px-4 py-2 border border-[#8F293C] text-[#8F293C] text-xs font-bold uppercase tracking-[0.1em] no-underline">Личный кабинет</a><a href="user-profile.html" aria-label="Профиль" class="w-9 h-9 rounded-full bg-[#F4EDE0] border border-[#806653]/50 flex items-center justify-center text-[#29221F] no-underline"><span class="material-symbols-outlined text-xl" aria-hidden="true">person</span></a></div></div></header>
 
     <!-- Main Detail Content -->
     <div class="flex-1 min-w-0 flex flex-col">

@@ -225,37 +225,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
     <!-- Top Classical Navigation -->
-    <header class="sticky top-0 z-30 bg-light-surface-container-lowest/95 border-b border-light-outline-variant/60">
-      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-3.5 flex flex-wrap items-center justify-between gap-4">
-        <a href="home-landing.html" class="flex items-center gap-3 shrink-0">
-          <span class="w-10 h-10 chamfer-sm bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
-            <span class="material-symbols-outlined text-xl" aria-hidden="true">swords</span>
-          </span>
-          <div class="flex flex-col">
-            <span class="font-classical-display text-lg font-bold uppercase tracking-[0.1em] text-light-on-surface leading-tight">Кристина Коршунова</span>
-            <span class="font-classical-body italic text-xs text-light-on-surface-variant">Историческое фехтование</span>
-          </div>
-        </a>
-
-        <nav aria-label="Навигация по сервису" class="hidden md:flex items-center gap-6 font-classical-display text-xs font-semibold uppercase tracking-[0.1em]">
-          <a href="topics-hub.html" class="text-light-on-surface-variant hover:text-light-primary transition-colors">Темы</a>
-          <a href="video-catalog.html" class="text-light-on-surface-variant hover:text-light-primary transition-colors">Уроки</a>
-          <a href="topic-quiz-exercises.html" class="text-light-on-surface-variant hover:text-light-primary transition-colors">Тесты</a>
-          <a href="tips-hub.html" class="text-light-on-surface-variant hover:text-light-primary transition-colors">Советы</a>
-          <a href="mentor-messages.html" class="text-light-on-surface-variant hover:text-light-primary transition-colors">Наставник</a>
-        </nav>
-
-        <div class="flex items-center gap-2.5 shrink-0">
-          <a href="home-landing.html" class="notched-btn-outline px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
-            ← На главную
-          </a>
-          <a href="lesson-store-select.html" class="notched-btn-primary inline-flex items-center gap-1.5 px-5 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
-            <span>Выбрать доступ</span>
-            <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
-          </a>
-        </div>
-      </div>
-    </header>
+    <header data-site-header class="sticky top-0 z-40 bg-[#FFFCF6]/95 backdrop-blur-sm border-b border-[#806653]/50"><div class="max-w-7xl mx-auto px-6 lg:px-10 py-3 flex flex-wrap items-center justify-between gap-4"><a href="home-landing.html" class="flex items-center gap-3 no-underline shrink-0"><span class="w-10 h-10 bg-[#8F293C] text-[#FFFCF6] flex items-center justify-center rounded-md"><span class="material-symbols-outlined text-xl" aria-hidden="true">swords</span></span><span class="flex flex-col"><span class="text-lg font-bold uppercase tracking-[0.1em] text-[#29221F] leading-tight" style="font-family:'Cormorant Garamond',serif">Кристина Коршунова</span><span class="text-xs italic text-[#5E493A]" style="font-family:'PT Serif',serif">Историческое фехтование</span></span></a><nav aria-label="Навигация по сервису" class="hidden md:flex items-center gap-6 text-xs font-semibold uppercase tracking-[0.1em]" style="font-family:'Cormorant Garamond',serif"><a href="topics-hub.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Темы</a><a href="video-catalog.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Уроки</a><a href="topic-quiz-exercises.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Тесты</a><a href="tips-hub.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Советы</a><a href="mentor-messages.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Наставник</a></nav><div class="flex items-center gap-3 shrink-0"><a href="student-dashboard.html" class="px-4 py-2 border border-[#8F293C] text-[#8F293C] text-xs font-bold uppercase tracking-[0.1em] no-underline">Личный кабинет</a><a href="user-profile.html" aria-label="Профиль" class="w-9 h-9 rounded-full bg-[#F4EDE0] border border-[#806653]/50 flex items-center justify-center text-[#29221F] no-underline"><span class="material-symbols-outlined text-xl" aria-hidden="true">person</span></a></div></div></header>
 
     <main class="flex-1">
       <!-- Page Header & Filters -->
