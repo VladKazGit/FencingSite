@@ -230,77 +230,557 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </style>
 <style id="centered-layout">body > div { max-width: 1440px; margin-left: auto; margin-right: auto; }</style></head>
 <body class="bg-[#FFF9EE] text-[#29221F] font-classical-body antialiased">
-<header data-site-header class="sticky top-0 z-40 bg-[#FFFCF6]/95 backdrop-blur-sm border-b border-[#806653]/50"><div class="max-w-7xl mx-auto px-6 lg:px-10 py-3 flex flex-wrap items-center justify-between gap-4"><a href="home-landing.html" class="flex items-center gap-3 no-underline shrink-0"><span class="w-10 h-10 bg-[#8F293C] text-[#FFFCF6] flex items-center justify-center rounded-md"><span class="material-symbols-outlined text-xl" aria-hidden="true">swords</span></span><span class="flex flex-col"><span class="text-lg font-bold uppercase tracking-[0.1em] text-[#29221F] leading-tight" style="font-family:'Cormorant Garamond',serif">Кристина Коршунова</span><span class="text-xs italic text-[#5E493A]" style="font-family:'PT Serif',serif">Онлайн-школа фехтования</span></span></a><nav aria-label="Навигация по сервису" class="hidden md:flex items-center gap-6 text-xs font-semibold uppercase tracking-[0.1em]" style="font-family:'Cormorant Garamond',serif"><a href="topics-hub.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Темы</a><a href="video-catalog.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Уроки</a><a href="topic-quiz-exercises.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Тесты</a><a href="tips-hub.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Советы</a><a href="mentor-messages.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Наставник</a></nav><div class="flex items-center gap-3 shrink-0"><a href="student-dashboard.html" class="px-4 py-2 border border-[#8F293C] text-[#8F293C] text-xs font-bold uppercase tracking-[0.1em] no-underline">Личный кабинет</a><a href="user-profile.html" aria-label="Профиль" class="w-9 h-9 rounded-full bg-[#F4EDE0] border border-[#806653]/50 flex items-center justify-center text-[#29221F] no-underline"><span class="material-symbols-outlined text-xl" aria-hidden="true">person</span></a></div></div></header>
-<main class="max-w-7xl mx-auto px-6 lg:px-10">
-<section class="grid lg:grid-cols-2 gap-12 items-center py-14">
-  <div>
-    <p class="text-[11px] tracking-[0.25em] uppercase text-[#8F293C]" style="font-family:'Cormorant Garamond',serif">Онлайн-школа фехтования Кристина Коршунова</p>
-    <div class="mt-2"><div class="flex items-center gap-3 text-[#8F293C]/70"><span class="h-px w-10 bg-[#8F293C]/50"></span><span class="text-sm">❦</span><span class="h-px w-10 bg-[#8F293C]/50"></span></div></div>
-    <h1 class="mt-5 text-5xl md:text-6xl font-bold uppercase leading-[1.05] tracking-[0.02em] text-[#29221F]" style="font-family:'Cormorant Garamond',serif">Искусство клинка: от первых шагов до свободного спарринга</h1>
-    <p class="mt-6 text-lg text-[#5E493A]" style="font-family:'PT Serif',serif">Системная онлайн-школа HEMA: видеоуроки по федершверту, монтанте и работе с телом, тесты по историческим трактатам и личные разборы с наставником.</p>
-    <div class="mt-8 flex flex-wrap gap-4"><a href="topics-hub.html" class="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-b from-[#B5122B] to-[#8C001C] text-white text-xs font-bold uppercase tracking-[0.15em] border border-[#B98B3E]/70 shadow-md no-underline rounded-sm">Выбрать тему обучения →</a><a href="student-dashboard.html" class="inline-flex items-center gap-2 px-6 py-3 border border-[#8F293C] text-[#8F293C] text-xs font-bold uppercase tracking-[0.15em] no-underline rounded-sm bg-white/40">Личный кабинет</a></div>
-    <div class="mt-10 grid grid-cols-3 divide-x divide-[#806653]/30 border-t border-[#806653]/30 pt-6">
-      <div class="px-2"><p class="text-3xl text-[#8F293C]" style="font-family:'Cormorant Garamond',serif">6 тем</p><p class="text-xs italic text-[#5E493A]">От базы до меча</p></div>
-      <div class="px-4"><p class="text-3xl text-[#8F293C]" style="font-family:'Cormorant Garamond',serif">34 урока</p><p class="text-xs italic text-[#5E493A]">С разбором техники</p></div>
-      <div class="px-4"><p class="text-3xl text-[#8F293C]" style="font-family:'Cormorant Garamond',serif">I–IV</p><p class="text-xs italic text-[#5E493A]">Ступени мастера</p></div>
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Classical Navigation -->
+    <header class="sticky top-0 z-30 bg-[#FFFCF6]/95 border-b border-[#806653]/50">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-3.5 flex flex-wrap items-center justify-between gap-4">
+        <a href="#top" class="flex items-center gap-3 shrink-0">
+          <span class="w-10 h-10 chamfer-sm bg-[#8F293C] text-[#FFFCF6] flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">swords</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-classical-display text-lg font-bold uppercase tracking-[0.1em] text-[#29221F] leading-tight">Кристина Коршунова</span>
+            <span data-design-text-token="body-sm" class="font-classical-body italic text-xs text-[#5E493A]">Онлайн-школа фехтования</span>
+          </div>
+        </a>
+
+        <nav aria-label="Навигация по сервису" class="hidden md:flex items-center gap-6 font-classical-display text-xs font-semibold uppercase tracking-[0.1em]">
+          <a href="topics-hub.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Темы</a>
+          <a href="video-catalog.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Уроки</a>
+          <a href="practice-quizzes.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Тесты</a>
+          <a href="tips-hub.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Советы</a>
+          <a href="mentor-messages.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Наставник</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5 shrink-0">
+          <a href="student-dashboard.html" class="notched-btn-outline px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+            Личный кабинет
+          </a>
+          <a href="user-profile.html" class="notched-btn-primary inline-flex items-center gap-2 pl-1.5 pr-4 py-1.5 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+            <img src="img/home-landing/image_1.png" alt="Артём Волков" class="w-6 h-6 object-cover chamfer-sm border border-[#FFFCF6]/50">
+            <span>Артём Волков</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- Hero Section -->
+      <section class="max-w-7xl mx-auto px-6 lg:px-10 py-7 lg:py-9 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-6 flex flex-col gap-4">
+          <div class="inline-flex items-center gap-3 self-start text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
+            <span class="w-8 h-px bg-[#806653]/70" aria-hidden="true"></span>
+            <span>Онлайн-школа фехтования Кристина Коршунова</span>
+            <span class="w-8 h-px bg-[#806653]/70" aria-hidden="true"></span>
+          </div>
+
+          <div class="flex flex-col gap-2.5">
+            <h1 data-design-text-token="headline-lg" class="font-classical-display text-3xl lg:text-4xl font-semibold uppercase tracking-[0.04em] text-[#29221F] text-balance leading-tight">
+              Искусство клинка: от первых шагов до свободного спарринга
+            </h1>
+            <p data-design-text-token="body-lg" class="font-classical-body text-base text-[#5E493A] text-pretty max-w-prose leading-relaxed">
+              Системная онлайн-школа HEMA: видеоуроки по федершверту, монтанте и работе с телом, тесты по историческим трактатам и личные разборы с наставником.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="topics-hub.html" class="notched-btn-primary inline-flex items-center gap-2 px-5 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.12em]">
+              <span>Выбрать тему обучения</span>
+              <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="student-dashboard.html" class="notched-btn-outline inline-flex items-center gap-2 px-5 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.12em]">
+              <span>Личный кабинет</span>
+            </a>
+          </div>
+
+          <div class="pt-3 border-t border-[#806653]/50 grid grid-cols-3 gap-4 max-w-lg">
+            <div class="flex flex-col">
+              <span class="font-mono text-lg text-[#8F293C] tabular-nums">6 тем</span>
+              <span class="font-classical-body italic text-xs text-[#5E493A]">От базы до меча</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-mono text-lg text-[#8F293C] tabular-nums">34 урока</span>
+              <span class="font-classical-body italic text-xs text-[#5E493A]">С разбором техники</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-mono text-lg text-[#8F293C] tabular-nums">I–IV</span>
+              <span class="font-classical-body italic text-xs text-[#5E493A]">Ступени мастера</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 relative">
+          <div class="chamfer-box p-2.5">
+            <div class="w-full h-56 lg:h-[260px] chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+              <img src="img/home-landing/image_2.png" alt="Учебный поединок на длинных мечах" class="w-full h-full object-cover">
+            </div>
+            <div class="pt-2.5 px-1 flex flex-wrap items-center justify-between gap-2">
+              <span class="font-classical-display text-sm font-semibold uppercase tracking-[0.04em] text-[#29221F]">Длинный меч и фехтовальная механика</span>
+              <span class="font-mono text-xs text-[#5E493A] tabular-nums">Ступень I — IV</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 0.5: Resume Last Lesson -->
+      <section aria-label="Вы остановились на этом уроке" class="max-w-7xl mx-auto px-6 lg:px-10 pb-12 flex flex-col gap-5">
+        <div class="flex items-center gap-3 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
+          <span class="w-10 h-px bg-[#806653]/60" aria-hidden="true"></span>
+          <span class="text-[#806653]" aria-hidden="true">✦</span>
+          <span>Продолжение обучения</span>
+          <span class="flex-1 h-px bg-[#806653]/40" aria-hidden="true"></span>
+        </div>
+        <div class="chamfer-box p-5 lg:p-6 flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[#B99A6A]/50 pb-3">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.08em]">
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">history</span>
+              <span>Вы остановились на этом уроке</span>
+            </span>
+            <span class="font-mono text-xs text-[#5E493A] tabular-nums">Федершверт · Модуль 2 · Урок 4 из 15</span>
+          </div>
+
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="flex flex-col sm:flex-row sm:items-center gap-5 flex-1">
+              <div class="w-full sm:w-52 h-36 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40 shrink-0">
+                <img src="img/home-landing/image_3.png" alt="Защита и переходы из стойки Pflug в Ochs" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col gap-2 flex-1">
+                <h2 data-design-text-token="headline-sm" class="font-classical-display text-2xl font-semibold text-[#29221F] leading-snug">
+                  Защита и переходы из стойки Pflug в Ochs
+                </h2>
+                <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed">
+                  Остановились на 08:20 из 12:15 — осталось досмотреть разбор контратаки и пройти тест по позициям.
+                </p>
+                <div class="flex items-center gap-3 pt-1 max-w-md">
+                  <div class="flex-1 h-2 bg-[#F4EDE0] border border-[#806653]/40 chamfer-sm overflow-hidden">
+                    <div class="h-full bg-[#8F293C]" style="width: 68%;"></div>
+                  </div>
+                  <span class="font-mono text-xs font-medium text-[#8F293C] tabular-nums">68%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap sm:flex-nowrap lg:flex-col items-stretch gap-2.5 shrink-0 lg:w-56">
+              <a href="lesson-player.html" class="notched-btn-primary inline-flex items-center justify-center gap-2 px-5 py-3 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+                <span class="material-symbols-outlined text-base" aria-hidden="true">play_arrow</span>
+                <span>Продолжить урок</span>
+              </a>
+              <a href="video-catalog.html" class="notched-btn-outline inline-flex items-center justify-center gap-1.5 px-5 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+                <span>К программе курса</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Courses Gallery (Horizontally Scrollable) -->
+      <section aria-label="Галерея курсов" class="bg-[#F4EDE0] border-y border-[#806653]/60">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10 py-12 flex flex-col gap-6">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center gap-3 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
+              <span class="w-10 h-px bg-[#806653]/60" aria-hidden="true"></span>
+              <span class="text-[#806653]" aria-hidden="true">❖</span>
+              <span>Каталог программ</span>
+              <span class="flex-1 h-px bg-[#806653]/40" aria-hidden="true"></span>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <h2 data-design-text-token="headline-md" class="font-classical-display text-2xl font-semibold uppercase tracking-[0.06em] text-[#29221F]">Галерея курсов</h2>
+                <p data-design-text-token="body-md" class="font-classical-body italic text-sm text-[#5E493A]">Листайте доступные программы и переходите к полному каталогу курсов</p>
+              </div>
+              <span class="hidden lg:block flex-1 h-px bg-[#806653]/40 mx-4" aria-hidden="true"></span>
+              <div class="flex items-center gap-2.5">
+                <button type="button" onclick="scrollCoursesGallery(-1)" aria-label="Предыдущие курсы" class="notched-btn-outline w-9 h-9 inline-flex items-center justify-center cursor-pointer">
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_back</span>
+                </button>
+                <button type="button" onclick="scrollCoursesGallery(1)" aria-label="Следующие курсы" class="notched-btn-outline w-9 h-9 inline-flex items-center justify-center cursor-pointer">
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                </button>
+                <a href="courses-gallery.html" class="notched-btn-outline inline-flex items-center gap-1.5 px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+                  <span>Все</span>
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div id="courses-gallery-track" class="flex gap-5 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-3 gallery-scroll">
+            <a href="video-catalog.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+                <img src="img/home-landing/image_3.png" alt="Федершверт: от базы до спарринга" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <span class="px-2.5 py-0.5 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">Оружие · Новичок</span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">5 модулей · 15 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F] group-hover:text-[#8F293C] transition-colors">Федершверт: от базы до спарринга</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Хваты, стойки Vom Tag и Pflug, удары оберхау, привязка клинков и работа в темп спарринга.</p>
+              <div class="pt-2 border-t border-[#B99A6A]/50 flex items-center justify-between gap-2">
+                <span class="font-mono text-sm font-medium text-[#8F293C] tabular-nums">4 900 ₽</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 chamfer-sm bg-[#F4E4E4] text-[#751F2F] font-classical-display text-xs font-bold uppercase tracking-[0.08em] group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] transition-colors">
+                  <span>Открыть</span>
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+
+            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+                <img src="img/home-landing/image_4.png" alt="Монтанте: двуручный меч" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <span class="px-2.5 py-0.5 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">Оружие · База</span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">4 модуля · 12 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F] group-hover:text-[#8F293C] transition-colors">Монтанте: двуручный меч</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Инерционные круги, правила Фигейредо, смена траекторий и контроль дистанции против группы.</p>
+              <div class="pt-2 border-t border-[#B99A6A]/50 flex items-center justify-between gap-2">
+                <span class="font-mono text-sm font-medium text-[#8F293C] tabular-nums">3 900 ₽</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 chamfer-sm bg-[#F4E4E4] text-[#751F2F] font-classical-display text-xs font-bold uppercase tracking-[0.08em] group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] transition-colors">
+                  <span>Открыть</span>
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+
+            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+                <img src="img/home-landing/image_5.png" alt="Биомеханика и работа ног" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <span class="px-2.5 py-0.5 chamfer-sm bg-[#F4EDE0] text-[#5E493A] border border-[#806653]/50 font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">Механика тела</span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">3 модуля · 9 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F] group-hover:text-[#8F293C] transition-colors">Биомеханика и работа ног</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Баланс, перенос центра тяжести, скручивание корпуса и взрывной импульс от стоп в атаке.</p>
+              <div class="pt-2 border-t border-[#B99A6A]/50 flex items-center justify-between gap-2">
+                <span class="font-mono text-sm font-medium text-[#8F293C] tabular-nums">2 900 ₽</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 chamfer-sm bg-[#F4E4E4] text-[#751F2F] font-classical-display text-xs font-bold uppercase tracking-[0.08em] group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] transition-colors">
+                  <span>Открыть</span>
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+
+            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+                <img src="img/home-landing/image_6.png" alt="Защита, паринги и привязка" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <span class="px-2.5 py-0.5 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">Оружие · База</span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">4 модуля · 10 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F] group-hover:text-[#8F293C] transition-colors">Защита, паринги и привязка</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Чувство клинка (Fühlen), перехват инициативы и контр-действия из сильной и слабой долей.</p>
+              <div class="pt-2 border-t border-[#B99A6A]/50 flex items-center justify-between gap-2">
+                <span class="font-mono text-sm font-medium text-[#8F293C] tabular-nums">3 400 ₽</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 chamfer-sm bg-[#F4E4E4] text-[#751F2F] font-classical-display text-xs font-bold uppercase tracking-[0.08em] group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] transition-colors">
+                  <span>Открыть</span>
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+
+            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+                <img src="img/home-landing/image_2.png" alt="Свободный спарринг и тактика" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <span class="px-2.5 py-0.5 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">Тактика · Спарринг</span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">4 модуля · 12 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F] group-hover:text-[#8F293C] transition-colors">Свободный спарринг и тактика</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Чтение дистанции, финты в Vor и Nach, турнирная стратегия и разбор видеозаписей боёв.</p>
+              <div class="pt-2 border-t border-[#B99A6A]/50 flex items-center justify-between gap-2">
+                <span class="font-mono text-sm font-medium text-[#8F293C] tabular-nums">4 500 ₽</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 chamfer-sm bg-[#F4E4E4] text-[#751F2F] font-classical-display text-xs font-bold uppercase tracking-[0.08em] group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] transition-colors">
+                  <span>Открыть</span>
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+
+            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+                <img src="img/home-landing/image_7.png" alt="Выпады, шаги и скорость" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <span class="px-2.5 py-0.5 chamfer-sm bg-[#F4EDE0] text-[#5E493A] border border-[#806653]/50 font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">Механика тела</span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">3 модуля · 8 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F] group-hover:text-[#8F293C] transition-colors">Выпады, шаги и скорость</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Приставные и скрестные шаги, пассвант, смена углов атаки и быстрое восстановление гварды.</p>
+              <div class="pt-2 border-t border-[#B99A6A]/50 flex items-center justify-between gap-2">
+                <span class="font-mono text-sm font-medium text-[#8F293C] tabular-nums">2 500 ₽</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 chamfer-sm bg-[#F4E4E4] text-[#751F2F] font-classical-display text-xs font-bold uppercase tracking-[0.08em] group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] transition-colors">
+                  <span>Открыть</span>
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1.5: Recommended Topics -->
+      <section aria-label="Рекомендуем тему" class="max-w-7xl mx-auto px-6 lg:px-10 pt-12 flex flex-col gap-6">
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center gap-3 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
+            <span class="w-10 h-px bg-[#806653]/60" aria-hidden="true"></span>
+            <span class="text-[#806653]" aria-hidden="true">✦</span>
+            <span>Персональная подборка</span>
+            <span class="flex-1 h-px bg-[#806653]/40" aria-hidden="true"></span>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="headline-md" class="font-classical-display text-2xl font-semibold uppercase tracking-[0.06em] text-[#29221F]">Рекомендуем тему</h2>
+              <p data-design-text-token="body-md" class="font-classical-body italic text-sm text-[#5E493A]">Направления, которые лучше всего дополнят ваш текущий прогресс и помогут увереннее работать в паре</p>
+            </div>
+            <span class="hidden xl:block flex-1 h-px bg-[#B99A6A]/60 mx-4" aria-hidden="true"></span>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <a href="topics-hub.html" class="notched-btn-outline inline-flex items-center gap-1.5 px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+                <span>Все темы</span>
+              </a>
+              <a href="courses-gallery.html" class="notched-btn-primary inline-flex items-center gap-1.5 px-5 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+                <span>Выбрать направление</span>
+                <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <article class="h-full chamfer-box p-5 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 chamfer-sm bg-[#F4EDE0] text-[#5E493A] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">swords</span>
+                  <span>База · Оружие</span>
+                </span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">5 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F]">Стойки Vom Tag, Pflug и Ochs</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed">Разбор углов клинка, переходов между верхними и нижними гвардами и контроля дистанции.</p>
+            </div>
+            <a href="video-catalog.html" class="notched-btn-outline w-full py-2.5 text-center text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+              Изучить тему →
+            </a>
+          </article>
+
+          <article class="h-full chamfer-box p-5 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 chamfer-sm bg-[#F4EDE0] text-[#5E493A] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">directions_run</span>
+                  <span>Механика тела</span>
+                </span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">6 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F]">Работа ног и перенос центра</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed">Приставные и скрестные шаги, баланс в выпаде и быстрое восстановление устойчивой стойки.</p>
+            </div>
+            <a href="topics-hub.html" class="notched-btn-outline w-full py-2.5 text-center text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+              Изучить тему →
+            </a>
+          </article>
+
+          <article class="h-full chamfer-box p-5 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">workspace_premium</span>
+                  <span>Выбор наставника</span>
+                </span>
+                <span class="font-mono text-xs text-[#8F293C] tabular-nums">4 урока</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F]">Привязка и чувство клинка</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed">Работа из сильной и слабой долей, перехват инициативы и безопасные контр-действия в темп.</p>
+            </div>
+            <a href="lesson-player.html" class="notched-btn-primary w-full py-2.5 text-center text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+              Начать тему →
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 2: Platform Modules -->
+      <section class="max-w-7xl mx-auto px-6 lg:px-10 py-12 flex flex-col gap-6">
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center gap-3 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
+            <span class="w-10 h-px bg-[#806653]/60" aria-hidden="true"></span>
+            <span class="text-[#806653]" aria-hidden="true">❖</span>
+            <span>Структура подготовки</span>
+            <span class="flex-1 h-px bg-[#806653]/40" aria-hidden="true"></span>
+          </div>
+          <div class="flex flex-wrap items-center gap-4">
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="headline-md" class="font-classical-display text-2xl font-semibold uppercase tracking-[0.06em] text-[#29221F]">Всё для последовательной подготовки</h2>
+              <p data-design-text-token="body-md" class="font-classical-body italic text-sm text-[#5E493A]">Каждый раздел сервиса решает конкретную задачу между тренировками в зале</p>
+            </div>
+            <span class="hidden lg:block flex-1 h-px bg-[#B99A6A]/60" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
+          <a href="video-catalog.html" class="h-full chamfer-box p-6 flex flex-col gap-2.5 group">
+            <span class="w-10 h-10 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">play_circle</span>
+            </span>
+            <h3 class="font-classical-display text-lg font-semibold uppercase tracking-[0.04em] text-[#29221F] group-hover:text-[#8F293C] transition-colors mt-1">Видеоуроки</h3>
+            <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Удобный плеер с таймкодами, разбором ошибок и конспектом.</p>
+          </a>
+
+          <a href="practice-quizzes.html" class="h-full chamfer-box p-6 flex flex-col gap-2.5 group">
+            <span class="w-10 h-10 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">assignment_turned_in</span>
+            </span>
+            <h3 class="font-classical-display text-lg font-semibold uppercase tracking-[0.04em] text-[#29221F] group-hover:text-[#8F293C] transition-colors mt-1">Задания</h3>
+            <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Визуальные задания по позициям и накопление опыта по ступеням.</p>
+          </a>
+
+          <a href="mentor-messages.html" class="h-full chamfer-box p-6 flex flex-col gap-2.5 group">
+            <span class="w-10 h-10 chamfer-sm bg-[#B99A6A] text-[#FFFCF6] flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">chat</span>
+            </span>
+            <h3 class="font-classical-display text-lg font-semibold uppercase tracking-[0.04em] text-[#29221F] group-hover:text-[#8F293C] transition-colors mt-1">Наставник</h3>
+            <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Прямые вопросы тренеру и комментарии к вашей технике.</p>
+          </a>
+
+          <a href="tips-hub.html" class="h-full chamfer-box p-6 flex flex-col gap-2.5 group">
+            <span class="w-10 h-10 chamfer-sm bg-[#B99A6A] text-[#FFFCF6] flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">menu_book</span>
+            </span>
+            <h3 class="font-classical-display text-lg font-semibold uppercase tracking-[0.04em] text-[#29221F] group-hover:text-[#8F293C] transition-colors mt-1">Советы</h3>
+            <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Иллюстрированные памятки по разминке и уходу за стальным клинком.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Section 3: Mentor & CTA Banner -->
+      <section class="max-w-7xl mx-auto px-6 lg:px-10 pb-14 flex flex-col gap-5">
+        <div class="flex items-center gap-3 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
+          <span class="w-10 h-px bg-[#806653]/60" aria-hidden="true"></span>
+          <span class="text-[#806653]" aria-hidden="true">✦</span>
+          <span>Наставник и методика</span>
+          <span class="flex-1 h-px bg-[#806653]/40" aria-hidden="true"></span>
+        </div>
+        <div class="chamfer-box p-6 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 flex flex-col gap-5">
+            <div class="flex items-center gap-3.5">
+              <img src="img/home-landing/image_8.png" alt="Кристина Коршунова" class="w-14 h-14 rounded-full object-cover border-2 border-[#8F293C] shrink-0">
+              <div class="flex flex-col">
+                <span class="font-classical-display text-xl font-semibold text-[#29221F]">Кристина Коршунова</span>
+                <span class="font-classical-body italic text-sm text-[#5E493A]">Старший наставник · Немецкая школа длинного меча</span>
+              </div>
+            </div>
+            <p class="font-classical-body text-lg text-[#29221F] text-pretty leading-relaxed">
+              «Мы строим обучение так, чтобы даже дома перед зеркалом вы понимали биомеханику стойки, логику привязки и безопасную работу с оружием.»
+            </p>
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="mentor-messages.html" class="notched-btn-primary inline-flex items-center gap-2 px-6 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.12em]">
+                <span>Задать вопрос наставнику</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="tips-article.html" class="notched-btn-outline px-6 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.12em]">
+                Читать памятку по клинку
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-4">
+            <div class="w-full h-56 chamfer-sm overflow-hidden border border-[#806653]/50 bg-[#F4EDE0]">
+              <img src="img/home-landing/image_9.png" alt="Экипировка и фехтовальный трактат" class="w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Classical Footer -->
+    <footer class="bg-[#FFFCF6]/90 border-t border-[#806653]/50">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-6 flex flex-wrap items-center justify-between gap-4">
+        <span class="font-classical-body italic text-xs text-[#5E493A]">Онлайн-школа фехтования Кристина Коршунова</span>
+        <div class="hidden sm:flex items-center gap-3 text-[#806653]" aria-hidden="true">
+          <span class="w-12 h-px bg-[#806653]/50"></span>
+          <span class="text-sm">❖</span>
+          <span class="w-12 h-px bg-[#806653]/50"></span>
+        </div>
+        <div class="flex items-center gap-5 font-classical-display text-xs font-semibold uppercase tracking-[0.1em] text-[#5E493A]">
+          <a href="topics-hub.html" class="hover:text-[#8F293C] transition-colors">Темы</a>
+          <a href="video-catalog.html" class="hover:text-[#8F293C] transition-colors">Уроки</a>
+          <a href="tips-hub.html" class="hover:text-[#8F293C] transition-colors">Советы</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Floating Popup: Интересный факт дня -->
+  <aside id="daily-fact-popup" role="dialog" aria-label="Интересный факт дня" class="fixed bottom-5 right-5 z-40 w-[340px] max-w-[calc(100vw-2.5rem)] chamfer-box p-4 flex flex-col gap-2.5 shadow-xl">
+    <div class="flex items-center justify-between gap-2 border-b border-[#B99A6A]/50 pb-2">
+      <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">
+        <span class="material-symbols-outlined text-sm" aria-hidden="true">auto_stories</span>
+        <span>Интересный факт дня</span>
+      </span>
+      <button type="button" onclick="closeDailyFact()" aria-label="Закрыть факт дня" class="w-6 h-6 chamfer-sm flex items-center justify-center text-[#5E493A] hover:bg-[#F4EDE0] hover:text-[#8F293C] transition-colors cursor-pointer">
+        <span class="material-symbols-outlined text-base" aria-hidden="true">close</span>
+      </button>
     </div>
-  </div>
-  <div class="relative">
-    <div class="absolute -inset-3 border border-[#B98B3E]/50 rounded-t-[200px] rounded-b-2xl pointer-events-none"></div>
-    <div class="relative overflow-hidden rounded-t-[200px] rounded-b-2xl aspect-[4/5] ring-1 ring-[#B98B3E]/60 shadow-xl"><img src="img/home-landing/image_2.png" alt="Учебный поединок на длинных мечах" class="w-full h-full object-cover"></div>
-    <p class="mt-4 text-center text-xs uppercase tracking-[0.2em] text-[#5E493A]">Длинный меч и фехтовальная механика</p>
-  </div>
-</section>
-<section class="py-14 border-t border-[#806653]/30">
-  <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
-  <div><p class="text-[11px] tracking-[0.25em] uppercase text-[#8F293C]" style="font-family:'Cormorant Garamond',serif">Основные темы</p><h2 class="mt-2 text-3xl md:text-4xl font-bold uppercase tracking-[0.04em] text-[#29221F]" style="font-family:'Cormorant Garamond',serif">Основные темы обучения</h2>
-  <div class="mt-2 flex items-center gap-3"><span class="h-px w-16 bg-[#8F293C]/40"></span><p class="italic text-[#5E493A]" style="font-family:'PT Serif',serif">Выберите направление перед переходом к каталогу видеоуроков.</p></div></div><a href="topics-hub.html" class="text-xs font-bold uppercase tracking-[0.15em] text-[#8F293C] no-underline">Все 6 тем →</a></div>
-  <div class="grid md:grid-cols-3 gap-6"><a href="topics-hub.html" class="group block bg-white border border-[#806653]/30 rounded-lg overflow-hidden shadow-sm no-underline text-[#29221F] hover:shadow-md transition">
-  <div class="p-3 pb-0"><div class="relative aspect-[4/3] overflow-hidden rounded-md ring-1 ring-[#B98B3E]/50"><img src="img/home-landing/image_2.png" alt="Работа с федершвертом" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"></div></div>
-  <div class="p-5"><div class="flex justify-between items-center text-xs"><span class="px-2.5 py-1 rounded-full bg-[#F5DAD8] text-[#8F293C] uppercase tracking-wider font-semibold">Оружие</span><span class="text-[#5E493A]">8 уроков</span></div>
-  <h3 class="mt-3 text-xl font-bold" style="font-family:'Cormorant Garamond',serif">Работа с федершвертом</h3><p class="mt-1 text-sm text-[#5E493A]" style="font-family:'PT Serif',serif">Хваты, удары, привязка клинков и работа в темпе спарринга.</p></div></a><a href="topics-hub.html" class="group block bg-white border border-[#806653]/30 rounded-lg overflow-hidden shadow-sm no-underline text-[#29221F] hover:shadow-md transition">
-  <div class="p-3 pb-0"><div class="relative aspect-[4/3] overflow-hidden rounded-md ring-1 ring-[#B98B3E]/50"><img src="img/home-landing/image_4.png" alt="Работа с монтанте" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"></div></div>
-  <div class="p-5"><div class="flex justify-between items-center text-xs"><span class="px-2.5 py-1 rounded-full bg-[#F5DAD8] text-[#8F293C] uppercase tracking-wider font-semibold">Оружие</span><span class="text-[#5E493A]">5 уроков</span></div>
-  <h3 class="mt-3 text-xl font-bold" style="font-family:'Cormorant Garamond',serif">Работа с монтанте</h3><p class="mt-1 text-sm text-[#5E493A]" style="font-family:'PT Serif',serif">Большой двуручный меч: инерционные круги и удержание дистанции.</p></div></a><a href="topics-hub.html" class="group block bg-white border border-[#806653]/30 rounded-lg overflow-hidden shadow-sm no-underline text-[#29221F] hover:shadow-md transition">
-  <div class="p-3 pb-0"><div class="relative aspect-[4/3] overflow-hidden rounded-md ring-1 ring-[#B98B3E]/50"><img src="img/home-landing/image_5.png" alt="Работа с телом" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"></div></div>
-  <div class="p-5"><div class="flex justify-between items-center text-xs"><span class="px-2.5 py-1 rounded-full bg-[#F5DAD8] text-[#8F293C] uppercase tracking-wider font-semibold">Механика тела</span><span class="text-[#5E493A]">6 уроков</span></div>
-  <h3 class="mt-3 text-xl font-bold" style="font-family:'Cormorant Garamond',serif">Работа с телом</h3><p class="mt-1 text-sm text-[#5E493A]" style="font-family:'PT Serif',serif">Баланс, перенос центра тяжести, скручивание корпуса и импульс от стоп.</p></div></a></div>
-</section>
-<section class="py-14 border-t border-[#806653]/30">
-  <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
-  <div><p class="text-[11px] tracking-[0.25em] uppercase text-[#8F293C]" style="font-family:'Cormorant Garamond',serif">Доступ к урокам не открыт</p><h2 class="mt-2 text-3xl md:text-4xl font-bold uppercase tracking-[0.04em] text-[#29221F]" style="font-family:'Cormorant Garamond',serif">Уроки, которые ещё не открыты</h2>
-  <div class="mt-2 flex items-center gap-3"><span class="h-px w-16 bg-[#8F293C]/40"></span><p class="italic text-[#5E493A]" style="font-family:'PT Serif',serif">Откройте один модуль или весь курс «Федершверт», чтобы получить видеоуроки, тесты и проверку наставника.</p></div></div><div class="flex gap-3"><a href="options.html" class="inline-flex items-center gap-2 px-6 py-3 border border-[#8F293C] text-[#8F293C] text-xs font-bold uppercase tracking-[0.15em] no-underline rounded-sm bg-white/40">Все закрытые модули</a><a href="options.html" class="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-b from-[#B5122B] to-[#8C001C] text-white text-xs font-bold uppercase tracking-[0.15em] border border-[#B98B3E]/70 shadow-md no-underline rounded-sm">Выбрать и оплатить уроки</a></div></div>
-  <div class="grid md:grid-cols-3 gap-6"><div class="p-6 rounded-lg border border-[#806653]/30 bg-white shadow-sm flex flex-col">
-  <div class="flex justify-between items-center text-[11px] uppercase tracking-wider text-[#5E493A]"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-[#8F293C]" aria-hidden="true">lock</span>Модуль I · закрыт</span><span class="text-base font-bold text-[#8F293C]" style="font-family:'Cormorant Garamond',serif">990 ₽</span></div>
-  <h3 class="mt-4 text-2xl font-bold" style="font-family:'Cormorant Garamond',serif">Хват, баланс и безопасность</h3><p class="mt-2 text-sm text-[#5E493A] flex-1" style="font-family:'PT Serif',serif">Видео 09:40, тест из 5 вопросов и практические задания у зеркала.</p>
-  <a href="options.html" class="mt-5 text-center text-[#8F293C] border-[#8F293C] border py-2.5 text-xs font-bold uppercase tracking-[0.15em] no-underline rounded-sm">Купить доступ · 990 ₽</a></div><div class="p-6 rounded-lg border border-[#806653]/30 bg-white shadow-sm flex flex-col">
-  <div class="flex justify-between items-center text-[11px] uppercase tracking-wider text-[#5E493A]"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-[#8F293C]" aria-hidden="true">lock</span>Модуль II · закрыт</span><span class="text-base font-bold text-[#8F293C]" style="font-family:'Cormorant Garamond',serif">990 ₽</span></div>
-  <h3 class="mt-4 text-2xl font-bold" style="font-family:'Cormorant Garamond',serif">Стойки: Vom Tag, Pflug, Ochs</h3><p class="mt-2 text-sm text-[#5E493A] flex-1" style="font-family:'PT Serif',serif">Видео 12:15, визуальный тест по позициям и разбор переходов.</p>
-  <a href="options.html" class="mt-5 text-center text-[#8F293C] border-[#8F293C] border py-2.5 text-xs font-bold uppercase tracking-[0.15em] no-underline rounded-sm">Купить доступ · 990 ₽</a></div><div class="p-6 rounded-lg border border-[#8F293C] bg-gradient-to-b from-white to-[#FBEDEB] shadow-sm flex flex-col">
-  <div class="flex justify-between items-center text-[11px] uppercase tracking-wider text-[#5E493A]"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-[#8F293C]" aria-hidden="true">lock</span>Полный доступ</span><span class="text-base font-bold text-[#8F293C]" style="font-family:'Cormorant Garamond',serif">4 980 ₽</span></div>
-  <h3 class="mt-4 text-2xl font-bold" style="font-family:'Cormorant Garamond',serif">Весь модуль «Федершверт»</h3><p class="mt-2 text-sm text-[#5E493A] flex-1" style="font-family:'PT Serif',serif">Откройте все 15 уроков сразу: видеоуроки, тесты, проверка наставником и итоговый зачёт.</p>
-  <a href="options.html" class="mt-5 text-center bg-[#8C001C] text-white border-[#B98B3E]/70 border py-2.5 text-xs font-bold uppercase tracking-[0.15em] no-underline rounded-sm">Открыть весь курс →</a></div></div>
-</section>
-<section class="py-14 border-t border-[#806653]/30">
-  <div class="text-center mb-10"><p class="text-[11px] tracking-[0.25em] uppercase text-[#8F293C]" style="font-family:'Cormorant Garamond',serif">Всё для подготовки</p><h2 class="mt-2 text-3xl md:text-4xl font-bold uppercase tracking-[0.04em]" style="font-family:'Cormorant Garamond',serif">Всё для последовательной подготовки</h2><p class="mt-2 italic text-[#5E493A]" style="font-family:'PT Serif',serif">Каждый раздел сервиса решает конкретную задачу между тренировками в зале</p></div>
-  <div class="grid md:grid-cols-4 gap-y-8"><div class="px-6 text-center "><span class="material-symbols-outlined text-4xl text-[#8F293C]" aria-hidden="true">play_circle</span>
-  <h3 class="mt-3 text-lg font-bold uppercase tracking-[0.06em]" style="font-family:'Cormorant Garamond',serif">Видеоуроки</h3><p class="mt-2 text-sm text-[#5E493A]" style="font-family:'PT Serif',serif">Удобный плеер с таймкодами, разбором ошибок и конспектом.</p></div><div class="px-6 text-center border-l border-[#806653]/30"><span class="material-symbols-outlined text-4xl text-[#8F293C]" aria-hidden="true">checklist</span>
-  <h3 class="mt-3 text-lg font-bold uppercase tracking-[0.06em]" style="font-family:'Cormorant Garamond',serif">Тесты и XP</h3><p class="mt-2 text-sm text-[#5E493A]" style="font-family:'PT Serif',serif">Визуальные задания по позициям и накопление опыта по ступеням.</p></div><div class="px-6 text-center border-l border-[#806653]/30"><span class="material-symbols-outlined text-4xl text-[#8F293C]" aria-hidden="true">groups</span>
-  <h3 class="mt-3 text-lg font-bold uppercase tracking-[0.06em]" style="font-family:'Cormorant Garamond',serif">Наставник</h3><p class="mt-2 text-sm text-[#5E493A]" style="font-family:'PT Serif',serif">Прямые вопросы тренеру и комментарии к вашей технике.</p></div><div class="px-6 text-center border-l border-[#806653]/30"><span class="material-symbols-outlined text-4xl text-[#8F293C]" aria-hidden="true">menu_book</span>
-  <h3 class="mt-3 text-lg font-bold uppercase tracking-[0.06em]" style="font-family:'Cormorant Garamond',serif">Советы</h3><p class="mt-2 text-sm text-[#5E493A]" style="font-family:'PT Serif',serif">Иллюстрированные памятки по разминке и уходу за стальным клинком.</p></div></div>
-</section>
-<section class="py-14 border-t border-[#806653]/30 grid lg:grid-cols-[1.1fr_1fr] gap-10 items-center">
-  <div>
-    <div class="flex items-center gap-5">
-      <div class="p-1 rounded-full ring-2 ring-[#B98B3E] shrink-0"><img src="img/home-landing/image_8.png" alt="Кристина Коршунова" class="w-20 h-20 rounded-full object-cover"></div>
-      <div><p class="text-xl font-bold" style="font-family:'Cormorant Garamond',serif">Кристина Коршунова</p><p class="italic text-sm text-[#5E493A]">Старший наставник · Немецкая школа длинного меча</p></div>
+
+    <h3 id="daily-fact-title" class="font-classical-display text-lg font-semibold text-[#29221F] leading-snug">
+      Зачем федершверту «крылья» у гарды?
+    </h3>
+    <p id="daily-fact-body" class="font-classical-body text-xs text-[#5E493A] leading-relaxed">
+      Расширение у основания клинка (шильт) придумали в XVI веке, чтобы сместить баланс ближе к руке и защитить пальцы при перехвате без ущерба для упругости клинка в уколе.
+    </p>
+
+    <div class="flex items-center justify-between gap-2 pt-1">
+      <span id="daily-fact-counter" class="font-mono text-[11px] text-[#806653] tabular-nums">Трактаты HEMA</span>
+      
     </div>
-    <p class="mt-6 text-xl italic text-[#29221F]" style="font-family:'PT Serif',serif">«Мы строим обучение так, чтобы даже дома перед зеркалом вы понимали биомеханику стойки, логику привязки и безопасную работу с оружием.»</p>
-    <div class="mt-6 flex flex-wrap gap-4"><a href="register.html" class="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-b from-[#B5122B] to-[#8C001C] text-white text-xs font-bold uppercase tracking-[0.15em] border border-[#B98B3E]/70 shadow-md no-underline rounded-sm">Создать профиль ученика →</a><a href="tips-hub.html" class="inline-flex items-center gap-2 px-6 py-3 border border-[#8F293C] text-[#8F293C] text-xs font-bold uppercase tracking-[0.15em] no-underline rounded-sm bg-white/40">Читать памятку по клинку</a></div>
-  </div>
-  <div class="relative overflow-hidden rounded-lg ring-1 ring-[#B98B3E]/60 shadow-lg aspect-[16/11]"><img src="img/home-landing/image_9.png" alt="Экипировка и фехтовальный трактат" class="w-full h-full object-cover"></div>
-</section>
-</main><footer class="border-t border-[#806653]/30 mt-6"><div class="max-w-7xl mx-auto px-6 lg:px-10 py-6 flex flex-wrap items-center justify-between gap-4 text-sm">
-<p class="italic text-[#5E493A]" style="font-family:'PT Serif',serif">Онлайн-школа фехтования Кристина Коршунова</p>
-<nav class="flex gap-6 text-xs uppercase tracking-[0.15em] text-[#5E493A]"><a href="topics-hub.html" class="no-underline text-inherit">Темы</a><a href="video-catalog.html" class="no-underline text-inherit">Уроки</a><a href="tips-hub.html" class="no-underline text-inherit">Советы</a><a href="login.html" class="no-underline text-inherit">Вход</a></nav></div></footer>
-</body></html>
+  </aside>
+
+  <script>
+    function scrollCoursesGallery(dir) {
+      var track = document.getElementById('courses-gallery-track');
+      if (track) {
+        track.scrollBy({ left: dir * 380, behavior: 'smooth' });
+      }
+    }
+
+    var dailyFacts = [
+      {
+        title: 'Зачем федершверту «крылья» у гарды?',
+        body: 'Расширение у основания клинка (шильт) придумали в XVI веке, чтобы сместить баланс ближе к руке и защитить пальцы при перехвате без ущерба для упругости клинка в уколе.',
+        meta: '1 / 3 · Трактаты HEMA'
+      },
+      {
+        title: 'Почему трактат Лихтенауэра написан в стихах?',
+        body: 'Иоганнес Лихтенауэр зашифровал базовые принципы длинного меча в рифмованный «Цеттель» (Zettel), чтобы ученики легко запоминали тактические правила наизусть и не передавали их посторонним.',
+        meta: '2 / 3 · История XIV века'
+      },
+      {
+        title: 'Стойка «Плуг» (Pflug) и контроль центра',
+        body: 'Низкая колющая стойка Pflug позволяет одновременно закрывать нижний сектор и угрожать остриём в лицо соперника — из неё выполняется самый быстрый переход в верхний Ochs.',
+        meta: '3 / 3 · Биомеханика'
+      }
+    ];
+    var dailyFactIdx = 0;
+
+    function nextDailyFact() {
+      dailyFactIdx = (dailyFactIdx + 1) % dailyFacts.length;
+      var fact = dailyFacts[dailyFactIdx];
+      document.getElementById('daily-fact-title').textContent = fact.title;
+      document.getElementById('daily-fact-body').textContent = fact.body;
+      document.getElementById('daily-fact-counter').textContent = fact.meta;
+    }
+
+    function closeDailyFact() {
+      var el = document.getElementById('daily-fact-popup');
+      if (el) el.setAttribute('hidden', '');
+    }
+  </script>
+
+
+<iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe></body></html>
