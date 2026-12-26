@@ -1,0 +1,658 @@
+<!DOCTYPE html><html lang="ru"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тесты и упражнения к теме — Кристина Коршунова</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B5122B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#8C001C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B5122B',
+        'light-on-primary-container': '#FFC5C3',
+        'light-secondary': '#88512E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB68C',
+        'light-on-secondary-container': '#7A4523',
+        'light-tertiary': '#004A5D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00637C',
+        'light-on-tertiary-container': '#95DDFA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EE',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF9EE',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF9EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE0',
+        'light-surface-container-high': '#EEE7DB',
+        'light-surface-container-highest': '#E8E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#FFDAD8',
+        'light-on-surface-variant': '#5B403F',
+        'light-outline': '#8F6F6E',
+        'light-outline-variant': '#E3BEBC',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#FFB3B1',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680012',
+        'dark-primary-container': '#B5122B',
+        'dark-on-primary-container': '#FFC5C3',
+        'dark-secondary': '#FFB68C',
+        'dark-on-secondary': '#502405',
+        'dark-secondary-container': '#6C3A19',
+        'dark-on-secondary-container': '#ECA57C',
+        'dark-tertiary': '#89D0ED',
+        'dark-on-tertiary': '#003544',
+        'dark-tertiary-container': '#00637C',
+        'dark-on-tertiary-container': '#95DDFA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130C',
+        'dark-on-background': '#E8E2D5',
+        'dark-surface': '#15130C',
+        'dark-surface-dim': '#15130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A21',
+        'dark-surface-container-highest': '#38352C',
+        'dark-on-surface': '#E8E2D5',
+        'dark-surface-variant': '#5B403F',
+        'dark-on-surface-variant': '#E3BEBC',
+        'dark-outline': '#AA8987',
+        'dark-outline-variant': '#5B403F',
+        'dark-inverse-surface': '#E8E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#BA172E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Serif"', 'sans-serif'],
+        'body': ['"PT Serif"', 'sans-serif'],
+        'label': ['"PT Serif"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .font-classical-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-classical-body { font-family: 'Spectral', Georgia, serif; }
+    .notched-btn-primary {
+      isolation: isolate; color: #FFF8EB;
+      filter: drop-shadow(0 2px 4px rgba(30, 27, 20, 0.14));
+      transition: color 0.2s ease, filter 0.2s ease;
+    }
+    .notched-btn-primary:not(.absolute) { position: relative; }
+    .notched-btn-primary::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #C59B5F;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-primary::after {
+      content: ''; position: absolute; inset: 1.5px; z-index: -1;
+      background: linear-gradient(180deg, #8A0F24 0%, #610817 100%);
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+      box-shadow: inset 0 1px 0 rgba(245, 222, 175, 0.25);
+      transition: background 0.2s ease;
+    }
+    .notched-btn-primary:hover::before { background-color: #DFB97A; }
+    .notched-btn-primary:hover::after { background: linear-gradient(180deg, #A3142C 0%, #750B1D 100%); }
+    .notched-btn-outline {
+      position: relative; isolation: isolate; color: #1E1B14;
+      transition: color 0.2s ease;
+    }
+    .notched-btn-outline::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #E3BEBC;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-outline::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #FFFFFF;
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+    }
+    .notched-btn-outline:hover { color: #8C001C; }
+    .notched-btn-outline:hover::before { background-color: #8C001C; }
+
+    .chamfer-box {
+      position: relative; isolation: isolate;
+    }
+    .chamfer-box::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: rgba(227, 190, 188, 0.85);
+      clip-path: polygon(11px 0%, calc(100% - 11px) 0%, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0% calc(100% - 11px), 0% 11px);
+    }
+    .chamfer-box::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #FFFFFF;
+      clip-path: polygon(10.5px 0%, calc(100% - 10.5px) 0%, 100% 10.5px, 100% calc(100% - 10.5px), calc(100% - 10.5px) 100%, 10.5px 100%, 0% calc(100% - 10.5px), 0% 10.5px);
+    }
+    .chamfer-sm {
+      clip-path: polygon(7px 0%, calc(100% - 7px) 0%, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0% calc(100% - 7px), 0% 7px);
+    }
+
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-classical-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Horizontal Navigation Bar -->
+    <nav aria-label="Основная навигация" class="sticky top-0 z-30 bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant/60">
+      <div class="max-w-7xl w-full mx-auto px-gutter-lg py-3 flex flex-wrap lg:flex-nowrap items-center justify-between gap-3">
+        <!-- Brand Mark -->
+        <a href="student-dashboard.html" class="flex items-center gap-2.5 shrink-0 whitespace-nowrap">
+          <span class="w-8 h-8 chamfer-sm bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">swords</span>
+          </span>
+          <span data-design-text-token="title-md" class="font-classical-display text-title-md text-light-on-surface leading-tight">Кристина Коршунова</span>
+        </a>
+
+        <!-- Primary Navigation Links -->
+        <div class="flex flex-wrap items-center gap-1">
+          <a href="student-dashboard.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg transition-colors whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+            <span data-design-text-token="label-lg">Обучение</span>
+          </a>
+          <a href="video-catalog.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg transition-colors whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+            <span data-design-text-token="label-lg">Видеоуроки</span>
+          </a>
+          <a href="topic-quiz-exercises.html" class="flex items-center gap-1.5 px-3.5 py-1.5 notched-btn-primary font-label text-label-lg transition-colors whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">assignment_turned_in</span>
+            <span data-design-text-token="label-lg">Задания и тесты</span>
+          </a>
+          <a href="mentor-messages.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg transition-colors whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Наставник</span>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 chamfer-sm bg-light-secondary text-light-on-secondary font-mono tabular-nums">
+              <span data-design-text-token="label-sm" class="text-label-sm">2</span>
+            </span>
+          </a>
+          <a href="user-profile.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg transition-colors whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span data-design-text-token="label-lg">Профиль</span>
+          </a>
+        </div>
+
+        <!-- Right Utility Cluster -->
+        <div class="flex items-center gap-2 shrink-0">
+          <a href="registration-onboarding.html" class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline text-label-md font-label transition-colors whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">explore</span>
+            <span data-design-text-token="label-md">Гид</span>
+          </a>
+
+          <a href="user-profile.html" data-component-id="avatar-editable" data-component-type="avatar" data-component-variant="editable" aria-label="Профиль ученика" class="flex items-center gap-2 pl-1 pr-3 py-1 notched-btn-outline transition-colors whitespace-nowrap">
+            <img src="img/topic-quiz-exercises/image_1.png" alt="Артём Волков" class="w-7 h-7 object-cover chamfer-sm border border-light-primary/40">
+            <span data-design-text-token="title-sm" class="hidden sm:inline font-classical-body text-title-sm text-light-on-surface">Артём Волков</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Detail Content -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- Contextual Detail Header -->
+      <header class="bg-light-surface-container-lowest/90 border-b border-light-outline-variant/50 px-gutter-lg lg:px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <a href="topic-quiz-exercises.html" class="inline-flex items-center gap-1.5 px-3 py-2 notched-btn-outline font-label text-label-md transition-colors shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span>К заданиям</span>
+          </a>
+          <div class="min-w-0">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-primary">Тема 4 · Уровень: База</span>
+              <span class="text-light-on-surface-variant text-label-sm">·</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">+120 XP за всё</span>
+            </div>
+            <h1 data-design-text-token="headline-sm" class="font-classical-display text-headline-sm text-light-on-surface truncate">Прямой выпад: тест и упражнения</h1>
+          </div>
+        </div>
+
+        <!-- Single Contextual Action -->
+        <a href="lesson-player.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-2.5 notched-btn-outline font-label text-label-md transition-colors shrink-0">
+          <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">play_circle</span>
+          <span>Вернуться к видео</span>
+        </a>
+      </header>
+
+      <!-- Main Grid: Interactive Quiz & Drills (8 cols) + Topic Progress Rail (4 cols) -->
+      <main class="flex-1 p-gutter-lg lg:p-gutter-xl pb-24 grid grid-cols-1 xl:grid-cols-12 gap-gutter-lg items-start max-w-7xl w-full mx-auto">
+
+        <!-- Left / Center Column (8 cols) -->
+        <div class="xl:col-span-8 flex flex-col gap-gutter-lg min-w-0">
+
+          <!-- Mode Tabs -->
+          <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon">
+            <div role="tablist" aria-label="Тест и упражнения по теме" class="inline-flex flex-wrap items-center gap-gutter-xs p-gutter-xs chamfer-sm bg-light-surface-container">
+              <button role="tab" id="tab-theory" aria-selected="true" aria-controls="panel-theory" tabindex="0" onclick="switchSection(&#39;theory&#39;, this)" class="sec-tab inline-flex items-center gap-gutter-xs px-gutter-md py-2 chamfer-sm bg-light-surface-container-lowest text-light-primary shadow-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">quiz</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Теоретический тест (5)</span>
+              </button>
+              <button role="tab" id="tab-drills" aria-selected="false" aria-controls="panel-drills" tabindex="-1" onclick="switchSection(&#39;drills&#39;, this)" class="sec-tab inline-flex items-center gap-gutter-xs px-gutter-md py-2 chamfer-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">fitness_center</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Упражнения к теме (3)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- PANEL 1: Interactive 5-Question Theory Quiz -->
+          <section role="tabpanel" id="panel-theory" aria-labelledby="tab-theory" class="chamfer-box p-gutter-lg flex flex-col gap-gutter-lg">
+            <!-- Question Progress & Pills -->
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant/40">
+              <div class="flex items-center gap-gutter-sm">
+                <span id="q-badge" class="px-3 py-1 chamfer-sm bg-light-surface-variant text-light-primary font-mono text-mono-sm tabular-nums">Вопрос 1 из 5</span>
+                <span class="font-classical-body text-body-sm text-light-on-surface-variant">Нужно 4/5 для открытия следующей темы</span>
+              </div>
+              <div class="flex items-center gap-1.5" role="group" aria-label="Номера вопросов">
+                <button type="button" onclick="loadQuestion(0)" class="q-num w-8 h-8 chamfer-sm bg-light-primary text-light-on-primary font-mono text-mono-sm tabular-nums">1</button>
+                <button type="button" onclick="loadQuestion(1)" class="q-num w-8 h-8 chamfer-sm bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface font-mono text-mono-sm tabular-nums">2</button>
+                <button type="button" onclick="loadQuestion(2)" class="q-num w-8 h-8 chamfer-sm bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface font-mono text-mono-sm tabular-nums">3</button>
+                <button type="button" onclick="loadQuestion(3)" class="q-num w-8 h-8 chamfer-sm bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface font-mono text-mono-sm tabular-nums">4</button>
+                <button type="button" onclick="loadQuestion(4)" class="q-num w-8 h-8 chamfer-sm bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface font-mono text-mono-sm tabular-nums">5</button>
+              </div>
+            </div>
+
+            <!-- Question Body -->
+            <div class="flex flex-col gap-gutter-md">
+              <h2 id="q-title" data-design-text-token="headline-sm" class="font-classical-display text-headline-sm text-light-on-surface">
+                Что начинает движение при выполнении правильного прямого выпада?
+              </h2>
+
+              <div id="q-options" class="flex flex-col gap-gutter-sm">
+                <!-- Populated by JS and initialized with Q1 -->
+              </div>
+
+              <div id="q-feedback" hidden class="p-gutter-md chamfer-sm font-classical-body text-body-md"></div>
+            </div>
+
+            <!-- Quiz Footer Controls -->
+            <div class="flex items-center justify-between gap-gutter-sm pt-gutter-md border-t border-light-outline-variant/40">
+              <button type="button" id="q-prev-btn" onclick="prevQuestion()" hidden class="px-gutter-md py-2.5 notched-btn-outline font-label text-label-md">← Предыдущий</button>
+              <span id="q-spacer"></span>
+              <!-- COMPONENT: button-primary -->
+              <button type="button" id="q-next-btn" onclick="nextQuestion()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-2.5 notched-btn-primary hover:-container font-label text-label-lg transition-colors duration-state-change">
+                <span id="q-next-label" data-design-text-token="label-lg">Следующий вопрос</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- PANEL 2: Practical Fencing Drills / Exercises -->
+          <section role="tabpanel" id="panel-drills" aria-labelledby="tab-drills" hidden class="flex flex-col gap-gutter-md">
+
+            <!-- Exercise 1 -->
+            <article class="chamfer-box p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <input type="checkbox" checked onchange="updateDrillCount()" aria-label="Отметить упражнение 1 выполненным" class="drill-check w-5 h-5 rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+                  <h2 data-design-text-token="title-lg" class="font-classical-display text-title-lg text-light-on-surface">1. Разминка: вынос руки без шага</h2>
+                </div>
+                <span class="px-3 py-1 chamfer-sm bg-light-surface-container-low font-mono text-mono-sm text-light-on-surface-variant tabular-nums">3 × 15 повторов</span>
+              </div>
+              <p class="font-classical-body text-body-md text-light-on-surface-variant pl-8">
+                Стоя в боевой стойке, плавно выпрямляйте вооружённую руку в цель без подъёма плеча. Следите, чтобы локоть не уходил в сторону.
+              </p>
+            </article>
+
+            <!-- Exercise 2 -->
+            <article class="chamfer-box p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <input type="checkbox" onchange="updateDrillCount()" aria-label="Отметить упражнение 2 выполненным" class="drill-check w-5 h-5 rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+                  <h2 data-design-text-token="title-lg" class="font-classical-display text-title-lg text-light-on-surface">2. Медленный выпад у зеркала</h2>
+                </div>
+                <span class="px-3 py-1 chamfer-sm bg-light-surface-variant font-mono text-mono-sm text-light-primary tabular-nums">3 × 10 повторов</span>
+              </div>
+              <p class="font-classical-body text-body-md text-light-on-surface-variant pl-8">
+                Выполняйте выпад с задержкой на 2 секунды в нижней точке. Проверяйте вертикальность голени передней ноги и прижатую заднюю стопу.
+              </p>
+              <div class="pl-8 pt-1">
+                <a href="lesson-player.html" class="inline-flex items-center gap-1 font-label text-label-md text-light-primary hover:underline">
+                  <span class="material-symbols-outlined text-title-sm" aria-hidden="true">play_circle</span>
+                  <span>Разобрано в уроке на 06:15</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Exercise 3 -->
+            <article class="chamfer-box p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <input type="checkbox" onchange="updateDrillCount()" aria-label="Отметить упражнение 3 выполненным" class="drill-check w-5 h-5 rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+                  <h2 data-design-text-token="title-lg" class="font-classical-display text-title-lg text-light-on-surface">3. Выпад + быстрый возврат в стойку</h2>
+                </div>
+                <span class="px-3 py-1 chamfer-sm bg-light-surface-container-low font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2 × 8 повторов</span>
+              </div>
+              <p class="font-classical-body text-body-md text-light-on-surface-variant pl-8">
+                Толчок передней пяткой и сгибание заднего колена для мгновенного возврата в исходную боевую стойку без завала корпуса.
+              </p>
+            </article>
+
+            <div class="flex justify-end pt-gutter-xs">
+              <button type="button" onclick="completeDrills()" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-2.5 notched-btn-primary hover:-container font-label text-label-lg transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">task_alt</span>
+                <span>Завершить комплекс (+40 XP)</span>
+              </button>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Right Rail (4 cols): Topic Completion & Mentor Hint -->
+        <aside class="xl:col-span-4 flex flex-col gap-gutter-lg">
+
+          <!-- Topic Status Card -->
+          <section aria-label="Прогресс по теме" class="chamfer-box p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="title-lg" class="font-classical-display text-title-lg text-light-on-surface">Прогресс по теме</h2>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between p-gutter-sm chamfer-sm bg-light-surface-container-low">
+                <span class="font-label text-label-md text-light-on-surface">Теоретический тест</span>
+                <span id="rail-quiz-score" class="font-mono text-mono-sm text-light-primary tabular-nums">0 / 5 верно</span>
+              </div>
+              <div class="flex items-center justify-between p-gutter-sm chamfer-sm bg-light-surface-container-low">
+                <span class="font-label text-label-md text-light-on-surface">Упражнения к теме</span>
+                <span id="rail-drill-count" class="font-mono text-mono-sm text-light-on-surface tabular-nums">1 / 3 выполнено</span>
+              </div>
+            </div>
+
+            <div class="p-gutter-md chamfer-sm bg-light-surface-variant/60 flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-primary shrink-0 mt-0.5" aria-hidden="true">lock_open</span>
+              <p class="font-classical-body text-body-sm text-light-on-surface">
+                Наберите минимум <strong>4 из 5</strong> в тесте, чтобы получить +80 XP и открыть урок «Четвёртая защита и рипост».
+              </p>
+            </div>
+          </section>
+
+          <!-- Mentor Hint Card -->
+          <section aria-label="Подсказка наставника" class="bg-light-surface-container-low chamfer-sm p-gutter-lg border border-light-outline-variant/60 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="img/topic-quiz-exercises/image_2.png" alt="Кристина Коршунова" class="w-11 h-11 chamfer-sm object-cover border border-light-outline-variant shrink-0">
+              <div>
+                <h2 data-design-text-token="title-md" class="font-classical-display text-title-md text-light-on-surface">Подсказка наставника</h2>
+                <p data-design-text-token="body-sm" class="font-classical-body text-body-sm text-light-on-surface-variant">Кристина Коршунова</p>
+              </div>
+            </div>
+
+            <p class="font-classical-body text-body-md text-light-on-surface leading-relaxed">
+              «Не гонитесь за длиной выпада в первые недели. Чистая последовательность &#34;рука → нога&#34; важнее максимальной растяжки.»
+            </p>
+
+            <a href="mentor-messages.html" class="w-full inline-flex items-center justify-center px-gutter-md py-2.5 notched-btn-outline text-light-primary font-label text-label-md transition-colors">
+              Задать вопрос наставнику
+            </a>
+          </section>
+
+        </aside>
+      </main>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" hidden role="status" class="fixed bottom-6 right-6 z-50 px-gutter-lg py-3 chamfer-sm bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-md shadow-lg">
+    Готово!
+  </div>
+
+  <script>
+    const questions = [
+      {
+        title: 'Что начинает движение при выполнении правильного прямого выпада?',
+        options: [
+          'Толчок задней ногой и наклон корпуса вперёд',
+          'Выпрямление вооружённой руки с опережением движения ног',
+          'Высокий подъём бедра передней ноги вверх'
+        ],
+        correct: 1,
+        explanation: 'Верно! Выпрямление руки всегда опережает движение ног — это делает атаку точной и незаметной.'
+      },
+      {
+        title: 'Как должна располагаться стопа задней ноги в момент выпада?',
+        options: [
+          'Полностью прижата к полу всей подошвой',
+          'Стоит на носке, пятка оторвана от дорожки',
+          'Развёрнута пяткой вперёд к сопернику'
+        ],
+        correct: 0,
+        explanation: 'Верно! Прижатая задняя стопа обеспечивает устойчивую опору и мощный возврат.'
+      },
+      {
+        title: 'Какое положение колена передней ноги считается безопасным в выпаде?',
+        options: [
+          'Колено уходит далеко вперёд за линию носка',
+          'Голень вертикальна, колено находится над пяткой/стопой',
+          'Нога полностью выпрямлена в колене'
+        ],
+        correct: 1,
+        explanation: 'Верно! Вертикальная голень защищает коленный сустав от перегрузки.'
+      },
+      {
+        title: 'За счёт чего выполняется быстрый возврат из выпада в боевую стойку?',
+        options: [
+          'Резкого наклона спины назад',
+          'Отталкивания передней стопой и сгибания заднего колена',
+          'Опускания вооружённой руки вниз'
+        ],
+        correct: 1,
+        explanation: 'Верно! Толчок передней ноги в сочетании со сгибанием заднего колена возвращает корпус в баланс.'
+      },
+      {
+        title: 'Зачем отрабатывать выпад в медленном темпе у зеркала?',
+        options: [
+          'Чтобы быстрее устать на разминке',
+          'Чтобы закрепить правильную последовательность «рука → нога» и угол колена',
+          'Чтобы увеличить вес клинка'
+        ],
+        correct: 1,
+        explanation: 'Верно! Медленный контроль формирует правильный двигательный навык без лишнего напряжения.'
+      }
+    ];
+
+    let currentQ = 0;
+    const answers = [null, null, null, null, null];
+
+    function loadQuestion(idx) {
+      currentQ = idx;
+      const q = questions[idx];
+      document.getElementById('q-badge').textContent = `Вопрос ${idx + 1} из ${questions.length}`;
+      document.getElementById('q-title').textContent = q.title;
+
+      document.querySelectorAll('.q-num').forEach((btn, i) => {
+        if (i === idx) {
+          btn.className = 'q-num w-8 h-8 chamfer-sm bg-light-primary text-light-on-primary font-mono text-mono-sm tabular-nums';
+        } else if (answers[i] !== null) {
+          btn.className = 'q-num w-8 h-8 chamfer-sm bg-light-surface-variant text-light-primary font-mono text-mono-sm tabular-nums';
+        } else {
+          btn.className = 'q-num w-8 h-8 chamfer-sm bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface font-mono text-mono-sm tabular-nums';
+        }
+      });
+
+      const optsContainer = document.getElementById('q-options');
+      optsContainer.innerHTML = '';
+      const letters = ['А', 'Б', 'В'];
+      q.options.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.onclick = () => selectOption(i);
+        const isChosen = answers[idx] === i;
+        btn.className = isChosen
+          ? 'text-left p-gutter-md chamfer-sm border-2 border-light-primary bg-light-surface-variant/40 font-classical-body text-body-md text-light-on-surface transition-colors'
+          : 'text-left p-gutter-md chamfer-sm border border-light-outline-variant hover:border-light-primary font-classical-body text-body-md text-light-on-surface transition-colors';
+        btn.textContent = `${letters[i]}. ${optText}`;
+        optsContainer.appendChild(btn);
+      });
+
+      const fb = document.getElementById('q-feedback');
+      if (answers[idx] !== null) {
+        fb.removeAttribute('hidden');
+        if (answers[idx] === q.correct) {
+          fb.textContent = q.explanation;
+          fb.className = 'p-gutter-md chamfer-sm font-classical-body text-body-md bg-light-surface-variant text-light-primary';
+        } else {
+          fb.textContent = 'Не совсем так. Попробуйте другой вариант или пересмотрите фрагмент урока.';
+          fb.className = 'p-gutter-md chamfer-sm font-classical-body text-body-md bg-light-error-container text-light-on-error-container';
+        }
+      } else {
+        fb.setAttribute('hidden', '');
+      }
+
+      const prevBtn = document.getElementById('q-prev-btn');
+      const spacer = document.getElementById('q-spacer');
+      if (idx === 0) {
+        prevBtn.setAttribute('hidden', '');
+        spacer.removeAttribute('hidden');
+      } else {
+        prevBtn.removeAttribute('hidden');
+        spacer.setAttribute('hidden', '');
+      }
+      document.getElementById('q-next-label').textContent = idx === questions.length - 1 ? 'Завершить тест' : 'Следующий вопрос';
+    }
+
+    function selectOption(optIdx) {
+      answers[currentQ] = optIdx;
+      loadQuestion(currentQ);
+      const score = answers.reduce((acc, val, i) => acc + (val === questions[i].correct ? 1 : 0), 0);
+      document.getElementById('rail-quiz-score').textContent = `${score} / 5 верно`;
+    }
+
+    function nextQuestion() {
+      if (currentQ < questions.length - 1) {
+        loadQuestion(currentQ + 1);
+      } else {
+        const score = answers.reduce((acc, val, i) => acc + (val === questions[i].correct ? 1 : 0), 0);
+        showToast(`Тест завершён: ${score} из 5! +80 XP`);
+      }
+    }
+
+    function prevQuestion() {
+      if (currentQ > 0) loadQuestion(currentQ - 1);
+    }
+
+    function switchSection(sec, btn) {
+      document.querySelectorAll('.sec-tab').forEach((el) => {
+        el.setAttribute('aria-selected', 'false');
+        el.setAttribute('tabindex', '-1');
+        el.className = 'sec-tab inline-flex items-center gap-gutter-xs px-gutter-md py-2 chamfer-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+      });
+      btn.setAttribute('aria-selected', 'true');
+      btn.setAttribute('tabindex', '0');
+      btn.className = 'sec-tab inline-flex items-center gap-gutter-xs px-gutter-md py-2 chamfer-sm bg-light-surface-container-lowest text-light-primary shadow-sm transition-colors duration-state-change';
+
+      if (sec === 'theory') {
+        document.getElementById('panel-theory').removeAttribute('hidden');
+        document.getElementById('panel-drills').setAttribute('hidden', '');
+      } else {
+        document.getElementById('panel-drills').removeAttribute('hidden');
+        document.getElementById('panel-theory').setAttribute('hidden', '');
+      }
+    }
+
+    function updateDrillCount() {
+      const checked = document.querySelectorAll('.drill-check:checked').length;
+      document.getElementById('rail-drill-count').textContent = `${checked} / 3 выполнено`;
+    }
+
+    function completeDrills() {
+      showToast('Комплекс упражнений засчитан! +40 XP');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.removeAttribute('hidden');
+      setTimeout(() => toast.setAttribute('hidden', ''), 3000);
+    }
+
+    loadQuestion(0);
+  </script>
+
+
+</body></html>

@@ -1,0 +1,412 @@
+<!DOCTYPE html><html lang="ru"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Программа курса (до покупки) — Кристина Коршунова</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B5122B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#8C001C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B5122B',
+        'light-on-primary-container': '#FFC5C3',
+        'light-secondary': '#88512E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB68C',
+        'light-on-secondary-container': '#7A4523',
+        'light-tertiary': '#004A5D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00637C',
+        'light-on-tertiary-container': '#95DDFA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EE',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF9EE',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF9EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE0',
+        'light-surface-container-high': '#EEE7DB',
+        'light-surface-container-highest': '#E8E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#FFDAD8',
+        'light-on-surface-variant': '#5B403F',
+        'light-outline': '#8F6F6E',
+        'light-outline-variant': '#E3BEBC',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#FFB3B1',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680012',
+        'dark-primary-container': '#B5122B',
+        'dark-on-primary-container': '#FFC5C3',
+        'dark-secondary': '#FFB68C',
+        'dark-on-secondary': '#502405',
+        'dark-secondary-container': '#6C3A19',
+        'dark-on-secondary-container': '#ECA57C',
+        'dark-tertiary': '#89D0ED',
+        'dark-on-tertiary': '#003544',
+        'dark-tertiary-container': '#00637C',
+        'dark-on-tertiary-container': '#95DDFA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130C',
+        'dark-on-background': '#E8E2D5',
+        'dark-surface': '#15130C',
+        'dark-surface-dim': '#15130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A21',
+        'dark-surface-container-highest': '#38352C',
+        'dark-on-surface': '#E8E2D5',
+        'dark-surface-variant': '#5B403F',
+        'dark-on-surface-variant': '#E3BEBC',
+        'dark-outline': '#AA8987',
+        'dark-outline-variant': '#5B403F',
+        'dark-inverse-surface': '#E8E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#BA172E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Serif"', 'sans-serif'],
+        'body': ['"PT Serif"', 'sans-serif'],
+        'label': ['"PT Serif"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .font-classical-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-classical-body { font-family: 'Spectral', Georgia, serif; }
+    .notched-btn-primary {
+      isolation: isolate; color: #FFF8EB;
+      filter: drop-shadow(0 2px 4px rgba(30, 27, 20, 0.14));
+      transition: color 0.2s ease, filter 0.2s ease;
+    }
+    .notched-btn-primary:not(.absolute) { position: relative; }
+    .notched-btn-primary::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #C59B5F;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-primary::after {
+      content: ''; position: absolute; inset: 1.5px; z-index: -1;
+      background: linear-gradient(180deg, #8A0F24 0%, #610817 100%);
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+      box-shadow: inset 0 1px 0 rgba(245, 222, 175, 0.25);
+      transition: background 0.2s ease;
+    }
+    .notched-btn-primary:hover::before { background-color: #DFB97A; }
+    .notched-btn-primary:hover::after { background: linear-gradient(180deg, #A3142C 0%, #750B1D 100%); }
+    .notched-btn-outline {
+      position: relative; isolation: isolate; color: #1E1B14;
+      transition: color 0.2s ease;
+    }
+    .notched-btn-outline::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #E3BEBC;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-outline::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #FFFFFF;
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+    }
+    .notched-btn-outline:hover { color: #8C001C; }
+    .notched-btn-outline:hover::before { background-color: #8C001C; }
+    .chamfer-box { position: relative; isolation: isolate; }
+    .chamfer-box::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: rgba(227, 190, 188, 0.85);
+      clip-path: polygon(11px 0%, calc(100% - 11px) 0%, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0% calc(100% - 11px), 0% 11px);
+    }
+    .chamfer-box::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #FFFFFF;
+      clip-path: polygon(10.5px 0%, calc(100% - 10.5px) 0%, 100% 10.5px, 100% calc(100% - 10.5px), calc(100% - 10.5px) 100%, 10.5px 100%, 0% calc(100% - 10.5px), 0% 10.5px);
+    }
+    .chamfer-sm {
+      clip-path: polygon(7px 0%, calc(100% - 7px) 0%, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0% calc(100% - 7px), 0% 7px);
+    }
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; overflow: hidden; white-space: nowrap; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-classical-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Horizontal Navigation Bar -->
+    <nav aria-label="Основная навигация" class="sticky top-0 z-30 bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant/60">
+      <div class="max-w-7xl w-full mx-auto px-gutter-lg py-3 flex flex-wrap lg:flex-nowrap items-center justify-between gap-3">
+        <a href="student-dashboard.html" class="flex items-center gap-2.5 shrink-0 whitespace-nowrap">
+          <span class="w-8 h-8 chamfer-sm bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">swords</span>
+          </span>
+          <span data-design-text-token="title-md" class="font-classical-display text-title-md text-light-on-surface leading-tight">Кристина Коршунова</span>
+        </a>
+
+        <div class="flex flex-wrap items-center gap-1">
+          <a href="student-dashboard.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+            <span data-design-text-token="label-lg">Обучение</span>
+          </a>
+          <a href="video-catalog.html" class="flex items-center gap-1.5 px-3.5 py-1.5 notched-btn-primary font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_circle</span>
+            <span data-design-text-token="label-lg">Видеоуроки</span>
+          </a>
+          <a href="topic-quiz-exercises.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">assignment_turned_in</span>
+            <span data-design-text-token="label-lg">Задания и тесты</span>
+          </a>
+          <a href="mentor-messages.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Наставник</span>
+            <span class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 chamfer-sm bg-light-secondary text-light-on-secondary font-mono text-label-sm tabular-nums">2</span>
+          </a>
+          <a href="user-profile.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span data-design-text-token="label-lg">Профиль</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <a href="courses-gallery.html" class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-md whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">arrow_back</span>
+            <span>К галерее</span>
+          </a>
+          <a href="user-profile.html" class="flex items-center gap-2 pl-1 pr-3 py-1 notched-btn-outline whitespace-nowrap">
+            <img src="img/course-program/image_1.png" alt="Артём Волков" class="w-7 h-7 object-cover chamfer-sm border border-light-primary/40">
+            <span class="hidden sm:inline font-classical-body text-title-sm text-light-on-surface">Артём Волков</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-gutter-lg lg:p-gutter-xl max-w-6xl w-full mx-auto flex flex-col gap-gutter-xl">
+
+      <!-- Course Hero Overview (Pre-Purchase) -->
+      <section aria-label="Описание курса до покупки" class="chamfer-box p-gutter-lg lg:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-1 chamfer-sm bg-light-surface-variant text-light-primary font-label text-label-sm">Иберийская традиция</span>
+            <span class="px-2.5 py-1 chamfer-sm bg-light-surface-container-low text-light-on-surface-variant font-mono text-mono-sm tabular-nums">4 модуля · 12 видеоуроков</span>
+            <span class="px-2.5 py-1 chamfer-sm bg-light-surface-container-low text-light-secondary font-label text-label-sm">Доступ навсегда</span>
+          </div>
+
+          <h1 data-design-text-token="headline-lg" class="font-classical-display text-headline-lg text-light-on-surface leading-tight">
+            Монтанте: искусство двуручного меча
+          </h1>
+          <p data-design-text-token="body-lg" class="font-classical-body text-body-lg text-light-on-surface-variant leading-relaxed">
+            Системный курс по работе с длинным двуручным клинком по трактатам Диего Гомеса де Фигейредо. Вы научитесь управлять инерцией меча, строить непрерывные траектории и удерживать дистанцию.
+          </p>
+
+          <div class="grid grid-cols-3 gap-gutter-md pt-2 border-t border-light-outline-variant/50">
+            <div class="flex flex-col">
+              <span class="font-mono text-title-md text-light-primary tabular-nums">6 недель</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant">Средний темп</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-mono text-title-md text-light-primary tabular-nums">4 разбора</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant">Видео от наставника</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-mono text-title-md text-light-primary tabular-nums">3 900 ₽</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant">Полный курс</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-1">
+            <a href="lesson-store-select.html" class="notched-btn-primary inline-flex items-center gap-2 px-6 py-3 font-label text-label-lg">
+              <span>Выбрать пакет и открыть доступ</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="#preview-lesson" class="notched-btn-outline inline-flex items-center gap-2 px-5 py-3 font-label text-label-md">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">play_circle</span>
+              <span>Смотреть бесплатный урок</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col gap-3">
+          <div class="relative h-64 lg:h-72 chamfer-sm overflow-hidden border border-light-outline-variant/60 bg-light-surface-container">
+            <img src="img/course-program/image_2.png" alt="Гравюра с двуручным мечом монтанте" class="w-full h-full object-cover">
+            <span class="absolute bottom-3 left-3 px-3 py-1 chamfer-sm bg-light-inverse-surface/85 text-light-inverse-on-surface font-mono text-mono-sm">Урок 1 открыт бесплатно</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Free Preview Lesson + Equipment Requirements -->
+      <section id="preview-lesson" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+        <div class="lg:col-span-7 chamfer-box p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-sm text-light-primary uppercase tracking-wider">Открытый вводный урок</span>
+            <h2 data-design-text-token="headline-sm" class="font-classical-display text-headline-sm text-light-on-surface">Урок 1: Баланс, хват и безопасный радиус зала</h2>
+            <p class="font-classical-body text-body-md text-light-on-surface-variant">Посмотрите первые 11 минут курса бесплатно: разбор точек опоры, работа кистей при смене плоскости и тренировка без тяжёлого клинка дома.</p>
+          </div>
+          <div class="relative h-48 chamfer-sm overflow-hidden bg-light-inverse-surface flex items-center justify-center">
+            <img src="img/course-program/image_3.png" alt="Вводный урок по монтанте" class="w-full h-full object-cover opacity-80">
+            <a href="lesson-player.html" class="absolute px-5 py-2.5 notched-btn-primary inline-flex items-center gap-2 font-label text-label-md shadow-lg">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+              <span>Смотреть превью (11:20)</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="lg:col-span-5 chamfer-box p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-3">
+            <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Что понадобится</span>
+            <h2 data-design-text-token="headline-sm" class="font-classical-display text-headline-sm text-light-on-surface">Требования к экипировке</h2>
+            <ul class="flex flex-col gap-2.5 font-classical-body text-body-md text-light-on-surface-variant">
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-title-md text-success shrink-0" aria-hidden="true">check_circle</span>
+                <span>Для модулей 1–2 достаточно тренировочной палки 140–160 см или федершверта.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-title-md text-success shrink-0" aria-hidden="true">check_circle</span>
+                <span>Защитные перчатки и свободное пространство радиусом 2.5 метра.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0" aria-hidden="true">info</span>
+                <span>Стальной монтанте потребуется только с Модуля 4 при работе в зале.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="pt-3 border-t border-light-outline-variant/50 flex items-center gap-3">
+            <img src="img/course-program/image_4.png" alt="Кристина Коршунова" class="w-10 h-10 object-cover chamfer-sm border border-light-primary/40">
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm text-light-on-surface">Кристина Коршунова</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant">Автор курса · Старший наставник</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Syllabus Breakdown -->
+      <section aria-label="Программа модулей курса" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-end justify-between gap-2">
+          <div>
+            <h2 data-design-text-token="headline-md" class="font-classical-display text-headline-md text-light-on-surface">Программа курса по модулям</h2>
+            <p class="font-classical-body text-body-md text-light-on-surface-variant">4 последовательных модуля с тестами и видеопроверкой</p>
+          </div>
+          <span class="font-mono text-mono-sm text-light-primary tabular-nums">Всего 12 уроков · 4 теста</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+          <article class="chamfer-box p-gutter-lg flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-light-primary">Модуль 1 · 3 урока</span>
+              <span class="px-2 py-0.5 chamfer-sm bg-success text-on-success font-label text-label-sm">Урок 1 открыт</span>
+            </div>
+            <h3 class="font-classical-display text-title-lg text-light-on-surface">Хват, инерция и базовые круги</h3>
+            <p class="font-classical-body text-body-md text-light-on-surface-variant">Принцип маятника, перехват руками у гарды и мягкое торможение клинка корпусом.</p>
+          </article>
+
+          <article class="chamfer-box p-gutter-lg flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-light-primary">Модуль 2 · 3 урока</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant">После покупки</span>
+            </div>
+            <h3 class="font-classical-display text-title-lg text-light-on-surface">Простые правила Фигейредо (I–IV)</h3>
+            <p class="font-classical-body text-body-md text-light-on-surface-variant">Удержание узкого прохода, круговая защита и диагональные переходы по шагу.</p>
+          </article>
+
+          <article class="chamfer-box p-gutter-lg flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-light-primary">Модуль 3 · 3 урока</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant">После покупки</span>
+            </div>
+            <h3 class="font-classical-display text-title-lg text-light-on-surface">Смена траекторий и работа на два фронта</h3>
+            <p class="font-classical-body text-body-md text-light-on-surface-variant">Комбинации восходящих и нисходящих ударов без потери темпа и равновесия.</p>
+          </article>
+
+          <article class="chamfer-box p-gutter-lg flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-light-primary">Модуль 4 · 3 урока</span>
+              <span class="font-label text-label-sm text-light-secondary">Разбор наставника</span>
+            </div>
+            <h3 class="font-classical-display text-title-lg text-light-on-surface">Итоговая связка и аттестация</h3>
+            <p class="font-classical-body text-body-md text-light-on-surface-variant">Запись контрольной связки, разбор видео с Кристиной и получение сертификата.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

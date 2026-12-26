@@ -1,0 +1,844 @@
+<!DOCTYPE html><html lang="ru"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Визуальный тест: позиции фехтовальщика — Кристина Коршунова</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B5122B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#8C001C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B5122B',
+        'light-on-primary-container': '#FFC5C3',
+        'light-secondary': '#88512E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB68C',
+        'light-on-secondary-container': '#7A4523',
+        'light-tertiary': '#004A5D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00637C',
+        'light-on-tertiary-container': '#95DDFA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EE',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF9EE',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF9EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE0',
+        'light-surface-container-high': '#EEE7DB',
+        'light-surface-container-highest': '#E8E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#FFDAD8',
+        'light-on-surface-variant': '#5B403F',
+        'light-outline': '#8F6F6E',
+        'light-outline-variant': '#E3BEBC',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#FFB3B1',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680012',
+        'dark-primary-container': '#B5122B',
+        'dark-on-primary-container': '#FFC5C3',
+        'dark-secondary': '#FFB68C',
+        'dark-on-secondary': '#502405',
+        'dark-secondary-container': '#6C3A19',
+        'dark-on-secondary-container': '#ECA57C',
+        'dark-tertiary': '#89D0ED',
+        'dark-on-tertiary': '#003544',
+        'dark-tertiary-container': '#00637C',
+        'dark-on-tertiary-container': '#95DDFA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130C',
+        'dark-on-background': '#E8E2D5',
+        'dark-surface': '#15130C',
+        'dark-surface-dim': '#15130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A21',
+        'dark-surface-container-highest': '#38352C',
+        'dark-on-surface': '#E8E2D5',
+        'dark-surface-variant': '#5B403F',
+        'dark-on-surface-variant': '#E3BEBC',
+        'dark-outline': '#AA8987',
+        'dark-outline-variant': '#5B403F',
+        'dark-inverse-surface': '#E8E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#BA172E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Serif"', 'sans-serif'],
+        'body': ['"PT Serif"', 'sans-serif'],
+        'label': ['"PT Serif"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .font-classical-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-classical-body { font-family: 'Spectral', Georgia, serif; }
+    .notched-btn-primary {
+      isolation: isolate; color: #FFF8EB;
+      filter: drop-shadow(0 2px 4px rgba(30, 27, 20, 0.14));
+      transition: color 0.2s ease, filter 0.2s ease;
+    }
+    .notched-btn-primary:not(.absolute) { position: relative; }
+    .notched-btn-primary::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #C59B5F;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-primary::after {
+      content: ''; position: absolute; inset: 1.5px; z-index: -1;
+      background: linear-gradient(180deg, #8A0F24 0%, #610817 100%);
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+      box-shadow: inset 0 1px 0 rgba(245, 222, 175, 0.25);
+      transition: background 0.2s ease;
+    }
+    .notched-btn-primary:hover::before { background-color: #DFB97A; }
+    .notched-btn-primary:hover::after { background: linear-gradient(180deg, #A3142C 0%, #750B1D 100%); }
+    .notched-btn-outline {
+      position: relative; isolation: isolate; color: #1E1B14;
+      transition: color 0.2s ease;
+    }
+    .notched-btn-outline::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #E3BEBC;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-outline::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #FFFFFF;
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+    }
+    .notched-btn-outline:hover { color: #8C001C; }
+    .notched-btn-outline:hover::before { background-color: #8C001C; }
+
+    .chamfer-box {
+      position: relative; isolation: isolate;
+    }
+    .chamfer-box::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: rgba(227, 190, 188, 0.85);
+      clip-path: polygon(11px 0%, calc(100% - 11px) 0%, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0% calc(100% - 11px), 0% 11px);
+    }
+    .chamfer-box::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #FFFFFF;
+      clip-path: polygon(10.5px 0%, calc(100% - 10.5px) 0%, 100% 10.5px, 100% calc(100% - 10.5px), calc(100% - 10.5px) 100%, 10.5px 100%, 0% calc(100% - 10.5px), 0% 10.5px);
+    }
+    .chamfer-sm {
+      clip-path: polygon(7px 0%, calc(100% - 7px) 0%, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0% calc(100% - 7px), 0% 7px);
+    }
+
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-classical-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Horizontal Navigation Bar -->
+    <nav aria-label="Основная навигация" class="sticky top-0 z-30 bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant/60">
+      <div class="max-w-7xl w-full mx-auto px-gutter-lg py-3 flex flex-wrap lg:flex-nowrap items-center justify-between gap-3">
+        <!-- Brand Mark -->
+        <a href="student-dashboard.html" class="flex items-center gap-2.5 shrink-0 whitespace-nowrap">
+          <span class="w-8 h-8 chamfer-sm bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">swords</span>
+          </span>
+          <span data-design-text-token="title-md" class="font-classical-display text-title-md text-light-on-surface leading-tight">Кристина Коршунова</span>
+        </a>
+
+        <!-- Primary Navigation Links -->
+        <div class="flex flex-wrap items-center gap-1">
+          <a href="student-dashboard.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg transition-colors whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+            <span data-design-text-token="label-lg">Обучение</span>
+          </a>
+          <a href="video-catalog.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg transition-colors whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+            <span data-design-text-token="label-lg">Видеоуроки</span>
+          </a>
+          <a href="topic-quiz-exercises.html" class="flex items-center gap-1.5 px-3.5 py-1.5 notched-btn-primary font-label text-label-lg transition-colors whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">assignment_turned_in</span>
+            <span data-design-text-token="label-lg">Задания и тесты</span>
+          </a>
+          <a href="mentor-messages.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg transition-colors whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Наставник</span>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 chamfer-sm bg-light-secondary text-light-on-secondary font-mono tabular-nums">
+              <span data-design-text-token="label-sm" class="text-label-sm">2</span>
+            </span>
+          </a>
+          <a href="user-profile.html" class="flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline font-label text-label-lg transition-colors whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span data-design-text-token="label-lg">Профиль</span>
+          </a>
+        </div>
+
+        <!-- Right Utility Cluster -->
+        <div class="flex items-center gap-2 shrink-0">
+          <a href="registration-onboarding.html" class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 notched-btn-outline text-label-md font-label transition-colors whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">explore</span>
+            <span data-design-text-token="label-md">Гид</span>
+          </a>
+
+          <a href="user-profile.html" data-component-id="avatar-editable" data-component-type="avatar" data-component-variant="editable" aria-label="Профиль ученика" class="flex items-center gap-2 pl-1 pr-3 py-1 notched-btn-outline transition-colors whitespace-nowrap">
+            <img src="img/topic-quiz-visual/image_1.png" alt="Артём Волков" class="w-7 h-7 object-cover chamfer-sm border border-light-primary/40">
+            <span data-design-text-token="title-sm" class="hidden sm:inline font-classical-body text-title-sm text-light-on-surface">Артём Волков</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Detail Content -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- Contextual Detail Header -->
+      <header class="bg-light-surface-container-lowest/90 border-b border-light-outline-variant/50 px-gutter-lg lg:px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <a href="topic-quiz-exercises.html" class="inline-flex items-center gap-1.5 px-3 py-2 notched-btn-outline font-label text-label-md transition-colors shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span>К заданиям</span>
+          </a>
+          <div class="min-w-0">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-primary">Тема 4 · 5 вариантов заданий</span>
+              <span class="text-light-on-surface-variant text-label-sm">·</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">+150 XP за всё</span>
+            </div>
+            <h1 data-design-text-token="headline-sm" class="font-classical-display text-headline-sm text-light-on-surface truncate">Позиции фехтовальщика: 5 форматов заданий</h1>
+          </div>
+        </div>
+
+        <!-- Single Contextual Action -->
+        <a href="lesson-player.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-2.5 notched-btn-outline font-label text-label-md transition-colors shrink-0">
+          <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">play_circle</span>
+          <span>Вернуться к видео</span>
+        </a>
+      </header>
+
+      <!-- Main Grid: Interactive Quiz & Drills (8 cols) + Topic Progress Rail (4 cols) -->
+      <main class="flex-1 p-gutter-lg lg:p-gutter-xl pb-24 grid grid-cols-1 xl:grid-cols-12 gap-gutter-lg items-start max-w-7xl w-full mx-auto">
+
+        <!-- Left / Center Column (8 cols): 5 Distinct Assignment Variants -->
+        <div class="xl:col-span-8 flex flex-col gap-gutter-lg min-w-0">
+
+          <!-- Quick Jump Pills for 5 Assignment Variants -->
+          <div class="chamfer-box p-gutter-md flex flex-wrap items-center gap-gutter-xs" role="navigation" aria-label="Варианты заданий">
+            <a href="#variant-1" class="px-3 py-1.5 notched-btn-primary font-label text-label-md transition-colors">1. Визуальный выбор</a>
+            <a href="#variant-2" class="px-3 py-1.5 notched-btn-outline font-label text-label-md transition-colors">2. Сопоставление</a>
+            <a href="#variant-3" class="px-3 py-1.5 notched-btn-outline font-label text-label-md transition-colors">3. Заполнение пропусков</a>
+            <a href="#variant-4" class="px-3 py-1.5 notched-btn-outline font-label text-label-md transition-colors">4. Разбор ошибки</a>
+            <a href="#variant-5" class="px-3 py-1.5 notched-btn-outline font-label text-label-md transition-colors">5. Практика у зеркала</a>
+          </div>
+
+          <!-- VARIANT 1: Visual SVG Diagram Selection -->
+          <section id="variant-1" aria-label="Вариант 1: Визуальный выбор схемы" class="chamfer-box p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant/40">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-2.5 py-1 chamfer-sm bg-light-surface-variant text-light-primary font-mono text-mono-sm">Вариант 1 из 5</span>
+                <span class="font-label text-label-md text-light-on-surface-variant">Визуальный выбор · Автопроверка</span>
+              </div>
+              <span id="status-v1" class="font-mono text-mono-sm text-light-primary tabular-nums">+30 XP</span>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <h2 id="q-title" data-design-text-token="title-lg" class="font-classical-display text-title-lg text-light-on-surface">
+                Выберите правильную схему положения стоп в боевой стойке (вид сверху):
+              </h2>
+              <div class="flex items-center gap-1" role="group" aria-label="Вопросы визуального блока">
+                <button type="button" onclick="loadQuestion(0)" class="q-num w-7 h-7 chamfer-sm bg-light-primary text-light-on-primary font-mono text-mono-sm tabular-nums">1</button>
+                <button type="button" onclick="loadQuestion(1)" class="q-num w-7 h-7 chamfer-sm bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface font-mono text-mono-sm tabular-nums">2</button>
+                <button type="button" onclick="loadQuestion(2)" class="q-num w-7 h-7 chamfer-sm bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface font-mono text-mono-sm tabular-nums">3</button>
+              </div>
+            </div>
+
+            <div id="q-options" class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md items-stretch">
+              <!-- Populated by JS with schematic SVG cards -->
+            </div>
+
+            <div id="q-feedback" hidden class="p-gutter-md chamfer-sm font-classical-body text-body-md"></div>
+          </section>
+
+          <!-- VARIANT 2: Matching Positions & Rules -->
+          <section id="variant-2" aria-label="Вариант 2: Сопоставление позиций" class="chamfer-box p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant/40">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-2.5 py-1 chamfer-sm bg-light-surface-variant text-light-primary font-mono text-mono-sm">Вариант 2 из 5</span>
+                <span class="font-label text-label-md text-light-on-surface-variant">Сопоставление · Автопроверка</span>
+              </div>
+              <span id="status-v2" class="font-mono text-mono-sm text-light-primary tabular-nums">+30 XP</span>
+            </div>
+
+            <h2 data-design-text-token="title-lg" class="font-classical-display text-title-lg text-light-on-surface">
+              Сопоставьте позицию фехтовальщика с её биомеханическим правилом:
+            </h2>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-sm items-center p-gutter-sm chamfer-sm bg-light-surface-container-low">
+                <span class="sm:col-span-5 font-label text-label-md text-light-on-surface">1. Боевая стойка</span>
+                <select id="match-1" aria-label="Правило для боевой стойки" class="sm:col-span-7 chamfer-sm border-light-outline-variant bg-light-surface text-light-on-surface font-classical-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                  <option value>Выберите правило...</option>
+                  <option value="90">Стопы под углом 90°, вес распределён равномерно</option>
+                  <option value="arm">Начинается с выпрямления руки раньше толчка ног</option>
+                  <option value="quarte">Гарда смещена влево, закрывая внутренний сектор</option>
+                </select>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-sm items-center p-gutter-sm chamfer-sm bg-light-surface-container-low">
+                <span class="sm:col-span-5 font-label text-label-md text-light-on-surface">2. Прямой выпад</span>
+                <select id="match-2" aria-label="Правило для прямого выпада" class="sm:col-span-7 chamfer-sm border-light-outline-variant bg-light-surface text-light-on-surface font-classical-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                  <option value>Выберите правило...</option>
+                  <option value="90">Стопы под углом 90°, вес распределён равномерно</option>
+                  <option value="arm">Начинается с выпрямления руки раньше толчка ног</option>
+                  <option value="quarte">Гарда смещена влево, закрывая внутренний сектор</option>
+                </select>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-sm items-center p-gutter-sm chamfer-sm bg-light-surface-container-low">
+                <span class="sm:col-span-5 font-label text-label-md text-light-on-surface">3. Четвёртая защита</span>
+                <select id="match-3" aria-label="Правило для четвёртой защиты" class="sm:col-span-7 chamfer-sm border-light-outline-variant bg-light-surface text-light-on-surface font-classical-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                  <option value>Выберите правило...</option>
+                  <option value="90">Стопы под углом 90°, вес распределён равномерно</option>
+                  <option value="arm">Начинается с выпрямления руки раньше толчка ног</option>
+                  <option value="quarte">Гарда смещена влево, закрывая внутренний сектор</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="match-feedback" hidden class="p-gutter-sm chamfer-sm font-classical-body text-body-md"></div>
+
+            <div class="flex justify-end">
+              <button type="button" onclick="checkMatching()" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-2 notched-btn-primary hover:-container font-label text-label-md transition-colors">
+                <span>Проверить сопоставление</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- VARIANT 3: Fill in the Blanks -->
+          <section id="variant-3" aria-label="Вариант 3: Заполнение пропусков" class="chamfer-box p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant/40">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-2.5 py-1 chamfer-sm bg-light-surface-variant text-light-primary font-mono text-mono-sm">Вариант 3 из 5</span>
+                <span class="font-label text-label-md text-light-on-surface-variant">Заполнение пропусков · Автопроверка</span>
+              </div>
+              <span id="status-v3" class="font-mono text-mono-sm text-light-primary tabular-nums">+30 XP</span>
+            </div>
+
+            <h2 data-design-text-token="title-lg" class="font-classical-display text-title-lg text-light-on-surface">
+              Вставьте пропущенные термины в правило выполнения выпада:
+            </h2>
+
+            <div class="p-gutter-md chamfer-sm bg-light-surface-container-low font-classical-body text-body-md text-light-on-surface leading-loose">
+              «В нижней точке выпада голень передней ноги образует угол
+              <select id="blank-1" aria-label="Угол голени" class="inline-block mx-1 px-2 py-1 chamfer-sm border-light-outline-variant bg-light-surface font-mono text-mono-sm text-light-primary">
+                <option value>...</option>
+                <option value="45">45°</option>
+                <option value="90">90°</option>
+                <option value="120">120°</option>
+              </select>
+              к полу, задняя нога полностью выпрямлена, а её
+              <select id="blank-2" aria-label="Часть стопы задней ноги" class="inline-block mx-1 px-2 py-1 chamfer-sm border-light-outline-variant bg-light-surface font-classical-body text-body-md text-light-primary">
+                <option value>...</option>
+                <option value="heel">пятка</option>
+                <option value="toe">носок</option>
+              </select>
+              плотно прижата к дорожке.»
+            </div>
+
+            <div id="blank-feedback" hidden class="p-gutter-sm chamfer-sm font-classical-body text-body-md"></div>
+
+            <div class="flex justify-end">
+              <button type="button" onclick="checkBlanks()" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-2 notched-btn-primary hover:-container font-label text-label-md transition-colors">
+                <span>Проверить пропуски</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- VARIANT 4: Open-ended Error Analysis (Mentor Review) -->
+          <section id="variant-4" aria-label="Вариант 4: Разбор ошибки (открытый ответ)" class="chamfer-box p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant/40">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-2.5 py-1 chamfer-sm bg-light-surface-variant text-light-primary font-mono text-mono-sm">Вариант 4 из 5</span>
+                <span class="font-label text-label-md text-light-on-surface-variant">Открытый ответ · Проверка наставником</span>
+              </div>
+              <span id="status-v4" class="font-mono text-mono-sm text-light-primary tabular-nums">+30 XP</span>
+            </div>
+
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-classical-display text-title-lg text-light-on-surface">
+                Разбор ошибки по описанию
+              </h2>
+              <p class="font-classical-body text-body-md text-light-on-surface-variant mt-1">
+                Ситуация: «При быстром выпаде колено передней ноги уходит далеко вперёд носка, а корпус заваливается». Укажите причину и способ исправления.
+              </p>
+            </div>
+
+            <textarea id="open-answer" rows="3" placeholder="Напишите разбор: например, слишком короткий вынос стопы, нужно толкаться задней ногой..." class="w-full chamfer-sm border-light-outline-variant bg-light-surface text-light-on-surface font-classical-body text-body-md focus:border-light-primary focus:ring-light-primary"></textarea>
+
+            <div id="open-feedback" hidden class="p-gutter-sm chamfer-sm font-classical-body text-body-md"></div>
+
+            <div class="flex justify-end">
+              <button type="button" onclick="submitOpenAnswer()" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-2 notched-btn-primary font-label text-label-md transition-colors">
+                <span>Отправить наставнику</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- VARIANT 5: Practical Mirror Drill Checklist -->
+          <section id="variant-5" aria-label="Вариант 5: Практическое упражнение с чек-листом" class="chamfer-box p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant/40">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-2.5 py-1 chamfer-sm bg-light-surface-variant text-light-primary font-mono text-mono-sm">Вариант 5 из 5</span>
+                <span class="font-label text-label-md text-light-on-surface-variant">Практика у зеркала · Самоконтроль</span>
+              </div>
+              <span id="status-v5" class="font-mono text-mono-sm text-light-primary tabular-nums">+30 XP</span>
+            </div>
+
+            <h2 data-design-text-token="title-lg" class="font-classical-display text-title-lg text-light-on-surface">
+              Комплекс у зеркала: контроль стойки и возврата (3 × 8 повторов)
+            </h2>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <label class="flex items-start gap-gutter-sm p-gutter-sm chamfer-sm bg-light-surface-container-low cursor-pointer">
+                <input type="checkbox" checked onchange="updateDrillCount()" class="drill-check mt-0.5 w-5 h-5 rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+                <span class="font-classical-body text-body-md text-light-on-surface">1. Встаньте боком к зеркалу и проверьте угол 90° между стопами.</span>
+              </label>
+              <label class="flex items-start gap-gutter-sm p-gutter-sm chamfer-sm bg-light-surface-container-low cursor-pointer">
+                <input type="checkbox" onchange="updateDrillCount()" class="drill-check mt-0.5 w-5 h-5 rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+                <span class="font-classical-body text-body-md text-light-on-surface">2. Выполните 8 медленных выпадов с задержкой в нижней точке на 2 секунды.</span>
+              </label>
+              <label class="flex items-start gap-gutter-sm p-gutter-sm chamfer-sm bg-light-surface-container-low cursor-pointer">
+                <input type="checkbox" onchange="updateDrillCount()" class="drill-check mt-0.5 w-5 h-5 rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+                <span class="font-classical-body text-body-md text-light-on-surface">3. Вернитесь в стойку толчком передней пятки без наклона корпуса.</span>
+              </label>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span id="rail-drill-count" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">1 / 3 шага отмечено</span>
+              <!-- COMPONENT: button-primary -->
+              <button type="button" onclick="completeDrills()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-2 notched-btn-primary hover:-container font-label text-label-md transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">task_alt</span>
+                <span data-design-text-token="label-md">Завершить практику</span>
+              </button>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Right Rail (4 cols): Topic Completion & Mentor Hint -->
+        <aside class="xl:col-span-4 flex flex-col gap-gutter-lg">
+
+          <!-- Topic Status Card -->
+          <section aria-label="Прогресс по теме" class="chamfer-box p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="title-lg" class="font-classical-display text-title-lg text-light-on-surface">Прогресс по 5 вариантам</h2>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between p-gutter-sm chamfer-sm bg-light-surface-container-low">
+                <span class="font-label text-label-md text-light-on-surface">Выполнено форматов</span>
+                <span id="rail-variants-done" class="font-mono text-mono-sm text-light-primary tabular-nums">0 / 5</span>
+              </div>
+              <div class="flex items-center justify-between p-gutter-sm chamfer-sm bg-light-surface-container-low">
+                <span class="font-label text-label-md text-light-on-surface">Визуальные схемы</span>
+                <span id="rail-quiz-score" class="font-mono text-mono-sm text-light-on-surface tabular-nums">0 / 3 верно</span>
+              </div>
+            </div>
+
+            <div class="p-gutter-md chamfer-sm bg-light-surface-variant/60 flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-primary shrink-0 mt-0.5" aria-hidden="true">lock_open</span>
+              <p class="font-classical-body text-body-sm text-light-on-surface">
+                Выполните все <strong>5 форматов заданий</strong>, чтобы закрепить тему и открыть следующий модуль.
+              </p>
+            </div>
+          </section>
+
+          <!-- Mentor Hint Card -->
+          <section aria-label="Подсказка наставника" class="bg-light-surface-container-low chamfer-sm p-gutter-lg border border-light-outline-variant/60 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="img/topic-quiz-visual/image_2.png" alt="Кристина Коршунова" class="w-11 h-11 chamfer-sm object-cover border border-light-outline-variant shrink-0">
+              <div>
+                <h2 data-design-text-token="title-md" class="font-classical-display text-title-md text-light-on-surface">Подсказка наставника</h2>
+                <p data-design-text-token="body-sm" class="font-classical-body text-body-sm text-light-on-surface-variant">Кристина Коршунова</p>
+              </div>
+            </div>
+
+            <p class="font-classical-body text-body-md text-light-on-surface leading-relaxed">
+              «Не гонитесь за длиной выпада в первые недели. Чистая последовательность &#34;рука → нога&#34; важнее максимальной растяжки.»
+            </p>
+
+            <a href="mentor-messages.html" class="w-full inline-flex items-center justify-center px-gutter-md py-2.5 notched-btn-outline text-light-primary font-label text-label-md transition-colors">
+              Задать вопрос наставнику
+            </a>
+          </section>
+
+        </aside>
+      </main>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" hidden role="status" class="fixed bottom-6 right-6 z-50 px-gutter-lg py-3 chamfer-sm bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-md shadow-lg">
+    Готово!
+  </div>
+
+  <script>
+    const svgDiagrams = {
+      feetParallel: `
+        <svg viewBox="0 0 180 120" class="w-full h-28" aria-hidden="true">
+          <line x1="20" y1="60" x2="160" y2="60" stroke="#8F6F6E" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <rect x="42" y="40" width="38" height="16" rx="8" fill="#8C001C"/>
+          <rect x="98" y="64" width="38" height="16" rx="8" fill="#8C001C"/>
+          <text x="90" y="106" text-anchor="middle" fill="#5B403F" font-size="11" font-family="PT Serif">Стопы параллельны</text>
+        </svg>`,
+      feetRightAngle: `
+        <svg viewBox="0 0 180 120" class="w-full h-28" aria-hidden="true">
+          <line x1="20" y1="60" x2="160" y2="60" stroke="#8F6F6E" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <rect x="46" y="42" width="16" height="38" rx="8" fill="#8C001C"/>
+          <rect x="96" y="52" width="40" height="16" rx="8" fill="#8C001C"/>
+          <path d="M 66 60 L 82 60" stroke="#88512E" stroke-width="2" stroke-dasharray="2 2"/>
+          <text x="90" y="106" text-anchor="middle" fill="#5B403F" font-size="11" font-family="PT Serif">Угол 90° между стопами</text>
+        </svg>`,
+      feetInward: `
+        <svg viewBox="0 0 180 120" class="w-full h-28" aria-hidden="true">
+          <line x1="20" y1="60" x2="160" y2="60" stroke="#8F6F6E" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <g transform="rotate(-35 55 60)"><rect x="38" y="52" width="36" height="16" rx="8" fill="#8C001C"/></g>
+          <g transform="rotate(35 120 60)"><rect x="102" y="52" width="36" height="16" rx="8" fill="#8C001C"/></g>
+          <text x="90" y="106" text-anchor="middle" fill="#5B403F" font-size="11" font-family="PT Serif">Носки сведены внутрь</text>
+        </svg>`,
+      lungeOverToe: `
+        <svg viewBox="0 0 180 120" class="w-full h-28" aria-hidden="true">
+          <line x1="15" y1="95" x2="165" y2="95" stroke="#8F6F6E" stroke-width="2"/>
+          <circle cx="72" cy="28" r="7" fill="#8C001C"/>
+          <line x1="72" y1="35" x2="80" y2="62" stroke="#8C001C" stroke-width="4" stroke-linecap="round"/>
+          <line x1="80" y1="62" x2="40" y2="95" stroke="#8C001C" stroke-width="4" stroke-linecap="round"/>
+          <line x1="80" y1="62" x2="138" y2="68" stroke="#88512E" stroke-width="4" stroke-linecap="round"/>
+          <line x1="138" y1="68" x2="122" y2="95" stroke="#88512E" stroke-width="4" stroke-linecap="round"/>
+          <text x="90" y="112" text-anchor="middle" fill="#5B403F" font-size="11" font-family="PT Serif">Острый угол колена</text>
+        </svg>`,
+      lungeCorrect: `
+        <svg viewBox="0 0 180 120" class="w-full h-28" aria-hidden="true">
+          <line x1="15" y1="95" x2="165" y2="95" stroke="#8F6F6E" stroke-width="2"/>
+          <circle cx="66" cy="28" r="7" fill="#8C001C"/>
+          <line x1="66" y1="35" x2="66" y2="64" stroke="#8C001C" stroke-width="4" stroke-linecap="round"/>
+          <line x1="66" y1="64" x2="30" y2="95" stroke="#8C001C" stroke-width="4" stroke-linecap="round"/>
+          <line x1="66" y1="64" x2="122" y2="64" stroke="#8C001C" stroke-width="4" stroke-linecap="round"/>
+          <line x1="122" y1="64" x2="122" y2="95" stroke="#8C001C" stroke-width="4" stroke-linecap="round"/>
+          <line x1="66" y1="42" x2="152" y2="42" stroke="#88512E" stroke-width="2.5" stroke-linecap="round"/>
+          <text x="90" y="112" text-anchor="middle" fill="#5B403F" font-size="11" font-family="PT Serif">Голень 90°, стопа прижата</text>
+        </svg>`,
+      lungeHeelUp: `
+        <svg viewBox="0 0 180 120" class="w-full h-28" aria-hidden="true">
+          <line x1="15" y1="95" x2="165" y2="95" stroke="#8F6F6E" stroke-width="2"/>
+          <circle cx="78" cy="28" r="7" fill="#8C001C"/>
+          <line x1="78" y1="35" x2="78" y2="62" stroke="#8C001C" stroke-width="4" stroke-linecap="round"/>
+          <line x1="78" y1="62" x2="54" y2="78" stroke="#88512E" stroke-width="4" stroke-linecap="round"/>
+          <line x1="54" y1="78" x2="42" y2="95" stroke="#88512E" stroke-width="4" stroke-linecap="round"/>
+          <line x1="78" y1="62" x2="124" y2="64" stroke="#8C001C" stroke-width="4" stroke-linecap="round"/>
+          <line x1="124" y1="64" x2="124" y2="95" stroke="#8C001C" stroke-width="4" stroke-linecap="round"/>
+          <text x="90" y="112" text-anchor="middle" fill="#5B403F" font-size="11" font-family="PT Serif">Задняя нога согнута</text>
+        </svg>`,
+      parryLow: `
+        <svg viewBox="0 0 180 120" class="w-full h-28" aria-hidden="true">
+          <circle cx="90" cy="28" r="10" fill="#8C001C"/>
+          <rect x="76" y="42" width="28" height="42" rx="8" fill="#FFDAD8" stroke="#8C001C" stroke-width="2"/>
+          <line x1="104" y1="54" x2="142" y2="92" stroke="#88512E" stroke-width="3" stroke-linecap="round"/>
+          <text x="90" y="112" text-anchor="middle" fill="#5B403F" font-size="11" font-family="PT Serif">Клинок опущен вниз</text>
+        </svg>`,
+      parryFour: `
+        <svg viewBox="0 0 180 120" class="w-full h-28" aria-hidden="true">
+          <circle cx="90" cy="28" r="10" fill="#8C001C"/>
+          <rect x="76" y="42" width="28" height="42" rx="8" fill="#FFDAD8" stroke="#8C001C" stroke-width="2"/>
+          <line x1="94" y1="62" x2="54" y2="26" stroke="#88512E" stroke-width="3" stroke-linecap="round"/>
+          <path d="M 88 58 Q 66 44 58 32" fill="none" stroke="#8C001C" stroke-width="1.5" stroke-dasharray="3 3"/>
+          <text x="90" y="112" text-anchor="middle" fill="#5B403F" font-size="11" font-family="PT Serif">Закрыт внутренний сектор</text>
+        </svg>`,
+      parryWide: `
+        <svg viewBox="0 0 180 120" class="w-full h-28" aria-hidden="true">
+          <circle cx="90" cy="28" r="10" fill="#8C001C"/>
+          <rect x="76" y="42" width="28" height="42" rx="8" fill="#FFDAD8" stroke="#8C001C" stroke-width="2"/>
+          <line x1="104" y1="56" x2="156" y2="42" stroke="#88512E" stroke-width="3" stroke-linecap="round"/>
+          <text x="90" y="112" text-anchor="middle" fill="#5B403F" font-size="11" font-family="PT Serif">Клинок отведён далеко вправо</text>
+        </svg>`
+    };
+
+    const questions = [
+      {
+        title: 'Выберите правильную схему положения стоп в боевой стойке (вид сверху):',
+        options: [
+          { label: 'Вариант А', svg: svgDiagrams.feetParallel },
+          { label: 'Вариант Б', svg: svgDiagrams.feetRightAngle },
+          { label: 'Вариант В', svg: svgDiagrams.feetInward }
+        ],
+        correct: 1,
+        explanation: 'Верно! Передняя стопа направлена строго вперёд по дорожке, задняя — перпендикулярно ей под углом 90°.'
+      },
+      {
+        title: 'На какой схеме положение ног в прямом выпаде показано правильно (вид сбоку)?',
+        options: [
+          { label: 'Вариант А', svg: svgDiagrams.lungeOverToe },
+          { label: 'Вариант Б', svg: svgDiagrams.lungeCorrect },
+          { label: 'Вариант В', svg: svgDiagrams.lungeHeelUp }
+        ],
+        correct: 1,
+        explanation: 'Верно! Голень передней ноги вертикальна (90°), а задняя нога полностью выпрямлена с прижатой стопой.'
+      },
+      {
+        title: 'Укажите схему, соответствующую четвёртой защите (закрытие внутреннего сектора):',
+        options: [
+          { label: 'Вариант А', svg: svgDiagrams.parryLow },
+          { label: 'Вариант Б', svg: svgDiagrams.parryFour },
+          { label: 'Вариант В', svg: svgDiagrams.parryWide }
+        ],
+        correct: 1,
+        explanation: 'Верно! В четвёртой защите гарда и клинок смещаются влево, перекрывая внутренний сектор корпуса.'
+      },
+      {
+        title: 'Выберите схему правильной стойки перед началом выпада (вид сверху):',
+        options: [
+          { label: 'Вариант А', svg: svgDiagrams.feetRightAngle },
+          { label: 'Вариант Б', svg: svgDiagrams.feetParallel },
+          { label: 'Вариант В', svg: svgDiagrams.feetInward }
+        ],
+        correct: 0,
+        explanation: 'Верно! Угол 90° между стопами даёт устойчивую опору для быстрого толчка.'
+      },
+      {
+        title: 'Какая схема показывает безопасный угол в колене передней ноги при выпаде?',
+        options: [
+          { label: 'Вариант А', svg: svgDiagrams.lungeOverToe },
+          { label: 'Вариант Б', svg: svgDiagrams.lungeHeelUp },
+          { label: 'Вариант В', svg: svgDiagrams.lungeCorrect }
+        ],
+        correct: 2,
+        explanation: 'Верно! Вертикальная голень защищает коленный сустав от перегрузки.'
+      }
+    ];
+
+    let currentQ = 0;
+    const answers = [null, null, null];
+    const doneVariants = { v1: false, v2: false, v3: false, v4: false, v5: false };
+
+    function updateVariantsDone() {
+      const count = Object.values(doneVariants).filter(Boolean).length;
+      document.getElementById('rail-variants-done').textContent = `${count} / 5`;
+    }
+
+    function loadQuestion(idx) {
+      currentQ = idx;
+      const q = questions[idx];
+      document.getElementById('q-title').textContent = q.title;
+
+      document.querySelectorAll('.q-num').forEach((btn, i) => {
+        if (i === idx) {
+          btn.className = 'q-num w-7 h-7 chamfer-sm bg-light-primary text-light-on-primary font-mono text-mono-sm tabular-nums';
+        } else if (answers[i] !== null) {
+          btn.className = 'q-num w-7 h-7 chamfer-sm bg-light-surface-variant text-light-primary font-mono text-mono-sm tabular-nums';
+        } else {
+          btn.className = 'q-num w-7 h-7 chamfer-sm bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface font-mono text-mono-sm tabular-nums';
+        }
+      });
+
+      const optsContainer = document.getElementById('q-options');
+      optsContainer.innerHTML = '';
+      q.options.forEach((opt, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.onclick = () => selectOption(i);
+        const isChosen = answers[idx] === i;
+        btn.className = isChosen
+          ? 'p-gutter-md chamfer-sm border-2 border-light-primary bg-light-surface-variant/30 flex flex-col items-center gap-gutter-xs text-center transition-colors'
+          : 'p-gutter-md chamfer-sm border border-light-outline-variant bg-light-surface-container-low/60 hover:border-light-primary flex flex-col items-center gap-gutter-xs text-center transition-colors';
+        btn.innerHTML = `
+          <span class="font-label text-label-md text-light-primary">${opt.label}</span>
+          ${opt.svg}
+        `;
+        optsContainer.appendChild(btn);
+      });
+
+      const fb = document.getElementById('q-feedback');
+      if (answers[idx] !== null) {
+        fb.removeAttribute('hidden');
+        if (answers[idx] === q.correct) {
+          fb.textContent = q.explanation;
+          fb.className = 'p-gutter-md chamfer-sm font-classical-body text-body-md bg-light-surface-variant text-light-primary';
+        } else {
+          fb.textContent = 'Не совсем так. Сравните углы стоп и колена на схеме и попробуйте другой вариант.';
+          fb.className = 'p-gutter-md chamfer-sm font-classical-body text-body-md bg-light-error-container text-light-on-error-container';
+        }
+      } else {
+        fb.setAttribute('hidden', '');
+      }
+    }
+
+    function selectOption(optIdx) {
+      answers[currentQ] = optIdx;
+      loadQuestion(currentQ);
+      const score = answers.reduce((acc, val, i) => acc + (val === questions[i].correct ? 1 : 0), 0);
+      document.getElementById('rail-quiz-score').textContent = `${score} / 3 верно`;
+      if (score >= 2) {
+        doneVariants.v1 = true;
+        document.getElementById('status-v1').textContent = 'Выполнено';
+        updateVariantsDone();
+      }
+    }
+
+    function checkMatching() {
+      const m1 = document.getElementById('match-1').value;
+      const m2 = document.getElementById('match-2').value;
+      const m3 = document.getElementById('match-3').value;
+      const fb = document.getElementById('match-feedback');
+      fb.removeAttribute('hidden');
+      if (m1 === '90' && m2 === 'arm' && m3 === 'quarte') {
+        fb.textContent = 'Верно! Все 3 позиции сопоставлены правильно.';
+        fb.className = 'p-gutter-sm chamfer-sm font-classical-body text-body-md bg-light-surface-variant text-light-primary';
+        doneVariants.v2 = true;
+        document.getElementById('status-v2').textContent = 'Выполнено';
+        updateVariantsDone();
+      } else {
+        fb.textContent = 'Есть неточность: проверьте угол стоп в стойке и начало выпада с руки.';
+        fb.className = 'p-gutter-sm chamfer-sm font-classical-body text-body-md bg-light-error-container text-light-on-error-container';
+      }
+    }
+
+    function checkBlanks() {
+      const b1 = document.getElementById('blank-1').value;
+      const b2 = document.getElementById('blank-2').value;
+      const fb = document.getElementById('blank-feedback');
+      fb.removeAttribute('hidden');
+      if (b1 === '90' && b2 === 'heel') {
+        fb.textContent = 'Отлично! Голень образует угол 90°, а задняя пятка прижата к полу.';
+        fb.className = 'p-gutter-sm chamfer-sm font-classical-body text-body-md bg-light-surface-variant text-light-primary';
+        doneVariants.v3 = true;
+        document.getElementById('status-v3').textContent = 'Выполнено';
+        updateVariantsDone();
+      } else {
+        fb.textContent = 'Попробуйте ещё раз: проверьте вертикаль голени и опору задней стопы.';
+        fb.className = 'p-gutter-sm chamfer-sm font-classical-body text-body-md bg-light-error-container text-light-on-error-container';
+      }
+    }
+
+    function submitOpenAnswer() {
+      const val = (document.getElementById('open-answer').value || '').trim();
+      const fb = document.getElementById('open-feedback');
+      fb.removeAttribute('hidden');
+      if (val.length < 10) {
+        fb.textContent = 'Опишите причину и исправление чуть подробнее (от 10 символов).';
+        fb.className = 'p-gutter-sm chamfer-sm font-classical-body text-body-md bg-light-error-container text-light-on-error-container';
+        return;
+      }
+      fb.textContent = 'Разбор отправлен наставнику на проверку.';
+      fb.className = 'p-gutter-sm chamfer-sm font-classical-body text-body-md bg-light-surface-variant text-light-primary';
+      doneVariants.v4 = true;
+      document.getElementById('status-v4').textContent = 'На проверке';
+      updateVariantsDone();
+    }
+
+    function updateDrillCount() {
+      const checked = document.querySelectorAll('.drill-check:checked').length;
+      document.getElementById('rail-drill-count').textContent = `${checked} / 3 шага отмечено`;
+    }
+
+    function completeDrills() {
+      doneVariants.v5 = true;
+      document.getElementById('status-v5').textContent = 'Выполнено';
+      updateVariantsDone();
+      showToast('Практика у зеркала засчитана! +30 XP');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.removeAttribute('hidden');
+      setTimeout(() => toast.setAttribute('hidden', ''), 3000);
+    }
+
+    loadQuestion(0);
+  </script>
+
+
+</body></html>

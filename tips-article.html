@@ -1,0 +1,347 @@
+<!DOCTYPE html><html lang="ru"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Статья: Как ухаживать за клинком — Фехтбук HEMA</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B5122B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#8C001C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B5122B',
+        'light-on-primary-container': '#FFC5C3',
+        'light-secondary': '#88512E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB68C',
+        'light-on-secondary-container': '#7A4523',
+        'light-tertiary': '#004A5D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00637C',
+        'light-on-tertiary-container': '#95DDFA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EE',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF9EE',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF9EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE0',
+        'light-surface-container-high': '#EEE7DB',
+        'light-surface-container-highest': '#E8E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#FFDAD8',
+        'light-on-surface-variant': '#5B403F',
+        'light-outline': '#8F6F6E',
+        'light-outline-variant': '#E3BEBC',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#FFB3B1',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680012',
+        'dark-primary-container': '#B5122B',
+        'dark-on-primary-container': '#FFC5C3',
+        'dark-secondary': '#FFB68C',
+        'dark-on-secondary': '#502405',
+        'dark-secondary-container': '#6C3A19',
+        'dark-on-secondary-container': '#ECA57C',
+        'dark-tertiary': '#89D0ED',
+        'dark-on-tertiary': '#003544',
+        'dark-tertiary-container': '#00637C',
+        'dark-on-tertiary-container': '#95DDFA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130C',
+        'dark-on-background': '#E8E2D5',
+        'dark-surface': '#15130C',
+        'dark-surface-dim': '#15130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A21',
+        'dark-surface-container-highest': '#38352C',
+        'dark-on-surface': '#E8E2D5',
+        'dark-surface-variant': '#5B403F',
+        'dark-on-surface-variant': '#E3BEBC',
+        'dark-outline': '#AA8987',
+        'dark-outline-variant': '#5B403F',
+        'dark-inverse-surface': '#E8E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#BA172E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Serif"', 'sans-serif'],
+        'body': ['"PT Serif"', 'sans-serif'],
+        'label': ['"PT Serif"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .font-classical-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-classical-body { font-family: 'Spectral', Georgia, serif; }
+    .parchment-bg {
+      background-color: #E8DFCE;
+      background-image: radial-gradient(ellipse at 50% 30%, rgba(244, 237, 225, 0.85) 0%, rgba(224, 212, 192, 0.95) 100%);
+    }
+    .small-caps-copy { font-variant: small-caps; letter-spacing: 0.04em; }
+    .notched-btn-primary {
+      isolation: isolate; color: #FFF8EB;
+      filter: drop-shadow(0 2px 4px rgba(30, 27, 20, 0.14));
+      transition: color 0.2s ease, filter 0.2s ease;
+    }
+    .notched-btn-primary:not(.absolute) { position: relative; }
+    .notched-btn-primary::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #C59B5F;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-primary::after {
+      content: ''; position: absolute; inset: 1.5px; z-index: -1;
+      background: linear-gradient(180deg, #8A0F24 0%, #610817 100%);
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+      box-shadow: inset 0 1px 0 rgba(245, 222, 175, 0.25);
+      transition: background 0.2s ease;
+    }
+    .notched-btn-primary:hover::before { background-color: #DFB97A; }
+    .notched-btn-primary:hover::after { background: linear-gradient(180deg, #A3142C 0%, #750B1D 100%); }
+    .notched-btn-outline {
+      position: relative; isolation: isolate; color: #241E1A; transition: color 0.2s ease;
+    }
+    .notched-btn-outline::before {
+      content: ''; position: absolute; inset: 0; z-index: -2; background-color: #9E825E;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+    }
+    .notched-btn-outline::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1; background-color: #FAF6EE;
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+    }
+    .notched-btn-outline:hover { color: #7D1E32; }
+    .chamfer-box { position: relative; isolation: isolate; }
+    .chamfer-box::before {
+      content: ''; position: absolute; inset: 0; z-index: -2; background-color: rgba(158, 130, 94, 0.85);
+      clip-path: polygon(12px 0%, calc(100% - 12px) 0%, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0% calc(100% - 12px), 0% 12px);
+    }
+    .chamfer-box::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1; background-color: #FAF6EE;
+      clip-path: polygon(11.5px 0%, calc(100% - 11.5px) 0%, 100% 11.5px, 100% calc(100% - 11.5px), calc(100% - 11.5px) 100%, 11.5px 100%, 0% calc(100% - 11.5px), 0% 11.5px);
+    }
+    .chamfer-clip {
+      clip-path: polygon(10px 0%, calc(100% - 10px) 0%, 100% 10px, 100% calc(100% - 10px), calc(100% - 10px) 100%, 10px 100%, 0% calc(100% - 10px), 0% 10px);
+    }
+    .chamfer-chip { position: relative; isolation: isolate; color: #241E1A; }
+    .chamfer-chip::before {
+      content: ''; position: absolute; inset: 0; z-index: -2; background-color: rgba(158, 130, 94, 0.65);
+      clip-path: polygon(6px 0%, calc(100% - 6px) 0%, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0% calc(100% - 6px), 0% 6px);
+    }
+    .chamfer-chip::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1; background-color: #F4EDE1;
+      clip-path: polygon(5.5px 0%, calc(100% - 5.5px) 0%, 100% 5.5px, 100% calc(100% - 5.5px), calc(100% - 5.5px) 100%, 5.5px 100%, 0% calc(100% - 5.5px), 0% 5.5px);
+    }
+    .chamfer-chip-active::before { background-color: rgba(125, 30, 50, 0.75); }
+    .chamfer-chip-active::after { background-color: #F4E6E2; }
+    .chamfer-chip-active { color: #7D1E32; font-weight: 600; }
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; overflow: hidden; white-space: nowrap; vertical-align: middle; }
+  </style>
+</head>
+<body class="parchment-bg text-[#241E1A] font-classical-body antialiased min-h-[1024px] py-6 px-4 sm:px-8" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Separate Article Window Container -->
+  <article aria-label="Открытая статья" class="max-w-4xl mx-auto chamfer-box p-6 sm:p-10 shadow-[0_24px_60px_rgba(36,30,26,0.22)] flex flex-col gap-7">
+
+    <!-- Window Top Chrome Bar -->
+    <header class="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-[#9E825E]/55">
+      <a href="tips-hub.html" class="notched-btn-outline px-4 py-1.5 text-xs uppercase tracking-[0.12em] inline-flex items-center gap-1.5">
+        <span aria-hidden="true">←</span>
+        <span>Все советы</span>
+      </a>
+
+      <span class="text-xs uppercase tracking-[0.16em] text-[#4A3F35] font-medium">Руководство · Спортивный снаряд HEMA</span>
+
+      <a href="tips-hub.html" aria-label="Закрыть статью" class="w-9 h-9 chamfer-chip flex items-center justify-center text-sm text-[#4A3F35] hover:text-[#7D1E32]">✕</a>
+    </header>
+
+    <!-- Article Header & Lead Illustration -->
+    <section class="flex flex-col gap-5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="text-xs uppercase tracking-[0.2em] text-[#7D1E32] font-semibold">Libro Quinto · Обслуживание клинка</span>
+        <span class="text-xs text-[#4A3F35]">Время чтения: 7 минут · Полное руководство</span>
+      </div>
+
+      <h1 class="font-classical-display text-3xl sm:text-4xl font-bold uppercase tracking-[0.06em] text-[#241E1A] leading-tight">
+        Обслуживание клинка спортивного снаряда для HEMA
+      </h1>
+
+      <div class="chamfer-clip overflow-hidden border border-[#9E825E]/70 h-64 sm:h-80 relative">
+        <img src="img/tips-article/image_1.png" alt="Обслуживание стального клинка и снаряжения для HEMA" class="w-full h-full object-cover">
+      </div>
+    </section>
+
+    <!-- Single Long-Form Article Body -->
+    <section aria-label="Текст статьи" class="flex flex-col gap-6 text-[15px] sm:text-base text-[#241E1A] leading-[1.75]">
+      <p>
+        <span class="float-left font-classical-display text-5xl font-bold text-[#7D1E32] leading-[0.82] mr-3 mt-1">Т</span>
+        <span class="small-caps-copy font-medium">ренировочный клинок в историческом фехтовании HEMA — это не сувенирная реплика, а нагруженный спортивный снаряд из пружинно-рессорной углеродистой стали.</span>
+        Во время спаррингов и отработки парных связок полотно принимает сотни жёстких ударов в минуту, гнётся в уколах и контактирует с потом рук. Без регулярного обслуживания даже дорогой федершверт или рапира быстро покрывается точечной коррозией, приобретает опасные заусенцы на кромке и теряет баланс из-за расшатанного эфеса. Пять–семь минут спокойного ухода сразу после тренировки продлевают срок службы клинка на годы и берегут экипировку ваших партнёров по залу.
+      </p>
+
+      <div class="flex flex-col gap-2.5 pt-2 border-t border-[#9E825E]/35">
+        <h2 class="font-classical-display text-2xl font-bold text-[#241E1A]">1. Очистка полотна и гарды сразу после зала</h2>
+        <p class="text-[#362E27]">
+          Первое и главное правило — не оставлять клинок влажным до следующей тренировки. Соли и кислоты, содержащиеся в человеческом поте, запускают электрохимическую коррозию высокоуглеродистой стали буквально за одну ночь. Сразу после снятия маски протрите сухой хлопковой ветошью или микрофиброй всё полотно от острия до самой гарды.
+        </p>
+        <p class="text-[#362E27]">
+          Особое внимание уделите рикассо, долам, внутренней чашке или кольцам гарды и месту стыка клинка с перекрестьем: именно там влага задерживается дольше всего. Если в зале была высокая влажность или на стали уже проступили свежие рыжие следы, аккуратно пройдитесь мелким абразивным ластиком для металла или тонкой скотч-брайт губкой строго вдоль продольной линии шлифовки клинка, чтобы не испортить финишную полировку.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2.5 pt-2 border-t border-[#9E825E]/35">
+        <h2 class="font-classical-display text-2xl font-bold text-[#241E1A]">2. Осмотр кромки, снятие заусенцев и проверка острия</h2>
+        <p class="text-[#362E27]">
+          После каждого интенсивного спарринга проведите сложенной вдвое плотной тканью вдоль обеих кромок клинка. Любой зацеп нити указывает на замин или острый стальной заусенец, образовавшийся при жёстком скрещивании клинков. Такие зазубрины опасны: они режут кожу защитных перчаток, рвут ткань фехтовальной куртки и цепляются за сетку маски партнёра.
+        </p>
+        <p class="text-[#362E27]">
+          Мелкие заусенцы снимаются плавными движениями бархатного надфиля или мелкозернистого точильного камня под углом, повторяющим скругление тренировочной кромки. Не стачивайте металл глубоко — достаточно сгладить поднятый край и слегка заполировать место обработки. Обязательно проверьте и безопасный наконечник: загнутое «перо» федершверта не должно иметь трещин или острых углов, а резиновый или кожаный гуманизатор на рапире и сабле должен сидеть плотно и не сползать при уколе.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2.5 pt-2 border-t border-[#9E825E]/35">
+        <h2 class="font-classical-display text-2xl font-bold text-[#241E1A]">3. Ревизия эфеса, навершия и люфта рукояти</h2>
+        <p class="text-[#362E27]">
+          Вибрация от сотен парирований постепенно ослабляет даже надёжно собранный эфес. Перед тем как убрать оружие, слегка покачайте гарду и рукоять относительно полотна: посторонний звон или ощутимый люфт означают, что сборка требует подтяжки. На клинках с резьбовым креплением аккуратно подтяните навершие рукой или специальным ключом без чрезмерного усилия, чтобы не сорвать резьбу хвостовика.
+        </p>
+        <p class="text-[#362E27]">
+          Если клинок собран на расклёп и появился заметный ход гарды, не пытайтесь «подбить» её подручными средствами на весу — передайте снаряд клубному мастеру для корректной протяжки и посадки. Заодно осмотрите обмотку рукояти: кожа или шнур не должны рваться и скользить в перчатке.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2.5 pt-2 border-t border-[#9E825E]/35">
+        <h2 class="font-classical-display text-2xl font-bold text-[#241E1A]">4. Защитная смазка и правильное хранение</h2>
+        <p class="text-[#362E27]">
+          Финальный этап — создание тонкого барьера от кислорода и влаги. Нанесите две–три капли нейтрального оружейного масла, баллистола или камелиевого масла на чистую салфетку и равномерно распределите по всей поверхности стали, включая гарду и навершие. Слой должен быть едва заметным, сухим на ощупь — избыток масла лишь собирает пыль и пачкает чехол.
+        </p>
+        <p class="text-[#362E27]">
+          Никогда не храните и не перевозите клинок в одном закрытом отсеке с влажной фехтовальной курткой, пропотевшими перчатками или мокрой подшлемной шапочкой. Используйте отдельный дышащий чехол, а дома вынимайте клинок для проветривания и храните в сухом месте подальше от отопительных приборов.
+        </p>
+      </div>
+    </section>
+
+    <!-- Mentor Note & Action -->
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-[#9E825E]/45">
+      <div class="flex items-center gap-3">
+        <img src="img/tips-article/image_2.png" alt="Дмитрий Соколов" class="w-10 h-10 rounded-full object-cover border border-[#9E825E]">
+        <p class="text-xs text-[#4A3F35] italic max-w-md">
+          <strong class="not-italic text-[#241E1A]">Дмитрий Соколов:</strong> «Хороший клинок служит годами, если протирать его и проверять кромку ещё до выхода из раздевалки.»
+        </p>
+      </div>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="tips-hub.html" class="notched-btn-primary px-5 py-2.5 text-xs uppercase tracking-[0.14em]">
+          Вернуться к советам →
+        </a>
+      </div>
+    </div>
+
+    <!-- Bottom Recommendations Gallery (2 Variants: Image + Title) -->
+    <section aria-label="Рекомендации" class="flex flex-col gap-4 pt-6 border-t border-[#9E825E]/55">
+      <div class="flex items-center justify-between gap-2">
+        <h2 class="font-classical-display text-2xl font-bold uppercase tracking-[0.06em] text-[#241E1A]">Рекомендации</h2>
+        <span class="text-xs uppercase tracking-[0.14em] text-[#4A3F35]">Похожие материалы</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <a href="tips-hub.html" class="group flex flex-col gap-3 p-3 bg-[#F4EDE1]/80 border border-[#9E825E]/60 chamfer-clip hover:border-[#7D1E32] transition-colors">
+          <div class="h-44 chamfer-clip overflow-hidden border border-[#9E825E]/50">
+            <img src="img/tips-article/image_3.png" alt="Разминка перед занятиями: кисти, плечи и ноги" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+          </div>
+          <h3 class="font-classical-display text-lg font-bold text-[#241E1A] group-hover:text-[#7D1E32] transition-colors px-1">
+            Разминка перед занятиями: кисти, плечи и ноги
+          </h3>
+        </a>
+
+        <a href="tips-hub.html" class="group flex flex-col gap-3 p-3 bg-[#F4EDE1]/80 border border-[#9E825E]/60 chamfer-clip hover:border-[#7D1E32] transition-colors">
+          <div class="h-44 chamfer-clip overflow-hidden border border-[#9E825E]/50">
+            <img src="img/tips-article/image_4.png" alt="Чек-лист безопасности: маска, гарда и перчатки" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+          </div>
+          <h3 class="font-classical-display text-lg font-bold text-[#241E1A] group-hover:text-[#7D1E32] transition-colors px-1">
+            Чек-лист безопасности: маска, гарда и перчатки
+          </h3>
+        </a>
+      </div>
+    </section>
+  </article>
+
+
+</body></html>

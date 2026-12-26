@@ -1,0 +1,786 @@
+<!DOCTYPE html><html lang="ru"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Главная страница (Авторизованный) — Кристина Коршунова</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B5122B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#8C001C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B5122B',
+        'light-on-primary-container': '#FFC5C3',
+        'light-secondary': '#88512E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB68C',
+        'light-on-secondary-container': '#7A4523',
+        'light-tertiary': '#004A5D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00637C',
+        'light-on-tertiary-container': '#95DDFA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EE',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF9EE',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF9EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE0',
+        'light-surface-container-high': '#EEE7DB',
+        'light-surface-container-highest': '#E8E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#FFDAD8',
+        'light-on-surface-variant': '#5B403F',
+        'light-outline': '#8F6F6E',
+        'light-outline-variant': '#E3BEBC',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#FFB3B1',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680012',
+        'dark-primary-container': '#B5122B',
+        'dark-on-primary-container': '#FFC5C3',
+        'dark-secondary': '#FFB68C',
+        'dark-on-secondary': '#502405',
+        'dark-secondary-container': '#6C3A19',
+        'dark-on-secondary-container': '#ECA57C',
+        'dark-tertiary': '#89D0ED',
+        'dark-on-tertiary': '#003544',
+        'dark-tertiary-container': '#00637C',
+        'dark-on-tertiary-container': '#95DDFA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130C',
+        'dark-on-background': '#E8E2D5',
+        'dark-surface': '#15130C',
+        'dark-surface-dim': '#15130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A21',
+        'dark-surface-container-highest': '#38352C',
+        'dark-on-surface': '#E8E2D5',
+        'dark-surface-variant': '#5B403F',
+        'dark-on-surface-variant': '#E3BEBC',
+        'dark-outline': '#AA8987',
+        'dark-outline-variant': '#5B403F',
+        'dark-inverse-surface': '#E8E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#BA172E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Serif"', 'sans-serif'],
+        'body': ['"PT Serif"', 'sans-serif'],
+        'label': ['"PT Serif"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .font-classical-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-classical-body { font-family: 'Spectral', Georgia, serif; }
+    .notched-btn-primary {
+      isolation: isolate; color: #FFF8EB;
+      filter: drop-shadow(0 2px 4px rgba(30, 27, 20, 0.14));
+      transition: color 0.2s ease, filter 0.2s ease;
+    }
+    .notched-btn-primary:not(.absolute) { position: relative; }
+    .notched-btn-primary::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #C59B5F;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-primary::after {
+      content: ''; position: absolute; inset: 1.5px; z-index: -1;
+      background: linear-gradient(180deg, #8A0F24 0%, #610817 100%);
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+      box-shadow: inset 0 1px 0 rgba(245, 222, 175, 0.25);
+      transition: background 0.2s ease;
+    }
+    .notched-btn-primary:hover::before { background-color: #DFB97A; }
+    .notched-btn-primary:hover::after { background: linear-gradient(180deg, #A3142C 0%, #750B1D 100%); }
+    .notched-btn-outline {
+      position: relative; isolation: isolate; color: #751F2F;
+      transition: color 0.2s ease;
+    }
+    .notched-btn-outline::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #8F293C;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-outline::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #F4E4E4;
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-outline:hover { color: #FFFCF6; }
+    .notched-btn-outline:hover::before { background-color: #751F2F; }
+    .notched-btn-outline:hover::after { background-color: #8F293C; }
+
+    .chamfer-box {
+      position: relative; isolation: isolate;
+      filter: drop-shadow(0 4px 10px rgba(41, 34, 31, 0.08));
+    }
+    .chamfer-box::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #806653;
+      clip-path: polygon(11px 0%, calc(100% - 11px) 0%, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0% calc(100% - 11px), 0% 11px);
+      transition: background-color 0.2s ease;
+    }
+    .chamfer-box::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #FFFFFF;
+      clip-path: polygon(10.5px 0%, calc(100% - 10.5px) 0%, 100% 10.5px, 100% calc(100% - 10.5px), calc(100% - 10.5px) 100%, 10.5px 100%, 0% calc(100% - 10.5px), 0% 10.5px);
+    }
+    a.chamfer-box:hover::before { background-color: #8F293C; }
+    .chamfer-sm {
+      clip-path: polygon(7px 0%, calc(100% - 7px) 0%, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0% calc(100% - 7px), 0% 7px);
+    }
+
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .gallery-scroll::-webkit-scrollbar { height: 6px; }
+    .gallery-scroll::-webkit-scrollbar-track { background: #E8E2D5; }
+    .gallery-scroll::-webkit-scrollbar-thumb { background: #806653; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-[#FFF9EE] text-[#29221F] font-classical-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Classical Navigation -->
+    <header class="sticky top-0 z-30 bg-[#FFFCF6]/95 border-b border-[#806653]/50">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-3.5 flex flex-wrap items-center justify-between gap-4">
+        <a href="#top" class="flex items-center gap-3 shrink-0">
+          <span class="w-10 h-10 chamfer-sm bg-[#8F293C] text-[#FFFCF6] flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">swords</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-classical-display text-lg font-bold uppercase tracking-[0.1em] text-[#29221F] leading-tight">Кристина Коршунова</span>
+            <span data-design-text-token="body-sm" class="font-classical-body italic text-xs text-[#5E493A]">Историческое фехтование</span>
+          </div>
+        </a>
+
+        <nav aria-label="Навигация по сервису" class="hidden md:flex items-center gap-6 font-classical-display text-xs font-semibold uppercase tracking-[0.1em]">
+          <a href="topics-hub.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Темы</a>
+          <a href="video-catalog.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Уроки</a>
+          <a href="topic-quiz-exercises.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Тесты</a>
+          <a href="tips-hub.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Советы</a>
+          <a href="mentor-messages.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Наставник</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5 shrink-0">
+          <a href="student-dashboard.html" class="notched-btn-outline px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+            Личный кабинет
+          </a>
+          <a href="user-profile.html" class="notched-btn-primary inline-flex items-center gap-2 pl-1.5 pr-4 py-1.5 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+            <img src="img/home-landing/image_1.png" alt="Артём Волков" class="w-6 h-6 object-cover chamfer-sm border border-[#FFFCF6]/50">
+            <span>Артём Волков</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- Hero Section -->
+      <section class="max-w-7xl mx-auto px-6 lg:px-10 py-7 lg:py-9 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-6 flex flex-col gap-4">
+          <div class="inline-flex items-center gap-3 self-start text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
+            <span class="w-8 h-px bg-[#806653]/70" aria-hidden="true"></span>
+            <span>Академия исторического фехтования</span>
+            <span class="w-8 h-px bg-[#806653]/70" aria-hidden="true"></span>
+          </div>
+
+          <div class="flex flex-col gap-2.5">
+            <h1 data-design-text-token="headline-lg" class="font-classical-display text-3xl lg:text-4xl font-semibold uppercase tracking-[0.04em] text-[#29221F] text-balance leading-tight">
+              Искусство клинка: от первых шагов до свободного спарринга
+            </h1>
+            <p data-design-text-token="body-lg" class="font-classical-body text-base text-[#5E493A] text-pretty max-w-prose leading-relaxed">
+              Системная онлайн-школа HEMA: видеоуроки по федершверту, монтанте и работе с телом, тесты по историческим трактатам и личные разборы с наставником.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="topics-hub.html" class="notched-btn-primary inline-flex items-center gap-2 px-5 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.12em]">
+              <span>Выбрать тему обучения</span>
+              <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="student-dashboard.html" class="notched-btn-outline inline-flex items-center gap-2 px-5 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.12em]">
+              <span>Личный кабинет</span>
+            </a>
+          </div>
+
+          <div class="pt-3 border-t border-[#806653]/50 grid grid-cols-3 gap-4 max-w-lg">
+            <div class="flex flex-col">
+              <span class="font-mono text-lg text-[#8F293C] tabular-nums">6 тем</span>
+              <span class="font-classical-body italic text-xs text-[#5E493A]">От базы до меча</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-mono text-lg text-[#8F293C] tabular-nums">34 урока</span>
+              <span class="font-classical-body italic text-xs text-[#5E493A]">С разбором техники</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-mono text-lg text-[#8F293C] tabular-nums">I–IV</span>
+              <span class="font-classical-body italic text-xs text-[#5E493A]">Ступени мастера</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 relative">
+          <div class="chamfer-box p-2.5">
+            <div class="w-full h-56 lg:h-[260px] chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+              <img src="img/home-landing/image_2.png" alt="Учебный поединок на длинных мечах" class="w-full h-full object-cover">
+            </div>
+            <div class="pt-2.5 px-1 flex flex-wrap items-center justify-between gap-2">
+              <span class="font-classical-display text-sm font-semibold uppercase tracking-[0.04em] text-[#29221F]">Длинный меч и фехтовальная механика</span>
+              <span class="font-mono text-xs text-[#5E493A] tabular-nums">Ступень I — IV</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 0.5: Resume Last Lesson -->
+      <section aria-label="Вы остановились на этом уроке" class="max-w-7xl mx-auto px-6 lg:px-10 pb-12 flex flex-col gap-5">
+        <div class="flex items-center gap-3 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
+          <span class="w-10 h-px bg-[#806653]/60" aria-hidden="true"></span>
+          <span class="text-[#806653]" aria-hidden="true">✦</span>
+          <span>Продолжение обучения</span>
+          <span class="flex-1 h-px bg-[#806653]/40" aria-hidden="true"></span>
+        </div>
+        <div class="chamfer-box p-5 lg:p-6 flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[#B99A6A]/50 pb-3">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.08em]">
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">history</span>
+              <span>Вы остановились на этом уроке</span>
+            </span>
+            <span class="font-mono text-xs text-[#5E493A] tabular-nums">Федершверт · Модуль 2 · Урок 4 из 15</span>
+          </div>
+
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="flex flex-col sm:flex-row sm:items-center gap-5 flex-1">
+              <div class="w-full sm:w-52 h-36 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40 shrink-0">
+                <img src="img/home-landing/image_3.png" alt="Защита и переходы из стойки Pflug в Ochs" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col gap-2 flex-1">
+                <h2 data-design-text-token="headline-sm" class="font-classical-display text-2xl font-semibold text-[#29221F] leading-snug">
+                  Защита и переходы из стойки Pflug в Ochs
+                </h2>
+                <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed">
+                  Остановились на 08:20 из 12:15 — осталось досмотреть разбор контратаки и пройти тест по позициям.
+                </p>
+                <div class="flex items-center gap-3 pt-1 max-w-md">
+                  <div class="flex-1 h-2 bg-[#F4EDE0] border border-[#806653]/40 chamfer-sm overflow-hidden">
+                    <div class="h-full bg-[#8F293C]" style="width: 68%;"></div>
+                  </div>
+                  <span class="font-mono text-xs font-medium text-[#8F293C] tabular-nums">68%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap sm:flex-nowrap lg:flex-col items-stretch gap-2.5 shrink-0 lg:w-56">
+              <a href="lesson-player.html" class="notched-btn-primary inline-flex items-center justify-center gap-2 px-5 py-3 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+                <span class="material-symbols-outlined text-base" aria-hidden="true">play_arrow</span>
+                <span>Продолжить урок</span>
+              </a>
+              <a href="video-catalog.html" class="notched-btn-outline inline-flex items-center justify-center gap-1.5 px-5 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+                <span>К программе курса</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Courses Gallery (Horizontally Scrollable) -->
+      <section aria-label="Галерея курсов" class="bg-[#F4EDE0] border-y border-[#806653]/60">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10 py-12 flex flex-col gap-6">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center gap-3 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
+              <span class="w-10 h-px bg-[#806653]/60" aria-hidden="true"></span>
+              <span class="text-[#806653]" aria-hidden="true">❖</span>
+              <span>Каталог программ</span>
+              <span class="flex-1 h-px bg-[#806653]/40" aria-hidden="true"></span>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <h2 data-design-text-token="headline-md" class="font-classical-display text-2xl font-semibold uppercase tracking-[0.06em] text-[#29221F]">Галерея курсов</h2>
+                <p data-design-text-token="body-md" class="font-classical-body italic text-sm text-[#5E493A]">Листайте доступные программы и переходите к полному каталогу курсов</p>
+              </div>
+              <span class="hidden lg:block flex-1 h-px bg-[#806653]/40 mx-4" aria-hidden="true"></span>
+              <div class="flex items-center gap-2.5">
+                <button type="button" onclick="scrollCoursesGallery(-1)" aria-label="Предыдущие курсы" class="notched-btn-outline w-9 h-9 inline-flex items-center justify-center cursor-pointer">
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_back</span>
+                </button>
+                <button type="button" onclick="scrollCoursesGallery(1)" aria-label="Следующие курсы" class="notched-btn-outline w-9 h-9 inline-flex items-center justify-center cursor-pointer">
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                </button>
+                <a href="courses-gallery.html" class="notched-btn-outline inline-flex items-center gap-1.5 px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+                  <span>Все</span>
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div id="courses-gallery-track" class="flex gap-5 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-3 gallery-scroll">
+            <a href="video-catalog.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+                <img src="img/home-landing/image_3.png" alt="Федершверт: от базы до спарринга" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <span class="px-2.5 py-0.5 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">Оружие · Новичок</span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">5 модулей · 15 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F] group-hover:text-[#8F293C] transition-colors">Федершверт: от базы до спарринга</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Хваты, стойки Vom Tag и Pflug, удары оберхау, привязка клинков и работа в темп спарринга.</p>
+              <div class="pt-2 border-t border-[#B99A6A]/50 flex items-center justify-between gap-2">
+                <span class="font-mono text-sm font-medium text-[#8F293C] tabular-nums">4 900 ₽</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 chamfer-sm bg-[#F4E4E4] text-[#751F2F] font-classical-display text-xs font-bold uppercase tracking-[0.08em] group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] transition-colors">
+                  <span>Открыть</span>
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+
+            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+                <img src="img/home-landing/image_4.png" alt="Монтанте: двуручный меч" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <span class="px-2.5 py-0.5 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">Оружие · База</span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">4 модуля · 12 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F] group-hover:text-[#8F293C] transition-colors">Монтанте: двуручный меч</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Инерционные круги, правила Фигейредо, смена траекторий и контроль дистанции против группы.</p>
+              <div class="pt-2 border-t border-[#B99A6A]/50 flex items-center justify-between gap-2">
+                <span class="font-mono text-sm font-medium text-[#8F293C] tabular-nums">3 900 ₽</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 chamfer-sm bg-[#F4E4E4] text-[#751F2F] font-classical-display text-xs font-bold uppercase tracking-[0.08em] group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] transition-colors">
+                  <span>Открыть</span>
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+
+            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+                <img src="img/home-landing/image_5.png" alt="Биомеханика и работа ног" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <span class="px-2.5 py-0.5 chamfer-sm bg-[#F4EDE0] text-[#5E493A] border border-[#806653]/50 font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">Механика тела</span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">3 модуля · 9 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F] group-hover:text-[#8F293C] transition-colors">Биомеханика и работа ног</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Баланс, перенос центра тяжести, скручивание корпуса и взрывной импульс от стоп в атаке.</p>
+              <div class="pt-2 border-t border-[#B99A6A]/50 flex items-center justify-between gap-2">
+                <span class="font-mono text-sm font-medium text-[#8F293C] tabular-nums">2 900 ₽</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 chamfer-sm bg-[#F4E4E4] text-[#751F2F] font-classical-display text-xs font-bold uppercase tracking-[0.08em] group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] transition-colors">
+                  <span>Открыть</span>
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+
+            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+                <img src="img/home-landing/image_6.png" alt="Защита, паринги и привязка" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <span class="px-2.5 py-0.5 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">Оружие · База</span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">4 модуля · 10 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F] group-hover:text-[#8F293C] transition-colors">Защита, паринги и привязка</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Чувство клинка (Fühlen), перехват инициативы и контр-действия из сильной и слабой долей.</p>
+              <div class="pt-2 border-t border-[#B99A6A]/50 flex items-center justify-between gap-2">
+                <span class="font-mono text-sm font-medium text-[#8F293C] tabular-nums">3 400 ₽</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 chamfer-sm bg-[#F4E4E4] text-[#751F2F] font-classical-display text-xs font-bold uppercase tracking-[0.08em] group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] transition-colors">
+                  <span>Открыть</span>
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+
+            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+                <img src="img/home-landing/image_2.png" alt="Свободный спарринг и тактика" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <span class="px-2.5 py-0.5 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">Тактика · Спарринг</span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">4 модуля · 12 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F] group-hover:text-[#8F293C] transition-colors">Свободный спарринг и тактика</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Чтение дистанции, финты в Vor и Nach, турнирная стратегия и разбор видеозаписей боёв.</p>
+              <div class="pt-2 border-t border-[#B99A6A]/50 flex items-center justify-between gap-2">
+                <span class="font-mono text-sm font-medium text-[#8F293C] tabular-nums">4 500 ₽</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 chamfer-sm bg-[#F4E4E4] text-[#751F2F] font-classical-display text-xs font-bold uppercase tracking-[0.08em] group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] transition-colors">
+                  <span>Открыть</span>
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+
+            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+                <img src="img/home-landing/image_7.png" alt="Выпады, шаги и скорость" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <span class="px-2.5 py-0.5 chamfer-sm bg-[#F4EDE0] text-[#5E493A] border border-[#806653]/50 font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">Механика тела</span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">3 модуля · 8 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F] group-hover:text-[#8F293C] transition-colors">Выпады, шаги и скорость</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Приставные и скрестные шаги, пассвант, смена углов атаки и быстрое восстановление гварды.</p>
+              <div class="pt-2 border-t border-[#B99A6A]/50 flex items-center justify-between gap-2">
+                <span class="font-mono text-sm font-medium text-[#8F293C] tabular-nums">2 500 ₽</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 chamfer-sm bg-[#F4E4E4] text-[#751F2F] font-classical-display text-xs font-bold uppercase tracking-[0.08em] group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] transition-colors">
+                  <span>Открыть</span>
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1.5: Recommended Topics -->
+      <section aria-label="Рекомендуем тему" class="max-w-7xl mx-auto px-6 lg:px-10 pt-12 flex flex-col gap-6">
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center gap-3 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
+            <span class="w-10 h-px bg-[#806653]/60" aria-hidden="true"></span>
+            <span class="text-[#806653]" aria-hidden="true">✦</span>
+            <span>Персональная подборка</span>
+            <span class="flex-1 h-px bg-[#806653]/40" aria-hidden="true"></span>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="headline-md" class="font-classical-display text-2xl font-semibold uppercase tracking-[0.06em] text-[#29221F]">Рекомендуем тему</h2>
+              <p data-design-text-token="body-md" class="font-classical-body italic text-sm text-[#5E493A]">Направления, которые лучше всего дополнят ваш текущий прогресс и помогут увереннее работать в паре</p>
+            </div>
+            <span class="hidden xl:block flex-1 h-px bg-[#B99A6A]/60 mx-4" aria-hidden="true"></span>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <a href="topics-hub.html" class="notched-btn-outline inline-flex items-center gap-1.5 px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+                <span>Все темы</span>
+              </a>
+              <a href="courses-gallery.html" class="notched-btn-primary inline-flex items-center gap-1.5 px-5 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+                <span>Выбрать направление</span>
+                <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <article class="h-full chamfer-box p-5 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 chamfer-sm bg-[#F4EDE0] text-[#5E493A] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">swords</span>
+                  <span>База · Оружие</span>
+                </span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">5 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F]">Стойки Vom Tag, Pflug и Ochs</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed">Разбор углов клинка, переходов между верхними и нижними гвардами и контроля дистанции.</p>
+            </div>
+            <a href="video-catalog.html" class="notched-btn-outline w-full py-2.5 text-center text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+              Изучить тему →
+            </a>
+          </article>
+
+          <article class="h-full chamfer-box p-5 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 chamfer-sm bg-[#F4EDE0] text-[#5E493A] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">directions_run</span>
+                  <span>Механика тела</span>
+                </span>
+                <span class="font-mono text-xs text-[#5E493A] tabular-nums">6 уроков</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F]">Работа ног и перенос центра</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed">Приставные и скрестные шаги, баланс в выпаде и быстрое восстановление устойчивой стойки.</p>
+            </div>
+            <a href="topics-hub.html" class="notched-btn-outline w-full py-2.5 text-center text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+              Изучить тему →
+            </a>
+          </article>
+
+          <article class="h-full chamfer-box p-5 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">workspace_premium</span>
+                  <span>Выбор наставника</span>
+                </span>
+                <span class="font-mono text-xs text-[#8F293C] tabular-nums">4 урока</span>
+              </div>
+              <h3 class="font-classical-display text-xl font-semibold text-[#29221F]">Привязка и чувство клинка</h3>
+              <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed">Работа из сильной и слабой долей, перехват инициативы и безопасные контр-действия в темп.</p>
+            </div>
+            <a href="lesson-player.html" class="notched-btn-primary w-full py-2.5 text-center text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+              Начать тему →
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 2: Platform Modules -->
+      <section class="max-w-7xl mx-auto px-6 lg:px-10 py-12 flex flex-col gap-6">
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center gap-3 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
+            <span class="w-10 h-px bg-[#806653]/60" aria-hidden="true"></span>
+            <span class="text-[#806653]" aria-hidden="true">❖</span>
+            <span>Структура подготовки</span>
+            <span class="flex-1 h-px bg-[#806653]/40" aria-hidden="true"></span>
+          </div>
+          <div class="flex flex-wrap items-center gap-4">
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="headline-md" class="font-classical-display text-2xl font-semibold uppercase tracking-[0.06em] text-[#29221F]">Всё для последовательной подготовки</h2>
+              <p data-design-text-token="body-md" class="font-classical-body italic text-sm text-[#5E493A]">Каждый раздел сервиса решает конкретную задачу между тренировками в зале</p>
+            </div>
+            <span class="hidden lg:block flex-1 h-px bg-[#B99A6A]/60" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
+          <a href="video-catalog.html" class="h-full chamfer-box p-6 flex flex-col gap-2.5 group">
+            <span class="w-10 h-10 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">play_circle</span>
+            </span>
+            <h3 class="font-classical-display text-lg font-semibold uppercase tracking-[0.04em] text-[#29221F] group-hover:text-[#8F293C] transition-colors mt-1">Видеоуроки</h3>
+            <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Удобный плеер с таймкодами, разбором ошибок и конспектом.</p>
+          </a>
+
+          <a href="topic-quiz-exercises.html" class="h-full chamfer-box p-6 flex flex-col gap-2.5 group">
+            <span class="w-10 h-10 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">assignment_turned_in</span>
+            </span>
+            <h3 class="font-classical-display text-lg font-semibold uppercase tracking-[0.04em] text-[#29221F] group-hover:text-[#8F293C] transition-colors mt-1">Задания</h3>
+            <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Визуальные задания по позициям и накопление опыта по ступеням.</p>
+          </a>
+
+          <a href="mentor-messages.html" class="h-full chamfer-box p-6 flex flex-col gap-2.5 group">
+            <span class="w-10 h-10 chamfer-sm bg-[#B99A6A] text-[#FFFCF6] flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">chat</span>
+            </span>
+            <h3 class="font-classical-display text-lg font-semibold uppercase tracking-[0.04em] text-[#29221F] group-hover:text-[#8F293C] transition-colors mt-1">Наставник</h3>
+            <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Прямые вопросы тренеру и комментарии к вашей технике.</p>
+          </a>
+
+          <a href="tips-hub.html" class="h-full chamfer-box p-6 flex flex-col gap-2.5 group">
+            <span class="w-10 h-10 chamfer-sm bg-[#B99A6A] text-[#FFFCF6] flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">menu_book</span>
+            </span>
+            <h3 class="font-classical-display text-lg font-semibold uppercase tracking-[0.04em] text-[#29221F] group-hover:text-[#8F293C] transition-colors mt-1">Советы</h3>
+            <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Иллюстрированные памятки по разминке и уходу за стальным клинком.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Section 3: Mentor & CTA Banner -->
+      <section class="max-w-7xl mx-auto px-6 lg:px-10 pb-14 flex flex-col gap-5">
+        <div class="flex items-center gap-3 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
+          <span class="w-10 h-px bg-[#806653]/60" aria-hidden="true"></span>
+          <span class="text-[#806653]" aria-hidden="true">✦</span>
+          <span>Наставник и методика</span>
+          <span class="flex-1 h-px bg-[#806653]/40" aria-hidden="true"></span>
+        </div>
+        <div class="chamfer-box p-6 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 flex flex-col gap-5">
+            <div class="flex items-center gap-3.5">
+              <img src="img/home-landing/image_8.png" alt="Кристина Коршунова" class="w-14 h-14 rounded-full object-cover border-2 border-[#8F293C] shrink-0">
+              <div class="flex flex-col">
+                <span class="font-classical-display text-xl font-semibold text-[#29221F]">Кристина Коршунова</span>
+                <span class="font-classical-body italic text-sm text-[#5E493A]">Старший наставник · Немецкая школа длинного меча</span>
+              </div>
+            </div>
+            <p class="font-classical-body text-lg text-[#29221F] text-pretty leading-relaxed">
+              «Мы строим обучение так, чтобы даже дома перед зеркалом вы понимали биомеханику стойки, логику привязки и безопасную работу с оружием.»
+            </p>
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="mentor-messages.html" class="notched-btn-primary inline-flex items-center gap-2 px-6 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.12em]">
+                <span>Задать вопрос наставнику</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="tips-article.html" class="notched-btn-outline px-6 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.12em]">
+                Читать памятку по клинку
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-4">
+            <div class="w-full h-56 chamfer-sm overflow-hidden border border-[#806653]/50 bg-[#F4EDE0]">
+              <img src="img/home-landing/image_9.png" alt="Экипировка и фехтовальный трактат" class="w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Classical Footer -->
+    <footer class="bg-[#FFFCF6]/90 border-t border-[#806653]/50">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-6 flex flex-wrap items-center justify-between gap-4">
+        <span class="font-classical-body italic text-xs text-[#5E493A]">Академия исторического фехтования · Кристина Коршунова</span>
+        <div class="hidden sm:flex items-center gap-3 text-[#806653]" aria-hidden="true">
+          <span class="w-12 h-px bg-[#806653]/50"></span>
+          <span class="text-sm">❖</span>
+          <span class="w-12 h-px bg-[#806653]/50"></span>
+        </div>
+        <div class="flex items-center gap-5 font-classical-display text-xs font-semibold uppercase tracking-[0.1em] text-[#5E493A]">
+          <a href="topics-hub.html" class="hover:text-[#8F293C] transition-colors">Темы</a>
+          <a href="video-catalog.html" class="hover:text-[#8F293C] transition-colors">Уроки</a>
+          <a href="tips-hub.html" class="hover:text-[#8F293C] transition-colors">Советы</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Floating Popup: Интересный факт дня -->
+  <aside id="daily-fact-popup" role="dialog" aria-label="Интересный факт дня" class="fixed bottom-5 right-5 z-40 w-[340px] max-w-[calc(100vw-2.5rem)] chamfer-box p-4 flex flex-col gap-2.5 shadow-xl">
+    <div class="flex items-center justify-between gap-2 border-b border-[#B99A6A]/50 pb-2">
+      <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 chamfer-sm bg-[#C9898D]/25 text-[#8F293C] font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">
+        <span class="material-symbols-outlined text-sm" aria-hidden="true">auto_stories</span>
+        <span>Интересный факт дня</span>
+      </span>
+      <button type="button" onclick="closeDailyFact()" aria-label="Закрыть факт дня" class="w-6 h-6 chamfer-sm flex items-center justify-center text-[#5E493A] hover:bg-[#F4EDE0] hover:text-[#8F293C] transition-colors cursor-pointer">
+        <span class="material-symbols-outlined text-base" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+    <h3 id="daily-fact-title" class="font-classical-display text-lg font-semibold text-[#29221F] leading-snug">
+      Зачем федершверту «крылья» у гарды?
+    </h3>
+    <p id="daily-fact-body" class="font-classical-body text-xs text-[#5E493A] leading-relaxed">
+      Расширение у основания клинка (шильт) придумали в XVI веке, чтобы сместить баланс ближе к руке и защитить пальцы при перехвате без ущерба для упругости клинка в уколе.
+    </p>
+
+    <div class="flex items-center justify-between gap-2 pt-1">
+      <span id="daily-fact-counter" class="font-mono text-[11px] text-[#806653] tabular-nums">Трактаты HEMA</span>
+      
+    </div>
+  </aside>
+
+  <script>
+    function scrollCoursesGallery(dir) {
+      var track = document.getElementById('courses-gallery-track');
+      if (track) {
+        track.scrollBy({ left: dir * 380, behavior: 'smooth' });
+      }
+    }
+
+    var dailyFacts = [
+      {
+        title: 'Зачем федершверту «крылья» у гарды?',
+        body: 'Расширение у основания клинка (шильт) придумали в XVI веке, чтобы сместить баланс ближе к руке и защитить пальцы при перехвате без ущерба для упругости клинка в уколе.',
+        meta: '1 / 3 · Трактаты HEMA'
+      },
+      {
+        title: 'Почему трактат Лихтенауэра написан в стихах?',
+        body: 'Иоганнес Лихтенауэр зашифровал базовые принципы длинного меча в рифмованный «Цеттель» (Zettel), чтобы ученики легко запоминали тактические правила наизусть и не передавали их посторонним.',
+        meta: '2 / 3 · История XIV века'
+      },
+      {
+        title: 'Стойка «Плуг» (Pflug) и контроль центра',
+        body: 'Низкая колющая стойка Pflug позволяет одновременно закрывать нижний сектор и угрожать остриём в лицо соперника — из неё выполняется самый быстрый переход в верхний Ochs.',
+        meta: '3 / 3 · Биомеханика'
+      }
+    ];
+    var dailyFactIdx = 0;
+
+    function nextDailyFact() {
+      dailyFactIdx = (dailyFactIdx + 1) % dailyFacts.length;
+      var fact = dailyFacts[dailyFactIdx];
+      document.getElementById('daily-fact-title').textContent = fact.title;
+      document.getElementById('daily-fact-body').textContent = fact.body;
+      document.getElementById('daily-fact-counter').textContent = fact.meta;
+    }
+
+    function closeDailyFact() {
+      var el = document.getElementById('daily-fact-popup');
+      if (el) el.setAttribute('hidden', '');
+    }
+  </script>
+
+
+<iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe></body></html>

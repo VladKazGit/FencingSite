@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="ru"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Подтверждение аккаунта — Кристина Коршунова</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B5122B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#8C001C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B5122B',
+        'light-on-primary-container': '#FFC5C3',
+        'light-secondary': '#88512E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB68C',
+        'light-on-secondary-container': '#7A4523',
+        'light-tertiary': '#004A5D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00637C',
+        'light-on-tertiary-container': '#95DDFA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EE',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF9EE',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF9EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE0',
+        'light-surface-container-high': '#EEE7DB',
+        'light-surface-container-highest': '#E8E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#FFDAD8',
+        'light-on-surface-variant': '#5B403F',
+        'light-outline': '#8F6F6E',
+        'light-outline-variant': '#E3BEBC',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#FFB3B1',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680012',
+        'dark-primary-container': '#B5122B',
+        'dark-on-primary-container': '#FFC5C3',
+        'dark-secondary': '#FFB68C',
+        'dark-on-secondary': '#502405',
+        'dark-secondary-container': '#6C3A19',
+        'dark-on-secondary-container': '#ECA57C',
+        'dark-tertiary': '#89D0ED',
+        'dark-on-tertiary': '#003544',
+        'dark-tertiary-container': '#00637C',
+        'dark-on-tertiary-container': '#95DDFA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130C',
+        'dark-on-background': '#E8E2D5',
+        'dark-surface': '#15130C',
+        'dark-surface-dim': '#15130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A21',
+        'dark-surface-container-highest': '#38352C',
+        'dark-on-surface': '#E8E2D5',
+        'dark-surface-variant': '#5B403F',
+        'dark-on-surface-variant': '#E3BEBC',
+        'dark-outline': '#AA8987',
+        'dark-outline-variant': '#5B403F',
+        'dark-inverse-surface': '#E8E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#BA172E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Serif"', 'sans-serif'],
+        'body': ['"PT Serif"', 'sans-serif'],
+        'label': ['"PT Serif"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .font-classical-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-classical-body { font-family: 'Spectral', Georgia, serif; }
+    .notched-btn-primary {
+      isolation: isolate; color: #FFF8EB;
+      filter: drop-shadow(0 2px 4px rgba(30, 27, 20, 0.14));
+      transition: color 0.2s ease, filter 0.2s ease;
+    }
+    .notched-btn-primary:not(.absolute) { position: relative; }
+    .notched-btn-primary::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #C59B5F;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-primary::after {
+      content: ''; position: absolute; inset: 1.5px; z-index: -1;
+      background: linear-gradient(180deg, #8A0F24 0%, #610817 100%);
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+      box-shadow: inset 0 1px 0 rgba(245, 222, 175, 0.25);
+      transition: background 0.2s ease;
+    }
+    .notched-btn-primary:hover::before { background-color: #DFB97A; }
+    .notched-btn-primary:hover::after { background: linear-gradient(180deg, #A3142C 0%, #750B1D 100%); }
+    .notched-btn-outline {
+      position: relative; isolation: isolate; color: #1E1B14;
+      transition: color 0.2s ease;
+    }
+    .notched-btn-outline::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #E3BEBC;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-outline::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #FFFFFF;
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+    }
+    .notched-btn-outline:hover { color: #8C001C; }
+    .notched-btn-outline:hover::before { background-color: #8C001C; }
+
+    .chamfer-box {
+      position: relative; isolation: isolate;
+    }
+    .chamfer-box::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: rgba(227, 190, 188, 0.85);
+      clip-path: polygon(11px 0%, calc(100% - 11px) 0%, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0% calc(100% - 11px), 0% 11px);
+    }
+    .chamfer-box::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #FFFFFF;
+      clip-path: polygon(10.5px 0%, calc(100% - 10.5px) 0%, 100% 10.5px, 100% calc(100% - 10.5px), calc(100% - 10.5px) 100%, 10.5px 100%, 0% calc(100% - 10.5px), 0% 10.5px);
+    }
+    .chamfer-sm {
+      clip-path: polygon(7px 0%, calc(100% - 7px) 0%, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0% calc(100% - 7px), 0% 7px);
+    }
+
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-classical-body antialiased">
+  <div class="min-h-[1024px] flex flex-col justify-between p-6 lg:p-10" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Minimal Classical Header -->
+    <header class="max-w-3xl w-full mx-auto flex items-center justify-between gap-4 border-b border-light-outline-variant/60 pb-3">
+      <a href="home-landing.html" class="font-classical-display text-lg font-bold uppercase tracking-[0.1em] text-light-on-surface">
+        Кристина Коршунова
+      </a>
+
+      <a href="registration-onboarding.html" class="notched-btn-outline px-4 py-1.5 text-xs uppercase tracking-[0.14em]">
+        ← Вернуться к регистрации
+      </a>
+    </header>
+
+    <!-- Main Centered Chamfered Card -->
+    <main class="max-w-3xl w-full mx-auto my-6 chamfer-box overflow-hidden">
+
+      <!-- Centered Email Code Verification -->
+      <div class="p-6 sm:p-8 lg:p-10 flex flex-col items-center text-center gap-6">
+        <!-- Step Switcher (matching RegistrationOnboarding) -->
+        <div class="flex flex-wrap items-center justify-center gap-2" aria-label="Этапы регистрации">
+          <a href="registration-onboarding.html" class="notched-btn-outline px-3 py-1.5 text-[11px] uppercase tracking-[0.1em]">
+            1. Аккаунт и профиль
+          </a>
+          <span class="text-light-on-surface-variant text-xs">→</span>
+          <span aria-current="step" class="notched-btn-primary px-3 py-1.5 text-[11px] uppercase tracking-[0.1em]">
+            2. Подтверждение почты
+          </span>
+          <span class="text-light-on-surface-variant text-xs">→</span>
+          <a href="onboarding.html" class="notched-btn-outline px-3 py-1.5 text-[11px] uppercase tracking-[0.1em]">
+            3. Онбординг по функциям
+          </a>
+        </div>
+
+        <div class="flex flex-col items-center gap-2 max-w-xl">
+          <div class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.12em] text-light-primary">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">mark_email_read</span>
+            <span>Код отправлен на почту</span>
+          </div>
+          <h1 class="font-classical-display text-3xl font-semibold uppercase tracking-[0.06em] text-light-on-surface">Подтвердите ваш аккаунт</h1>
+          <p class="font-classical-display italic text-base text-light-on-surface-variant">
+            Мы отправили 6-значный код на адрес <strong id="verify-email-target" class="not-italic font-medium text-light-on-surface">artem.volkov@example.ru</strong>. Введите его ниже, чтобы активировать профиль.
+          </p>
+        </div>
+
+        <!-- Code Input Card -->
+        <form onsubmit="confirmEmailCode(event)" class="w-full max-w-lg p-[1px] bg-light-outline-variant/80 chamfer-sm">
+          <div class="p-5 sm:p-6 bg-light-surface-container-low chamfer-sm flex flex-col items-center gap-5">
+            <div class="w-full flex flex-wrap items-center justify-between gap-2">
+              <label class="text-xs uppercase tracking-[0.1em] text-light-on-surface-variant">6-значный код из письма</label>
+              <span class="font-mono text-xs text-light-primary tabular-nums">Действует 15 мин</span>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-2.5" role="group" aria-label="Код подтверждения из почты">
+              <div class="p-[1px] bg-light-outline-variant chamfer-sm">
+                <input type="text" maxlength="1" inputmode="numeric" value="4" oninput="handleOtpInput(this, 0)" class="otp-digit w-11 h-12 text-center font-mono text-lg font-medium border-0 bg-light-surface text-light-on-surface focus:ring-0 chamfer-sm" aria-label="Цифра 1">
+              </div>
+              <div class="p-[1px] bg-light-outline-variant chamfer-sm">
+                <input type="text" maxlength="1" inputmode="numeric" value="8" oninput="handleOtpInput(this, 1)" class="otp-digit w-11 h-12 text-center font-mono text-lg font-medium border-0 bg-light-surface text-light-on-surface focus:ring-0 chamfer-sm" aria-label="Цифра 2">
+              </div>
+              <div class="p-[1px] bg-light-outline-variant chamfer-sm">
+                <input type="text" maxlength="1" inputmode="numeric" value="2" oninput="handleOtpInput(this, 2)" class="otp-digit w-11 h-12 text-center font-mono text-lg font-medium border-0 bg-light-surface text-light-on-surface focus:ring-0 chamfer-sm" aria-label="Цифра 3">
+              </div>
+              <span class="text-light-on-surface-variant font-mono text-sm px-0.5">—</span>
+              <div class="p-[1px] bg-light-outline-variant chamfer-sm">
+                <input type="text" maxlength="1" inputmode="numeric" value="9" oninput="handleOtpInput(this, 3)" class="otp-digit w-11 h-12 text-center font-mono text-lg font-medium border-0 bg-light-surface text-light-on-surface focus:ring-0 chamfer-sm" aria-label="Цифра 4">
+              </div>
+              <div class="p-[1px] bg-light-outline-variant chamfer-sm">
+                <input type="text" maxlength="1" inputmode="numeric" value="1" oninput="handleOtpInput(this, 4)" class="otp-digit w-11 h-12 text-center font-mono text-lg font-medium border-0 bg-light-surface text-light-on-surface focus:ring-0 chamfer-sm" aria-label="Цифра 5">
+              </div>
+              <div class="p-[1px] bg-light-outline-variant chamfer-sm">
+                <input type="text" maxlength="1" inputmode="numeric" value="6" oninput="handleOtpInput(this, 5)" class="otp-digit w-11 h-12 text-center font-mono text-lg font-medium border-0 bg-light-surface text-light-on-surface focus:ring-0 chamfer-sm" aria-label="Цифра 6">
+              </div>
+            </div>
+
+            <p id="verify-status-text" class="text-xs text-light-on-surface-variant text-center">
+              Повторная отправка доступна через <span class="font-mono text-light-on-surface">00:45</span>
+            </p>
+
+            <div class="w-full flex flex-wrap items-center justify-center gap-3 pt-1">
+              <button type="button" onclick="resendEmailCode()" class="notched-btn-outline px-4 py-2 text-xs uppercase tracking-[0.12em]">
+                Отправить код повторно
+              </button>
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="notched-btn-primary inline-flex items-center justify-center gap-2 px-6 py-2.5 text-xs uppercase tracking-[0.14em]">
+                <span>Подтвердить и продолжить</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Helpful Note -->
+        <div class="w-full max-w-lg flex items-center justify-center gap-2 text-xs text-light-on-surface-variant border-t border-light-outline-variant/50 pt-4">
+          <span class="material-symbols-outlined text-base text-light-primary shrink-0" aria-hidden="true">info</span>
+          <p class="leading-relaxed">
+            Если письма нет во «Входящих», проверьте папку «Спам». При ошибке в адресе <a href="registration-onboarding.html" class="text-light-primary hover:underline">вернитесь и исправьте почту</a>.
+          </p>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="max-w-3xl w-full mx-auto text-center text-xs text-light-on-surface-variant">
+      Академия исторического фехтования · Кристина Коршунова
+    </footer>
+  </div>
+
+  <script>
+    (function initEmail() {
+      const params = new URLSearchParams(window.location.search);
+      const email = params.get('email');
+      if (email) {
+        const target = document.getElementById('verify-email-target');
+        const asideEmail = document.getElementById('aside-email-preview');
+        if (target) target.textContent = email;
+        if (asideEmail) asideEmail.textContent = email;
+      }
+    })();
+
+    function handleOtpInput(el, idx) {
+      el.value = el.value.replace(/\D/g, '').slice(0, 1);
+      if (el.value && idx < 5) {
+        const digits = document.querySelectorAll('.otp-digit');
+        if (digits[idx + 1]) digits[idx + 1].focus();
+      }
+    }
+
+    function confirmEmailCode(e) {
+      e.preventDefault();
+      const digits = Array.from(document.querySelectorAll('.otp-digit')).map(i => i.value).join('');
+      const status = document.getElementById('verify-status-text');
+      if (digits.length < 6) {
+        status.textContent = 'Введите все 6 цифр кода из письма.';
+        status.className = 'text-xs text-light-primary';
+        return;
+      }
+      const link = document.getElementById('onboarding-next-link');
+      if (link) link.click();
+    }
+
+    function resendEmailCode() {
+      const status = document.getElementById('verify-status-text');
+      status.innerHTML = 'Новый код отправлен! Повторная отправка через <span class="font-mono text-light-on-surface">00:59</span>';
+      status.className = 'text-xs text-light-primary';
+    }
+  </script>
+  <a id="onboarding-next-link" href="onboarding.html" hidden></a>
+
+</body></html>

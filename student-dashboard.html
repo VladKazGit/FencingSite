@@ -1,0 +1,976 @@
+<!DOCTYPE html><html lang="ru"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет ученика — Кристина Коршунова</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B5122B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#8C001C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B5122B',
+        'light-on-primary-container': '#FFC5C3',
+        'light-secondary': '#88512E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB68C',
+        'light-on-secondary-container': '#7A4523',
+        'light-tertiary': '#004A5D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00637C',
+        'light-on-tertiary-container': '#95DDFA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EE',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF9EE',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF9EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE0',
+        'light-surface-container-high': '#EEE7DB',
+        'light-surface-container-highest': '#E8E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#FFDAD8',
+        'light-on-surface-variant': '#5B403F',
+        'light-outline': '#8F6F6E',
+        'light-outline-variant': '#E3BEBC',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#FFB3B1',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680012',
+        'dark-primary-container': '#B5122B',
+        'dark-on-primary-container': '#FFC5C3',
+        'dark-secondary': '#FFB68C',
+        'dark-on-secondary': '#502405',
+        'dark-secondary-container': '#6C3A19',
+        'dark-on-secondary-container': '#ECA57C',
+        'dark-tertiary': '#89D0ED',
+        'dark-on-tertiary': '#003544',
+        'dark-tertiary-container': '#00637C',
+        'dark-on-tertiary-container': '#95DDFA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130C',
+        'dark-on-background': '#E8E2D5',
+        'dark-surface': '#15130C',
+        'dark-surface-dim': '#15130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A21',
+        'dark-surface-container-highest': '#38352C',
+        'dark-on-surface': '#E8E2D5',
+        'dark-surface-variant': '#5B403F',
+        'dark-on-surface-variant': '#E3BEBC',
+        'dark-outline': '#AA8987',
+        'dark-outline-variant': '#5B403F',
+        'dark-inverse-surface': '#E8E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#BA172E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Serif"', 'sans-serif'],
+        'body': ['"PT Serif"', 'sans-serif'],
+        'label': ['"PT Serif"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .font-classical-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-classical-body { font-family: 'Spectral', Georgia, serif; }
+    .notched-btn-primary {
+      isolation: isolate; color: #FFF8EB;
+      filter: drop-shadow(0 2px 4px rgba(30, 27, 20, 0.14));
+      transition: color 0.2s ease, filter 0.2s ease;
+    }
+    .notched-btn-primary:not(.absolute) { position: relative; }
+    .notched-btn-primary::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #C59B5F;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-primary::after {
+      content: ''; position: absolute; inset: 1.5px; z-index: -1;
+      background: linear-gradient(180deg, #8A0F24 0%, #610817 100%);
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+      box-shadow: inset 0 1px 0 rgba(245, 222, 175, 0.25);
+      transition: background 0.2s ease;
+    }
+    .notched-btn-primary:hover::before { background-color: #DFB97A; }
+    .notched-btn-primary:hover::after { background: linear-gradient(180deg, #A3142C 0%, #750B1D 100%); }
+    .notched-btn-outline {
+      position: relative; isolation: isolate; color: #1E1B14;
+      transition: color 0.2s ease;
+    }
+    .notched-btn-outline::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #E3BEBC;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-outline::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #FFFFFF;
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+    }
+    .notched-btn-outline:hover { color: #8C001C; }
+    .notched-btn-outline:hover::before { background-color: #8C001C; }
+
+    .chamfer-box {
+      position: relative; isolation: isolate;
+    }
+    .chamfer-box::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: rgba(227, 190, 188, 0.85);
+      clip-path: polygon(11px 0%, calc(100% - 11px) 0%, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0% calc(100% - 11px), 0% 11px);
+    }
+    .chamfer-box::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #FFFFFF;
+      clip-path: polygon(10.5px 0%, calc(100% - 10.5px) 0%, 100% 10.5px, 100% calc(100% - 10.5px), calc(100% - 10.5px) 100%, 10.5px 100%, 0% calc(100% - 10.5px), 0% 10.5px);
+    }
+    .chamfer-sm {
+      clip-path: polygon(7px 0%, calc(100% - 7px) 0%, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0% calc(100% - 7px), 0% 7px);
+    }
+
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Renaissance Medallion & Treatise Progress Bar */
+    .renaissance-medallion {
+      position: relative;
+      background: radial-gradient(circle at 35% 30%, #8A3333 0%, #5B1919 68%, #3D0E0E 100%);
+      border: 2px solid #B68A47;
+      box-shadow:
+        0 0 0 3px #FBF8F3,
+        0 0 0 4px rgba(182, 138, 71, 0.55),
+        inset 0 0 0 2px rgba(235, 207, 152, 0.35),
+        0 4px 12px rgba(61, 14, 14, 0.18);
+    }
+    .renaissance-bar-frame {
+      position: relative;
+      padding: 3px;
+      background: #F4EFE6;
+      border: 1px solid #B68A47;
+      box-shadow:
+        inset 0 1px 2px rgba(42, 33, 27, 0.12),
+        0 1px 0 rgba(255, 255, 255, 0.8);
+    }
+    .renaissance-bar-fill {
+      background: linear-gradient(90deg, #5B1919 0%, #7B2828 65%, #B68A47 100%);
+      box-shadow: inset 0 1px 0 rgba(255, 236, 198, 0.45);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-classical-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Horizontal Navigation Bar -->
+    <nav aria-label="Основная навигация" class="sticky top-0 z-30 bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant/60">
+      <div class="w-full px-6 lg:px-10 py-3 flex flex-wrap items-center justify-between gap-4">
+        <!-- Brand Mark -->
+        <a href="home-landing.html" class="font-classical-display text-lg font-bold uppercase tracking-[0.1em] text-light-on-surface shrink-0">
+          Кристина Коршунова
+        </a>
+
+        <!-- Primary Navigation Links -->
+        <div class="flex flex-wrap items-center gap-1.5">
+          <a href="#dashboard" class="notched-btn-primary flex items-center gap-1.5 px-4 py-1.5 text-xs uppercase tracking-[0.12em]">
+            <span class="material-symbols-outlined text-base" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+            <span>Обучение</span>
+          </a>
+          <a href="#videos" class="notched-btn-outline flex items-center gap-1.5 px-4 py-1.5 text-xs uppercase tracking-[0.12em]">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">play_circle</span>
+            <span>Видеоуроки</span>
+          </a>
+          <a href="#mentor-threads" class="notched-btn-outline flex items-center gap-1.5 px-4 py-1.5 text-xs uppercase tracking-[0.12em]">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">chat</span>
+            <span>Наставник</span>
+            <!-- COMPONENT: badge-numeric -->
+            <span id="nav-unread-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 chamfer-sm bg-light-secondary text-light-on-secondary font-mono text-xs tabular-nums">1</span>
+          </a>
+          <button type="button" onclick="openModal(&#39;profile-modal&#39;)" class="notched-btn-outline flex items-center gap-1.5 px-4 py-1.5 text-xs uppercase tracking-[0.12em]">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">person</span>
+            <span>Профиль</span>
+          </button>
+        </div>
+
+        <!-- Right Utility Cluster: Guide + Student Profile -->
+        <div class="flex items-center gap-3 shrink-0">
+          <button type="button" onclick="openModal(&#39;onboarding-modal&#39;)" class="hidden md:inline-flex items-center gap-1.5 notched-btn-outline px-3.5 py-1.5 text-xs uppercase tracking-[0.12em]">
+            <span class="material-symbols-outlined text-base text-light-primary" aria-hidden="true">explore</span>
+            <span>Гид</span>
+          </button>
+
+          <button type="button" onclick="openModal(&#39;profile-modal&#39;)" data-component-id="avatar-editable" data-component-type="avatar" data-component-variant="editable" aria-label="Редактировать профиль и аватар" class="flex items-center gap-2 pl-1 pr-3 py-1 chamfer-sm bg-light-surface-container-lowest border border-light-outline-variant/80 hover:border-light-primary transition-colors">
+            <img id="sidebar-avatar-img" src="img/student-dashboard/image_1.png" alt="Артём Волков" class="w-7 h-7 object-cover rounded-full border border-light-primary/40">
+            <span id="sidebar-user-name" class="hidden sm:inline text-xs font-medium text-light-on-surface">Артём Волков</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content (Full Width) -->
+    <div id="dashboard" class="flex-1 min-w-0 flex flex-col">
+      <!-- Top Contextual Bar -->
+      <header class="border-b border-light-outline-variant/50 px-6 lg:px-10 py-5">
+        <div class="w-full flex flex-wrap items-center justify-between gap-4">
+          <div class="flex flex-col gap-0.5">
+            <h1 class="font-classical-display text-3xl font-semibold uppercase tracking-[0.06em] text-light-on-surface">Дневник фехтовальщика, <span id="header-user-name">Артём</span></h1>
+            <p class="font-classical-display italic text-base text-light-on-surface-variant">Продолжайте путь от базовой стойки к первому спаррингу</p>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <div class="hidden sm:flex items-center gap-1.5 px-3.5 py-2 chamfer-sm bg-light-surface-container-lowest border border-light-outline-variant/80">
+              <span class="material-symbols-outlined text-base text-light-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
+              <span class="font-mono text-xs text-light-on-surface tabular-nums">5 дней подряд</span>
+            </div>
+            <!-- COMPONENT: button-with-icon -->
+            <button type="button" onclick="openModal(&#39;question-modal&#39;)" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="notched-btn-primary inline-flex items-center justify-center gap-2 px-5 py-2.5 text-xs uppercase tracking-[0.14em]">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">chat_bubble</span>
+              <span>Задать вопрос</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Full-Width Content -->
+      <main class="flex-1 w-full p-6 lg:p-10 flex flex-col gap-6">
+        <div class="w-full flex flex-col gap-6 min-w-0">
+
+          <!-- Gamification Level Card (Golden Laurel Petals + Progress Bar) -->
+          <section aria-label="Прогресс геймификации" class="chamfer-box p-6 flex flex-col gap-4">
+            <div class="w-full flex flex-wrap sm:flex-nowrap items-center gap-5">
+                <!-- Golden Laurel Petals Level Emblem (matching image-34b81d.png) -->
+                <div class="relative w-20 h-16 flex items-center justify-center shrink-0" aria-label="Уровень 3">
+                  <svg viewBox="0 0 96 76" class="w-full h-full" fill="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="laurelGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#E7C878"></stop>
+                        <stop offset="50%" stop-color="#B68A47"></stop>
+                        <stop offset="100%" stop-color="#7E5B24"></stop>
+                      </linearGradient>
+                    </defs>
+                    <!-- Left laurel branch & golden petals -->
+                    <path d="M44 64 C28 60, 16 47, 14 28 C13 19, 17 11, 22 7" stroke="#8A652A" stroke-width="1.4" stroke-linecap="round"></path>
+                    <path d="M36 62 C29 61, 25 56, 28 51 C33 52, 37 56, 36 62 Z" fill="url(#laurelGold)" stroke="#7E5B24" stroke-width="0.7"></path>
+                    <path d="M27 55 C20 53, 17 47, 21 42 C26 44, 29 49, 27 55 Z" fill="url(#laurelGold)" stroke="#7E5B24" stroke-width="0.7"></path>
+                    <path d="M20 45 C13 41, 11 35, 16 31 C21 34, 23 39, 20 45 Z" fill="url(#laurelGold)" stroke="#7E5B24" stroke-width="0.7"></path>
+                    <path d="M16 33 C10 28, 10 21, 16 19 C20 23, 20 28, 16 33 Z" fill="url(#laurelGold)" stroke="#7E5B24" stroke-width="0.7"></path>
+                    <path d="M18 21 C14 15, 16 9, 22 8 C24 13, 23 18, 18 21 Z" fill="url(#laurelGold)" stroke="#7E5B24" stroke-width="0.7"></path>
+                    <path d="M25 13 C24 7, 28 4, 33 6 C33 11, 30 14, 25 13 Z" fill="url(#laurelGold)" stroke="#7E5B24" stroke-width="0.7"></path>
+                    <!-- Right laurel branch & golden petals -->
+                    <path d="M52 64 C68 60, 80 47, 82 28 C83 19, 79 11, 74 7" stroke="#8A652A" stroke-width="1.4" stroke-linecap="round"></path>
+                    <path d="M60 62 C67 61, 71 56, 68 51 C63 52, 59 56, 60 62 Z" fill="url(#laurelGold)" stroke="#7E5B24" stroke-width="0.7"></path>
+                    <path d="M69 55 C76 53, 79 47, 75 42 C70 44, 67 49, 69 55 Z" fill="url(#laurelGold)" stroke="#7E5B24" stroke-width="0.7"></path>
+                    <path d="M76 45 C83 41, 85 35, 80 31 C75 34, 73 39, 76 45 Z" fill="url(#laurelGold)" stroke="#7E5B24" stroke-width="0.7"></path>
+                    <path d="M80 33 C86 28, 86 21, 80 19 C76 23, 76 28, 80 33 Z" fill="url(#laurelGold)" stroke="#7E5B24" stroke-width="0.7"></path>
+                    <path d="M78 21 C82 15, 80 9, 74 8 C72 13, 73 18, 78 21 Z" fill="url(#laurelGold)" stroke="#7E5B24" stroke-width="0.7"></path>
+                    <path d="M71 13 C72 7, 68 4, 63 6 C63 11, 66 14, 71 13 Z" fill="url(#laurelGold)" stroke="#7E5B24" stroke-width="0.7"></path>
+                    <!-- Bottom ribbon tie -->
+                    <circle cx="48" cy="65" r="2.5" fill="#B68A47" stroke="#7E5B24" stroke-width="0.8"></circle>
+                  </svg>
+                  <div class="absolute inset-0 flex flex-col items-center justify-center pb-1">
+                    <span class="font-classical-display text-lg font-bold leading-none text-light-primary">III</span>
+                    <span class="font-mono text-[10px] uppercase tracking-wider text-light-on-surface-variant leading-none mt-0.5">Ур.</span>
+                  </div>
+                </div>
+
+                <!-- Progress Bar Only (No Level Names) -->
+                <div class="flex-1 min-w-[220px] flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-mono text-xs text-light-on-surface-variant tabular-nums">Прогресс</span>
+                    <span class="font-mono text-sm text-light-primary font-medium tabular-nums">1 240 / 1 500 XP</span>
+                  </div>
+                  <div class="renaissance-bar-frame w-full h-5 rounded-full overflow-hidden" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Прогресс уровня">
+                    <div class="relative h-full w-full rounded-full bg-light-surface-container-low overflow-hidden">
+                      <div class="renaissance-bar-fill h-full rounded-full relative transition-all duration-300" style="width: 82%;">
+                        <span class="absolute right-1 top-1/2 -translate-y-1/2 w-2 h-2 rotate-45 bg-light-surface-container-lowest border border-light-secondary" aria-hidden="true"></span>
+                      </div>
+                      <span class="absolute top-0 bottom-0 left-1/4 w-px bg-light-secondary/35" aria-hidden="true"></span>
+                      <span class="absolute top-0 bottom-0 left-1/2 w-px bg-light-secondary/45" aria-hidden="true"></span>
+                      <span class="absolute top-0 bottom-0 left-3/4 w-px bg-light-secondary/35" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                  <div class="flex items-center justify-between text-light-on-surface-variant font-mono text-xs tabular-nums px-1">
+                    <span>I</span>
+                    <span>II</span>
+                    <span>III · 82%</span>
+                    <span>IV</span>
+                  </div>
+                </div>
+            </div>
+          </section>
+
+          <!-- Mentor Messages & Threaded Block Comments (Center Full Width) -->
+          <section id="mentor-threads" aria-label="Личные сообщения от наставника" class="chamfer-box p-6 flex flex-col gap-4">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-light-outline-variant/50">
+              <div class="flex items-center gap-3">
+                <img src="img/student-dashboard/image_2.png" alt="Кристина Коршунова" class="w-11 h-11 rounded-full object-cover border border-light-outline-variant shrink-0">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <h2 class="font-classical-display text-xl font-semibold uppercase tracking-[0.04em] text-light-on-surface">От наставника</h2>
+                    <span id="mentor-unread-pill" class="inline-flex items-center gap-1 px-2.5 py-0.5 chamfer-sm bg-light-primary/10 text-light-primary text-xs">1 непрочитанное</span>
+                  </div>
+                  <p class="text-xs text-light-on-surface-variant">Кристина Коршунова · Мастер спорта</p>
+                </div>
+              </div>
+              <button type="button" onclick="openModal(&#39;question-modal&#39;)" class="notched-btn-outline inline-flex items-center gap-1.5 px-4 py-1.5 text-xs uppercase tracking-[0.12em]">
+                <span class="material-symbols-outlined text-base" aria-hidden="true">edit_note</span>
+                <span>Написать наставнику</span>
+              </button>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <!-- Variant 1: UNREAD Message -->
+              <div class="p-[1px] bg-light-primary/50 chamfer-sm">
+                <article id="msg-unread-1" class="p-4 chamfer-sm bg-light-surface-container-low border-l-4 border-l-light-primary flex flex-col gap-2">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <span class="w-2.5 h-2.5 rounded-full bg-light-primary shrink-0" aria-hidden="true"></span>
+                      <span class="px-2 py-0.5 chamfer-sm bg-light-primary/15 text-light-primary text-xs">Непрочитано</span>
+                      <span class="text-sm font-medium text-light-on-surface">Разбор прогресса</span>
+                    </div>
+                    <span class="font-mono text-xs text-light-on-surface-variant">Сегодня, 11:20</span>
+                  </div>
+                  <p class="text-sm text-light-on-surface leading-relaxed">
+                    Артём, отличная стойка на прошлом задании! Сейчас сосредоточьтесь на глубине выпада — не заваливайте корпус вперёд раньше руки.
+                  </p>
+                  <div class="flex items-center justify-end">
+                    <button type="button" onclick="markMessageRead(&#39;msg-unread-1&#39;, this)" class="notched-btn-outline inline-flex items-center gap-1 px-3 py-1 text-xs">
+                      <span class="material-symbols-outlined text-sm" aria-hidden="true">done_all</span>
+                      Отметить прочитанным
+                    </button>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Variant 2: READ Message -->
+              <div class="p-[1px] bg-light-outline-variant/70 chamfer-sm">
+                <article class="p-4 chamfer-sm bg-light-surface-container-lowest flex flex-col gap-1.5 opacity-90">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-sm text-light-on-surface-variant" aria-hidden="true">done_all</span>
+                      <span class="px-2 py-0.5 chamfer-sm bg-light-surface-container text-light-on-surface-variant text-xs">Прочитано</span>
+                      <span class="text-sm text-light-on-surface-variant">Совет к тесту</span>
+                    </div>
+                    <span class="font-mono text-xs text-light-on-surface-variant">Вчера</span>
+                  </div>
+                  <p class="text-sm text-light-on-surface-variant">
+                    Перед тестом по выпаду пересмотрите фрагмент на 06:15 — там разобран правильный угол колена.
+                  </p>
+                </article>
+              </div>
+
+              <!-- Variant 3: Threaded Comments under a Specific Block -->
+              <div class="p-[1px] bg-light-outline-variant/80 chamfer-sm">
+                <article class="p-4 chamfer-sm bg-light-surface-container-lowest flex flex-col gap-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-base text-light-secondary" aria-hidden="true">forum</span>
+                      <span class="px-2.5 py-0.5 chamfer-sm bg-light-surface-variant text-light-primary text-xs">Блок: «Прямой выпад: техника и возврат»</span>
+                    </div>
+                    <span class="font-mono text-xs text-light-on-surface-variant">2 комментария</span>
+                  </div>
+
+                  <!-- Thread Comments List -->
+                  <div id="block-thread-list" class="pl-4 ml-2 border-l-2 border-light-outline-variant/70 flex flex-col gap-2">
+                    <div class="p-3 chamfer-sm bg-light-surface-container-low flex flex-col gap-1">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="text-xs font-medium text-light-on-surface">Артём Волков (вы)</span>
+                        <span class="font-mono text-xs text-light-on-surface-variant">Вчера, 19:40</span>
+                      </div>
+                      <p class="text-xs text-light-on-surface leading-relaxed">На 08:10 чувствую напряжение в заднем колене при возврате. Стоит ли ставить стопу чуть шире?</p>
+                    </div>
+
+                    <div class="p-3 chamfer-sm bg-light-surface-variant/40 flex flex-col gap-1">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="text-xs font-medium text-light-primary">Кристина Коршунова · Наставник</span>
+                        <span class="font-mono text-xs text-light-on-surface-variant">Сегодня, 09:05</span>
+                      </div>
+                      <p class="text-xs text-light-on-surface leading-relaxed">Да, разверните заднюю стопу на 5–10° наружу и толкайтесь пяткой передней ноги вверх-назад, не заваливая таз.</p>
+                    </div>
+                  </div>
+
+                  <!-- Inline Reply to Block Thread -->
+                  <form onsubmit="addBlockComment(event)" class="flex items-center gap-2 pt-1">
+                    <div class="flex-1 p-[1px] bg-light-outline-variant chamfer-sm">
+                      <input id="block-comment-input" type="text" placeholder="Оставить комментарий к этому блоку..." class="w-full px-3 py-2 border-0 bg-light-surface text-xs text-light-on-surface focus:ring-0 chamfer-sm">
+                    </div>
+                    <button type="submit" class="notched-btn-primary inline-flex items-center gap-1.5 px-4 py-2 text-xs uppercase tracking-[0.12em] shrink-0">
+                      <span class="material-symbols-outlined text-sm" aria-hidden="true">send</span>
+                      Ответить
+                    </button>
+                  </form>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <!-- Video Lessons Section with Difficulty Tabs -->
+          <section id="videos" aria-label="Видеоуроки по темам и сложности" class="flex flex-col gap-6">
+            <div class="flex flex-wrap items-end justify-between gap-4 border-b border-light-outline-variant/60 pb-4">
+              <div>
+                <h2 data-design-text-token="headline-md" class="font-classical-display text-2xl font-semibold uppercase tracking-[0.06em] text-light-on-surface">Видеоуроки и задания</h2>
+                <p data-design-text-token="body-sm" class="font-classical-body italic text-sm text-light-on-surface-variant mt-0.5">Доступ открывается по мере прохождения тем и теоретических тестов</p>
+              </div>
+
+              <!-- COMPONENT: tabs-horizontal -->
+              <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+                <div role="tablist" aria-label="Уровни сложности" class="inline-flex flex-wrap items-center gap-2">
+                  <button role="tab" id="tab-all" aria-selected="true" tabindex="0" onclick="filterDifficulty(&#39;all&#39;, this)" class="diff-tab notched-btn-primary px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.08em]">
+                    <span data-design-text-token="label-lg">Все темы</span>
+                  </button>
+                  <button role="tab" id="tab-beginner" aria-selected="false" tabindex="-1" onclick="filterDifficulty(&#39;beginner&#39;, this)" class="diff-tab notched-btn-outline px-4 py-2 text-xs font-classical-display font-semibold uppercase tracking-[0.08em] text-light-on-surface-variant hover:text-light-primary">
+                    <span data-design-text-token="label-lg">Новичок</span>
+                  </button>
+                  <button role="tab" id="tab-base" aria-selected="false" tabindex="-1" onclick="filterDifficulty(&#39;base&#39;, this)" class="diff-tab notched-btn-outline px-4 py-2 text-xs font-classical-display font-semibold uppercase tracking-[0.08em] text-light-on-surface-variant hover:text-light-primary">
+                    <span data-design-text-token="label-lg">База</span>
+                  </button>
+                  <button role="tab" id="tab-tactics" aria-selected="false" tabindex="-1" onclick="filterDifficulty(&#39;tactics&#39;, this)" class="diff-tab notched-btn-outline px-4 py-2 text-xs font-classical-display font-semibold uppercase tracking-[0.08em] text-light-on-surface-variant hover:text-light-primary">
+                    <span data-design-text-token="label-lg">Тактика</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Lesson Cards Grid -->
+            <div id="lessons-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+              <!-- Lesson 1: Completed / Open -->
+              <article data-difficulty="beginner" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lesson-card h-full p-[1px] bg-light-outline-variant/85 chamfer-sm">
+                <div class="h-full bg-[#FFFFFF] chamfer-sm overflow-hidden flex flex-col justify-between">
+                  <div>
+                    <div class="relative h-48 bg-light-surface-container overflow-hidden border-b border-light-outline-variant/60">
+                      <img src="img/student-dashboard/image_3.png" alt="Боевая стойка и баланс в фехтовании" class="w-full h-full object-cover">
+                      <div class="absolute top-3 left-3 flex items-center gap-1.5">
+                        <span class="px-2.5 py-1 chamfer-sm bg-[#FFFFFF]/95 text-light-primary font-classical-display text-[11px] font-bold uppercase tracking-[0.08em] border border-light-outline-variant/60">Новичок</span>
+                        <span class="px-2.5 py-1 chamfer-sm bg-success text-on-success font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">Пройдено</span>
+                      </div>
+                      <span class="absolute bottom-3 right-3 px-2.5 py-1 chamfer-sm bg-light-inverse-surface/90 text-light-inverse-on-surface font-mono text-xs tabular-nums">11:30</span>
+                    </div>
+                    <div class="p-6 flex flex-col gap-2.5">
+                      <header>
+                        <p data-design-text-token="label-sm" class="font-mono text-[11px] uppercase tracking-[0.08em] text-light-on-surface-variant">Раздел 1 · Основы перемещения</p>
+                        <h3 data-design-text-token="title-lg" class="font-classical-display text-xl font-semibold text-light-on-surface mt-0.5">Боевая стойка и шаг вперёд</h3>
+                      </header>
+                      <p data-design-text-token="body-md" class="font-classical-body text-base text-light-on-surface-variant leading-relaxed">Постановка стоп под углом 90°, распределение веса и бесшумное скольжение по дорожке.</p>
+                      <div class="flex flex-wrap items-center gap-4 pt-1">
+                        <span class="inline-flex items-center gap-1 text-xs text-success font-classical-display font-bold uppercase tracking-[0.06em]">
+                          <span class="material-symbols-outlined text-base" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                          Задание сдано
+                        </span>
+                        <span class="inline-flex items-center gap-1 text-xs text-success font-classical-display font-bold uppercase tracking-[0.06em]">
+                          <span class="material-symbols-outlined text-base" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">quiz</span>
+                          Тест 5/5
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <footer class="px-6 pb-6 pt-4 border-t border-light-outline-variant/50 flex items-center justify-between gap-3">
+                    <button type="button" onclick="openVideoModal(&#39;Боевая стойка и шаг вперёд&#39;, &#39;11:30&#39;, &#39;Новичок&#39;)" class="notched-btn-outline inline-flex items-center justify-center gap-1.5 px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.08em] text-light-primary">
+                      <span class="material-symbols-outlined text-base" aria-hidden="true">replay</span>
+                      <span data-design-text-token="label-md">Пересмотреть</span>
+                    </button>
+                    <span data-design-text-token="mono-sm" class="font-mono text-xs text-light-on-surface-variant tabular-nums">+100 XP</span>
+                  </footer>
+                </div>
+              </article>
+
+              <!-- Lesson 2: Active / Current -->
+              <article data-difficulty="base" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lesson-card h-full p-[1px] bg-light-primary/70 chamfer-sm">
+                <div class="h-full bg-[#FFFFFF] chamfer-sm overflow-hidden flex flex-col justify-between">
+                  <div>
+                    <div class="relative h-48 bg-light-surface-container overflow-hidden border-b border-light-outline-variant/60">
+                      <img src="img/student-dashboard/image_4.png" alt="Прямой выпад со шпагой" class="w-full h-full object-cover">
+                      <div class="absolute top-3 left-3 flex items-center gap-1.5">
+                        <span class="px-2.5 py-1 chamfer-sm bg-[#FFFFFF]/95 text-light-primary font-classical-display text-[11px] font-bold uppercase tracking-[0.08em] border border-light-outline-variant/60">База</span>
+                        <span class="px-2.5 py-1 chamfer-sm bg-light-primary text-light-on-primary font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">В процессе</span>
+                      </div>
+                      <span class="absolute bottom-3 right-3 px-2.5 py-1 chamfer-sm bg-light-inverse-surface/90 text-light-inverse-on-surface font-mono text-xs tabular-nums">14:20</span>
+                    </div>
+                    <div class="p-6 flex flex-col gap-2.5">
+                      <header>
+                        <p data-design-text-token="label-sm" class="font-mono text-[11px] uppercase tracking-[0.08em] text-light-on-surface-variant">Раздел 2 · Атакующие действия</p>
+                        <h3 data-design-text-token="title-lg" class="font-classical-display text-xl font-semibold text-light-on-surface mt-0.5">Прямой выпад: техника и возврат</h3>
+                      </header>
+                      <p data-design-text-token="body-md" class="font-classical-body text-base text-light-on-surface-variant leading-relaxed">Разбор фаз выпада, вынос вооружённой руки и быстрый возврат в защитную стойку.</p>
+                      <div class="flex flex-wrap items-center gap-2 pt-1">
+                        <button type="button" onclick="openModal(&#39;assignment-modal&#39;)" class="inline-flex items-center gap-1.5 px-3 py-1 chamfer-sm bg-light-surface-container-low hover:bg-light-surface-variant border border-light-outline-variant/60 text-light-on-surface font-classical-body text-xs transition-colors">
+                          <span class="material-symbols-outlined text-sm text-light-secondary" aria-hidden="true">assignment</span>
+                          Задание: 3 серии у зеркала
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                  <footer class="px-6 pb-6 pt-4 border-t border-light-outline-variant/50 flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <!-- COMPONENT: button-primary -->
+                      <button type="button" onclick="openVideoModal(&#39;Прямой выпад: техника и возврат&#39;, &#39;14:20&#39;, &#39;База&#39;)" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="notched-btn-primary inline-flex items-center justify-center gap-1.5 px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.08em] whitespace-nowrap shrink-0">
+                        <span class="material-symbols-outlined text-base" aria-hidden="true">play_arrow</span>
+                        <span data-design-text-token="label-md">Смотреть урок</span>
+                      </button>
+                      <button type="button" onclick="openModal(&#39;quiz-modal&#39;)" class="notched-btn-outline inline-flex items-center justify-center gap-1 px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.08em] text-light-on-surface whitespace-nowrap shrink-0">
+                        <span data-design-text-token="label-md">Тест</span>
+                      </button>
+                    </div>
+                    <span data-design-text-token="mono-sm" class="font-mono text-xs text-light-primary font-semibold tabular-nums whitespace-nowrap shrink-0">+120 XP</span>
+                  </footer>
+                </div>
+              </article>
+
+              <!-- Lesson 3: Locked by quiz/progress -->
+              <article data-difficulty="tactics" class="lesson-card md:col-span-2 p-[1px] bg-light-outline-variant/85 chamfer-sm">
+                <div class="bg-[#FFFFFF] chamfer-sm overflow-hidden grid grid-cols-1 md:grid-cols-12">
+                  <div class="relative md:col-span-5 h-52 md:h-auto bg-light-surface-container overflow-hidden border-b md:border-b-0 md:border-r border-light-outline-variant/60">
+                    <img src="img/student-dashboard/image_5.png" alt="Защита четвёртая и ответный укол" class="w-full h-full object-cover">
+                    <div class="absolute top-3 left-3 flex items-center gap-1.5">
+                      <span class="px-2.5 py-1 chamfer-sm bg-[#FFFFFF]/95 text-light-on-surface font-classical-display text-[11px] font-bold uppercase tracking-[0.08em] border border-light-outline-variant/60">Тактика</span>
+                      <span class="inline-flex items-center gap-1 px-2.5 py-1 chamfer-sm bg-light-surface-container-high text-light-on-surface-variant font-classical-display text-[11px] font-bold uppercase tracking-[0.08em]">
+                        <span class="material-symbols-outlined text-xs" aria-hidden="true">lock</span>
+                        Доступ после теста
+                      </span>
+                    </div>
+                    <span class="absolute bottom-3 right-3 px-2.5 py-1 chamfer-sm bg-light-inverse-surface/90 text-light-inverse-on-surface font-mono text-xs tabular-nums">18:45</span>
+                  </div>
+                  <div class="md:col-span-7 p-6 flex flex-col justify-between gap-4">
+                    <div class="flex flex-col gap-2">
+                      <header>
+                        <p data-design-text-token="label-sm" class="font-mono text-[11px] uppercase tracking-[0.08em] text-light-on-surface-variant">Раздел 3 · Оборона и контратака</p>
+                        <h3 data-design-text-token="title-lg" class="font-classical-display text-xl font-semibold text-light-on-surface mt-0.5">Четвёртая защита и мгновенный рипост</h3>
+                      </header>
+                      <p data-design-text-token="body-md" class="font-classical-body text-base text-light-on-surface-variant leading-relaxed">Как закрыть внутренний сектор, почувствовать клинок соперника и ответить уколом в темп. Чтобы открыть видео, пройдите тест по теме «Прямой выпад».</p>
+                    </div>
+                    <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-light-outline-variant/50">
+                      <button type="button" onclick="openModal(&#39;quiz-modal&#39;)" class="notched-btn-outline inline-flex items-center justify-center gap-1.5 px-5 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.08em] text-light-primary">
+                        <span class="material-symbols-outlined text-base" aria-hidden="true">quiz</span>
+                        <span data-design-text-token="label-md">Открыть через тест</span>
+                      </button>
+                      <span data-design-text-token="mono-sm" class="font-mono text-xs text-light-on-surface-variant tabular-nums">+180 XP</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Commercial CTA: Unlock More Topics -->
+            <div class="chamfer-box p-6 md:p-7 flex flex-wrap items-center justify-between gap-5">
+              <div class="flex items-center gap-4 min-w-0">
+                <span class="w-12 h-12 chamfer-sm bg-light-surface-container-low border border-light-outline-variant/70 text-light-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-2xl" aria-hidden="true">workspace_premium</span>
+                </span>
+                <div class="flex flex-col">
+                  <h3 data-design-text-token="title-lg" class="font-classical-display text-xl font-semibold text-light-on-surface">Хотите изучить больше техник и видов оружия?</h3>
+                  <p data-design-text-token="body-sm" class="font-classical-body italic text-sm text-light-on-surface-variant">Откройте полный доступ к курсам по монтанте, федершверту, тактике боя и работе с телом.</p>
+                </div>
+              </div>
+              <a href="topics-hub.html" class="notched-btn-primary inline-flex items-center justify-center gap-2 px-6 py-3 text-xs font-classical-display font-bold uppercase tracking-[0.08em] whitespace-nowrap shrink-0">
+                <span class="material-symbols-outlined text-base" aria-hidden="true">lock_open</span>
+                <span data-design-text-token="label-lg">Взять больше тем</span>
+              </a>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <!-- Minimal Classical Footer -->
+      <footer class="w-full px-6 md:px-10 py-6 border-t border-light-outline-variant/40 text-center">
+        <p class="font-classical-body italic text-xs text-light-on-surface-variant">
+          Академия исторического фехтования · Кристина Коршунова
+        </p>
+      </footer>
+    </div>
+  </div>
+
+  <!-- MODAL 1: Profile & Avatar/Name Editing (Registration Account) -->
+  <div id="profile-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="profile-modal-title">
+    <div class="bg-light-surface-container-lowest rounded-lg max-w-md w-full p-gutter-lg shadow-xl border border-light-outline-variant/60 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 id="profile-modal-title" class="font-headline text-headline-sm text-light-on-surface">Профиль и регистрация</h2>
+        <button type="button" onclick="closeModal(&#39;profile-modal&#39;)" aria-label="Закрыть" class="p-1.5 rounded-full hover:bg-light-surface-container-low text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p class="font-body text-body-md text-light-on-surface-variant">Настройте отображаемое имя и выберите аватарку, которую увидит ваш наставник.</p>
+      <div class="flex items-center gap-gutter-md">
+        <img id="modal-avatar-preview" src="img/student-dashboard/image_1.png" alt="Текущий аватар" class="w-16 h-16 rounded-full object-cover border-2 border-light-primary">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface">Аватар ученика</span>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" onclick="selectAvatar(&#39;../../images/avatar_student.jpg&#39;)" class="px-3 py-1.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm">Фото зала</button>
+            <button type="button" onclick="selectAvatar(&#39;../../images/lesson_stance.jpg&#39;)" class="px-3 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-sm">В стойке</button>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col gap-1.5">
+        <label for="profile-name-input" class="font-label text-label-md text-light-on-surface">Имя и фамилия</label>
+        <input id="profile-name-input" type="text" value="Артём Волков" class="w-full rounded-DEFAULT border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+      </div>
+      <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm">
+        <button type="button" onclick="closeModal(&#39;profile-modal&#39;)" class="px-gutter-md py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">Отмена</button>
+        <button type="button" onclick="saveProfile()" class="px-gutter-lg py-2 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md">Сохранить профиль</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: Ask Question Service -->
+  <div id="question-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="question-modal-title">
+    <div class="bg-light-surface-container-lowest rounded-lg max-w-md w-full p-gutter-lg shadow-xl border border-light-outline-variant/60 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 id="question-modal-title" class="font-headline text-headline-sm text-light-on-surface">Задать вопрос наставнику</h2>
+        <button type="button" onclick="closeModal(&#39;question-modal&#39;)" aria-label="Закрыть" class="p-1.5 rounded-full hover:bg-light-surface-container-low text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-1.5">
+        <label for="question-topic" class="font-label text-label-md text-light-on-surface">Тема вопроса</label>
+        <select id="question-topic" class="w-full rounded-DEFAULT border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+          <option>Боевая стойка и баланс</option>
+          <option>Прямой выпад: техника и возврат</option>
+          <option>Выбор экипировки для новичка</option>
+          <option>Правила соревнований</option>
+        </select>
+      </div>
+      <div class="flex flex-col gap-1.5">
+        <label for="question-body" class="font-label text-label-md text-light-on-surface">Ваш вопрос</label>
+        <textarea id="question-body" rows="4" placeholder="Например: на каком расстоянии от стены лучше отрабатывать выпад дома?" class="w-full rounded-DEFAULT border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary"></textarea>
+      </div>
+      <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm">
+        <button type="button" onclick="closeModal(&#39;question-modal&#39;)" class="px-gutter-md py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">Отмена</button>
+        <button type="button" onclick="submitQuestion()" class="inline-flex items-center gap-1.5 px-gutter-lg py-2 rounded-full bg-light-secondary text-light-on-secondary hover:bg-light-tertiary font-label text-label-md">
+          <span class="material-symbols-outlined text-title-sm" aria-hidden="true">send</span>
+          Отправить вопрос
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: Interactive Theory Quiz -->
+  <div id="quiz-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="quiz-modal-title">
+    <div class="bg-light-surface-container-lowest rounded-lg max-w-lg w-full p-gutter-lg shadow-xl border border-light-outline-variant/60 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <span class="px-2.5 py-1 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm">Вопрос 1 из 5 · +80 XP</span>
+        <button type="button" onclick="closeModal(&#39;quiz-modal&#39;)" aria-label="Закрыть" class="p-1.5 rounded-full hover:bg-light-surface-container-low text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <h2 id="quiz-modal-title" class="font-headline text-headline-sm text-light-on-surface">Что начинает движение при выполнении правильного выпада?</h2>
+      <div class="flex flex-col gap-gutter-sm">
+        <button type="button" onclick="answerQuiz(false, this)" class="quiz-opt text-left p-gutter-md rounded-DEFAULT border border-light-outline-variant hover:border-light-primary font-body text-body-md text-light-on-surface transition-colors">
+          А. Толчок задней ногой и наклон корпуса вперёд
+        </button>
+        <button type="button" onclick="answerQuiz(true, this)" class="quiz-opt text-left p-gutter-md rounded-DEFAULT border border-light-outline-variant hover:border-light-primary font-body text-body-md text-light-on-surface transition-colors">
+          Б. Выпрямление вооружённой руки с опережением движения ног
+        </button>
+        <button type="button" onclick="answerQuiz(false, this)" class="quiz-opt text-left p-gutter-md rounded-DEFAULT border border-light-outline-variant hover:border-light-primary font-body text-body-md text-light-on-surface transition-colors">
+          В. Высокий шаг передней ногой вверх
+        </button>
+      </div>
+      <p id="quiz-feedback" hidden class="font-body text-body-md p-gutter-sm rounded-DEFAULT bg-light-surface-container-low"></p>
+      <div class="flex justify-end">
+        <button type="button" onclick="closeModal(&#39;quiz-modal&#39;)" class="px-gutter-lg py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Готово</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: Video Player Preview -->
+  <div id="video-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+    <div class="bg-light-surface-container-lowest rounded-lg max-w-2xl w-full overflow-hidden shadow-xl border border-light-outline-variant/60 flex flex-col">
+      <div class="relative h-72 bg-light-inverse-surface flex items-center justify-center">
+        <img src="img/student-dashboard/image_4.png" alt="Видеоурок" class="w-full h-full object-cover opacity-80">
+        <button type="button" aria-label="Воспроизвести видео" class="absolute w-16 h-16 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-lg">
+          <span class="material-symbols-outlined text-headline-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+        </button>
+        <button type="button" onclick="closeModal(&#39;video-modal&#39;)" aria-label="Закрыть плеер" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div>
+          <span id="video-modal-level" class="font-label text-label-sm text-light-primary">База</span>
+          <h2 id="video-modal-title" class="font-headline text-title-lg text-light-on-surface">Прямой выпад: техника и возврат</h2>
+        </div>
+        <span id="video-modal-duration" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">14:20</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 5: Mentor Chat & Onboarding Info / Assignment (shared lightweight modal) -->
+  <div id="mentor-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="mentor-modal-title">
+    <div class="bg-light-surface-container-lowest rounded-lg max-w-md w-full p-gutter-lg shadow-xl border border-light-outline-variant/60 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <img src="img/student-dashboard/image_2.png" alt="Кристина Коршунова" class="w-10 h-10 rounded-full object-cover">
+          <div>
+            <h2 id="mentor-modal-title" class="font-headline text-title-md text-light-on-surface">Кристина Коршунова</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Личные сообщения с прогрессом</p>
+          </div>
+        </div>
+        <button type="button" onclick="closeModal(&#39;mentor-modal&#39;)" aria-label="Закрыть" class="p-1.5 rounded-full hover:bg-light-surface-container-low text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="p-gutter-md rounded-DEFAULT bg-light-surface-container-low font-body text-body-md text-light-on-surface">
+        Артём, отличная стойка на прошлом задании! Сейчас сосредоточьтесь на глубине выпада — не заваливайте корпус вперёд раньше руки.
+      </div>
+      <div class="flex justify-end gap-gutter-sm">
+        <button type="button" onclick="closeModal(&#39;mentor-modal&#39;); openModal(&#39;question-modal&#39;);" class="px-gutter-lg py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Ответить наставнику</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="onboarding-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="onboarding-modal-title">
+    <div class="bg-light-surface-container-lowest rounded-lg max-w-md w-full p-gutter-lg shadow-xl border border-light-outline-variant/60 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 id="onboarding-modal-title" class="font-headline text-headline-sm text-light-on-surface">Гид по платформе</h2>
+        <button type="button" onclick="closeModal(&#39;onboarding-modal&#39;)" aria-label="Закрыть" class="p-1.5 rounded-full hover:bg-light-surface-container-low text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface">
+        <li class="flex items-start gap-2"><span class="material-symbols-outlined text-light-primary text-title-md mt-0.5" aria-hidden="true">play_circle</span><span>Смотрите видеоуроки по уровням сложности и темам.</span></li>
+        <li class="flex items-start gap-2"><span class="material-symbols-outlined text-light-primary text-title-md mt-0.5" aria-hidden="true">quiz</span><span>Сдавайте тесты и задания, чтобы копить XP и открывать новые разделы.</span></li>
+        <li class="flex items-start gap-2"><span class="material-symbols-outlined text-light-secondary text-title-md mt-0.5" aria-hidden="true">auto_awesome</span><span>Заглядывайте за ежедневным фактом и пишите наставнику при любых вопросах.</span></li>
+      </ul>
+      <div class="flex justify-end">
+        <button type="button" onclick="closeModal(&#39;onboarding-modal&#39;)" class="px-gutter-lg py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Понятно, в бой!</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="assignment-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="assignment-modal-title">
+    <div class="bg-light-surface-container-lowest rounded-lg max-w-md w-full p-gutter-lg shadow-xl border border-light-outline-variant/60 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 id="assignment-modal-title" class="font-headline text-headline-sm text-light-on-surface">Задание: 3 серии у зеркала</h2>
+        <button type="button" onclick="closeModal(&#39;assignment-modal&#39;)" aria-label="Закрыть" class="p-1.5 rounded-full hover:bg-light-surface-container-low text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p class="font-body text-body-md text-light-on-surface-variant">Выполните 3 подхода по 10 медленных выпадов перед зеркалом, контролируя, чтобы колено передней ноги не выходило за носок.</p>
+      <div class="flex justify-end gap-gutter-sm">
+        <button type="button" onclick="closeModal(&#39;assignment-modal&#39;); showToast(&#39;Задание отмечено как выполненное! +40 XP&#39;);" class="px-gutter-lg py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Отметить выполненным</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" hidden role="status" class="fixed bottom-6 right-6 z-50 px-gutter-lg py-3 rounded-full bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-md shadow-lg">
+    Готово!
+  </div>
+
+  <script>
+    const funFacts = [
+      'Почему фехтовальные костюмы белые? До появления электрофиксации на кончик оружия наносили цветную краску или мел — на белой ткани след от укола был виден судьям мгновенно.',
+      'Кончик рапиры и шпаги на соревнованиях — второе по скорости движения спортивное тело на Олимпиаде после пули в стрельбе.',
+      'Первое слово, которое слышит каждый фехтовальщик перед боем — «En garde!» («К бою!»), традиция сохраняется с XVII века.'
+    ];
+    let factIndex = 0;
+
+    function nextFunFact() {
+      factIndex = (factIndex + 1) % funFacts.length;
+      document.getElementById('fun-fact-text').textContent = funFacts[factIndex];
+    }
+
+    function filterDifficulty(level, btn) {
+      document.querySelectorAll('.diff-tab').forEach((el) => {
+        el.setAttribute('aria-selected', 'false');
+        el.setAttribute('tabindex', '-1');
+        el.className = 'diff-tab notched-btn-outline px-4 py-2 text-xs font-classical-display font-semibold uppercase tracking-[0.08em] text-light-on-surface-variant hover:text-light-primary';
+      });
+      btn.setAttribute('aria-selected', 'true');
+      btn.setAttribute('tabindex', '0');
+      btn.className = 'diff-tab notched-btn-primary px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.08em]';
+
+      document.querySelectorAll('.lesson-card').forEach((card) => {
+        if (level === 'all' || card.dataset.difficulty === level) {
+          card.removeAttribute('hidden');
+        } else {
+          card.setAttribute('hidden', '');
+        }
+      });
+    }
+
+    function openModal(id) {
+      const el = document.getElementById(id);
+      if (el) el.removeAttribute('hidden');
+    }
+
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      if (el) el.setAttribute('hidden', '');
+    }
+
+    function openVideoModal(title, duration, level) {
+      document.getElementById('video-modal-title').textContent = title;
+      document.getElementById('video-modal-duration').textContent = duration;
+      document.getElementById('video-modal-level').textContent = level;
+      openModal('video-modal');
+    }
+
+    function markMessageRead(cardId, btn) {
+      const card = document.getElementById(cardId);
+      if (!card) return;
+      card.className = 'p-4 chamfer-sm bg-light-surface-container-low/50 border border-light-outline-variant/60 flex flex-col gap-1.5 opacity-90';
+      const badge = card.querySelector('.bg-light-primary\\/15');
+      if (badge) {
+        badge.className = 'px-2 py-0.5 chamfer-sm bg-light-surface-container text-light-on-surface-variant font-classical-display text-[11px] font-bold uppercase tracking-[0.06em]';
+        badge.textContent = 'Прочитано';
+      }
+      const dot = card.querySelector('.w-2\\.5.h-2\\.5');
+      if (dot) dot.remove();
+      if (btn && btn.parentElement) btn.parentElement.remove();
+
+      const navBadge = document.getElementById('nav-unread-badge');
+      if (navBadge) navBadge.setAttribute('hidden', '');
+      const pill = document.getElementById('mentor-unread-pill');
+      if (pill) {
+        pill.className = 'inline-flex items-center gap-1 px-2.5 py-0.5 chamfer-sm bg-light-surface-container text-light-on-surface-variant font-classical-display text-xs font-semibold uppercase tracking-[0.06em]';
+        pill.textContent = 'Все прочитаны';
+      }
+      showToast('Сообщение отмечено как прочитанное');
+    }
+
+    function addBlockComment(e) {
+      e.preventDefault();
+      const input = document.getElementById('block-comment-input');
+      const text = input.value.trim();
+      if (!text) return;
+      const list = document.getElementById('block-thread-list');
+      const item = document.createElement('div');
+      item.className = 'p-3 chamfer-sm bg-light-surface-container-low/70 border border-light-outline-variant/40 flex flex-col gap-1';
+      item.innerHTML = `
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-classical-display text-xs font-bold uppercase tracking-[0.06em] text-light-on-surface">Артём Волков (вы)</span>
+          <span class="font-mono text-[11px] text-light-on-surface-variant">Только что</span>
+        </div>
+        <p class="font-classical-body text-sm text-light-on-surface"></p>
+      `;
+      item.querySelector('p').textContent = text;
+      list.appendChild(item);
+      input.value = '';
+      showToast('Комментарий добавлен к блоку');
+    }
+
+    function selectAvatar(src) {
+      document.getElementById('modal-avatar-preview').src = src;
+      document.getElementById('sidebar-avatar-img').src = src;
+    }
+
+    function saveProfile() {
+      const newName = document.getElementById('profile-name-input').value.trim() || 'Артём Волков';
+      document.getElementById('sidebar-user-name').textContent = newName;
+      document.getElementById('header-user-name').textContent = newName.split(' ')[0];
+      closeModal('profile-modal');
+      showToast('Профиль обновлён');
+    }
+
+    function submitQuestion() {
+      closeModal('question-modal');
+      document.getElementById('question-body').value = '';
+      showToast('Вопрос отправлен наставнику Кристине Коршуновой');
+    }
+
+    function answerQuiz(isCorrect, btn) {
+      const feedback = document.getElementById('quiz-feedback');
+      feedback.removeAttribute('hidden');
+      if (isCorrect) {
+        feedback.textContent = 'Верно! Рука всегда опережает движение ног — это основа чистого выпада.';
+        feedback.className = 'font-body text-body-md p-gutter-sm rounded-DEFAULT bg-light-surface-variant text-light-primary';
+      } else {
+        feedback.textContent = 'Не совсем: сначала выпрямляется вооружённая рука, и только затем идёт толчок ногами.';
+        feedback.className = 'font-body text-body-md p-gutter-sm rounded-DEFAULT bg-light-error-container text-light-on-error-container';
+      }
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.removeAttribute('hidden');
+      setTimeout(() => toast.setAttribute('hidden', ''), 3000);
+    }
+  </script>
+
+
+</body></html>

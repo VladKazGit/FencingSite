@@ -1,0 +1,572 @@
+<!DOCTYPE html><html lang="ru"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Профиль и настройки — Фехтбук HEMA</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B5122B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#8C001C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B5122B',
+        'light-on-primary-container': '#FFC5C3',
+        'light-secondary': '#88512E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB68C',
+        'light-on-secondary-container': '#7A4523',
+        'light-tertiary': '#004A5D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00637C',
+        'light-on-tertiary-container': '#95DDFA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EE',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF9EE',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF9EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE0',
+        'light-surface-container-high': '#EEE7DB',
+        'light-surface-container-highest': '#E8E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#FFDAD8',
+        'light-on-surface-variant': '#5B403F',
+        'light-outline': '#8F6F6E',
+        'light-outline-variant': '#E3BEBC',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#FFB3B1',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680012',
+        'dark-primary-container': '#B5122B',
+        'dark-on-primary-container': '#FFC5C3',
+        'dark-secondary': '#FFB68C',
+        'dark-on-secondary': '#502405',
+        'dark-secondary-container': '#6C3A19',
+        'dark-on-secondary-container': '#ECA57C',
+        'dark-tertiary': '#89D0ED',
+        'dark-on-tertiary': '#003544',
+        'dark-tertiary-container': '#00637C',
+        'dark-on-tertiary-container': '#95DDFA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130C',
+        'dark-on-background': '#E8E2D5',
+        'dark-surface': '#15130C',
+        'dark-surface-dim': '#15130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A21',
+        'dark-surface-container-highest': '#38352C',
+        'dark-on-surface': '#E8E2D5',
+        'dark-surface-variant': '#5B403F',
+        'dark-on-surface-variant': '#E3BEBC',
+        'dark-outline': '#AA8987',
+        'dark-outline-variant': '#5B403F',
+        'dark-inverse-surface': '#E8E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#BA172E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Serif"', 'sans-serif'],
+        'body': ['"PT Serif"', 'sans-serif'],
+        'label': ['"PT Serif"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .font-classical-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-classical-body { font-family: 'Spectral', Georgia, serif; }
+    .notched-btn-primary {
+      isolation: isolate; color: #FFF8EB;
+      filter: drop-shadow(0 2px 4px rgba(30, 27, 20, 0.14));
+      transition: color 0.2s ease, filter 0.2s ease;
+    }
+    .notched-btn-primary:not(.absolute) { position: relative; }
+    .notched-btn-primary::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #C59B5F;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-primary::after {
+      content: ''; position: absolute; inset: 1.5px; z-index: -1;
+      background: linear-gradient(180deg, #8A0F24 0%, #610817 100%);
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+      box-shadow: inset 0 1px 0 rgba(245, 222, 175, 0.25);
+      transition: background 0.2s ease;
+    }
+    .notched-btn-primary:hover::before { background-color: #DFB97A; }
+    .notched-btn-primary:hover::after { background: linear-gradient(180deg, #A3142C 0%, #750B1D 100%); }
+    .notched-btn-outline {
+      position: relative; isolation: isolate; color: #1E1B14;
+      transition: color 0.2s ease;
+    }
+    .notched-btn-outline::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #E3BEBC;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-outline::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #FFFFFF;
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+    }
+    .notched-btn-outline:hover { color: #8C001C; }
+    .notched-btn-outline:hover::before { background-color: #8C001C; }
+
+    .chamfer-box {
+      position: relative; isolation: isolate;
+    }
+    .chamfer-box::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: rgba(227, 190, 188, 0.85);
+      clip-path: polygon(11px 0%, calc(100% - 11px) 0%, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0% calc(100% - 11px), 0% 11px);
+    }
+    .chamfer-box::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #FFFFFF;
+      clip-path: polygon(10.5px 0%, calc(100% - 10.5px) 0%, 100% 10.5px, 100% calc(100% - 10.5px), calc(100% - 10.5px) 100%, 10.5px 100%, 0% calc(100% - 10.5px), 0% 10.5px);
+    }
+    .chamfer-sm {
+      clip-path: polygon(7px 0%, calc(100% - 7px) 0%, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0% calc(100% - 7px), 0% 7px);
+    }
+
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-classical-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Horizontal Navigation Bar -->
+    <nav aria-label="Основная навигация" class="sticky top-0 z-30 bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant/60">
+      <div class="max-w-7xl w-full mx-auto px-6 lg:px-8 py-3 flex flex-wrap lg:flex-nowrap items-center justify-between gap-3">
+        <!-- Brand Mark -->
+        <a href="student-dashboard.html" class="flex items-center gap-2.5 shrink-0 whitespace-nowrap">
+          <span class="w-8 h-8 chamfer-sm bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">swords</span>
+          </span>
+          <span data-design-text-token="title-md" class="font-classical-display text-lg font-bold uppercase tracking-[0.08em] text-light-on-surface">
+            Фехтбук HEMA
+          </span>
+        </a>
+
+        <!-- Primary Navigation Links -->
+        <div class="flex flex-wrap items-center gap-1 xl:gap-1.5">
+          <a href="student-dashboard.html" class="notched-btn-outline flex items-center gap-1.5 px-2.5 xl:px-3.5 py-1.5 text-xs font-classical-display font-semibold uppercase tracking-[0.08em] whitespace-nowrap">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">home</span>
+            <span data-design-text-token="label-lg">Обучение</span>
+          </a>
+          <a href="video-catalog.html" class="notched-btn-outline flex items-center gap-1.5 px-2.5 xl:px-3.5 py-1.5 text-xs font-classical-display font-semibold uppercase tracking-[0.08em] whitespace-nowrap">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">play_circle</span>
+            <span data-design-text-token="label-lg">Видеоуроки</span>
+          </a>
+          <a href="topic-quiz-exercises.html" class="notched-btn-outline flex items-center gap-1.5 px-2.5 xl:px-3.5 py-1.5 text-xs font-classical-display font-semibold uppercase tracking-[0.08em] whitespace-nowrap">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">assignment_turned_in</span>
+            <span data-design-text-token="label-lg">Задания и тесты</span>
+          </a>
+          <a href="mentor-messages.html" class="notched-btn-outline flex items-center gap-1.5 px-2.5 xl:px-3.5 py-1.5 text-xs font-classical-display font-semibold uppercase tracking-[0.08em] whitespace-nowrap">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Наставник</span>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 chamfer-sm bg-light-secondary text-light-on-secondary font-mono text-xs tabular-nums">
+              <span data-design-text-token="label-sm">2</span>
+            </span>
+          </a>
+          <a href="#profile" class="notched-btn-primary flex items-center gap-1.5 px-3 xl:px-4 py-1.5 text-xs font-classical-display font-bold uppercase tracking-[0.08em] whitespace-nowrap">
+            <span class="material-symbols-outlined text-base" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+            <span data-design-text-token="label-lg">Профиль</span>
+          </a>
+        </div>
+
+        <!-- Right Utility Cluster: Guide + Student Profile -->
+        <div class="flex items-center gap-2 shrink-0">
+          <a href="registration-onboarding.html" class="hidden md:inline-flex items-center gap-1.5 notched-btn-outline px-2.5 xl:px-3.5 py-1.5 text-xs font-classical-display font-semibold uppercase tracking-[0.08em] whitespace-nowrap">
+            <span class="material-symbols-outlined text-base text-light-primary" aria-hidden="true">explore</span>
+            <span data-design-text-token="label-md">Гид</span>
+          </a>
+
+          <!-- COMPONENT: avatar-editable -->
+          <button type="button" onclick="document.getElementById(&#39;profile-avatar-input&#39;).click()" data-component-id="avatar-editable" data-component-type="avatar" data-component-variant="editable" aria-label="Изменить аватар" class="flex items-center gap-2 pl-1 pr-3 py-1 chamfer-sm bg-light-surface-container-lowest border border-light-outline-variant/80 hover:border-light-primary transition-colors">
+            <img id="sidebar-avatar-img" src="img/user-profile/image_1.png" alt="Артём Волков" class="w-7 h-7 object-cover rounded-full border border-light-primary/40">
+            <span id="sidebar-user-name" data-design-text-token="title-sm" class="hidden sm:inline text-xs font-medium text-light-on-surface">Артём Волков</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content Column -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- Top Contextual Bar -->
+      <header class="bg-light-surface-container-lowest/90 border-b border-light-outline-variant/60 px-6 lg:px-10 py-5">
+        <div class="max-w-7xl w-full mx-auto flex flex-wrap items-center justify-between gap-4">
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-md" class="font-classical-display text-3xl font-semibold uppercase tracking-[0.06em] text-light-on-surface">Профиль и настройки</h1>
+          <p data-design-text-token="body-md" class="font-classical-body italic text-sm text-light-on-surface-variant">Управление личными данными, аватаркой и уведомлениями</p>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="mentor-messages.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="notched-btn-outline inline-flex items-center justify-center gap-2 px-5 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
+            <span class="material-symbols-outlined text-base text-light-primary" aria-hidden="true">chat_bubble</span>
+            <span data-design-text-token="label-lg">Задать вопрос</span>
+          </a>
+        </div>
+        </div>
+      </header>
+
+      <!-- Main Profile Grid -->
+      <main id="profile" class="flex-1 p-6 lg:p-10 pb-24 grid grid-cols-1 xl:grid-cols-12 gap-6 items-start max-w-7xl w-full mx-auto">
+
+        <!-- Left Column (7 cols): Personal Info & Preferences -->
+        <div class="xl:col-span-7 flex flex-col gap-6">
+
+          <!-- Personal Data & Avatar Card -->
+          <section aria-label="Личные данные" class="chamfer-box p-6 lg:p-7 flex flex-col gap-5">
+            <h2 data-design-text-token="title-lg" class="font-classical-display text-2xl font-semibold uppercase tracking-[0.06em] text-light-on-surface border-b border-light-outline-variant/50 pb-3">Аватарка и имя ученика</h2>
+
+            <div class="p-1 bg-light-outline-variant/75 chamfer-sm">
+              <div class="p-4 chamfer-sm bg-light-surface-container-low flex flex-wrap items-center gap-4">
+                <img id="main-avatar-preview" src="img/user-profile/image_1.png" alt="Аватар Артёма Волкова" class="w-16 h-16 rounded-full object-cover border-2 border-light-primary shrink-0">
+                <input id="profile-avatar-input" type="file" accept="image/png,image/jpeg,image/webp" hidden onchange="handleAvatarUpload(event)">
+                <div class="flex-1 min-w-0 flex flex-col gap-2">
+                  <span class="font-classical-display text-xs font-semibold uppercase tracking-[0.1em] text-light-on-surface-variant">Выберите фото или загрузите своё</span>
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <button type="button" onclick="setAvatar(&#39;../../images/avatar_student.jpg&#39;)" class="notched-btn-outline px-3 py-1 text-xs">Портрет</button>
+                    <button type="button" onclick="setAvatar(&#39;../../images/lesson_stance.jpg&#39;)" class="notched-btn-outline px-3 py-1 text-xs">В стойке</button>
+                    <button type="button" onclick="setAvatar(&#39;../../images/lesson_equipment.jpg&#39;)" class="notched-btn-outline px-3 py-1 text-xs">Маска</button>
+                    <button type="button" onclick="document.getElementById(&#39;profile-avatar-input&#39;).click()" class="px-3 py-1 chamfer-sm bg-light-surface-variant text-light-primary text-xs">Загрузить файл</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <form onsubmit="saveProfileSettings(event)" class="flex flex-col gap-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="user-fullname" class="text-xs uppercase tracking-[0.1em] text-light-on-surface-variant">Имя и фамилия</label>
+                  <div class="mt-1 p-1 bg-light-outline-variant chamfer-sm">
+                    <input id="user-fullname" type="text" value="Артём Волков" class="w-full px-3 py-2 border-0 bg-light-surface text-sm text-light-on-surface focus:ring-0 chamfer-sm">
+                  </div>
+                </div>
+                <div>
+                  <label for="user-email" class="text-xs uppercase tracking-[0.1em] text-light-on-surface-variant">Электронная почта</label>
+                  <div class="mt-1 p-1 bg-light-outline-variant chamfer-sm">
+                    <input id="user-email" type="email" value="artem.volkov@example.ru" class="w-full px-3 py-2 border-0 bg-light-surface text-sm text-light-on-surface focus:ring-0 chamfer-sm">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Weapon Choice -->
+              <div class="flex flex-col gap-2">
+                <span class="text-xs uppercase tracking-[0.1em] text-light-on-surface-variant">Основной вид оружия</span>
+                <div class="flex flex-wrap items-center gap-2">
+                  <button type="button" onclick="selectWeapon(this)" class="weapon-btn notched-btn-primary px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.08em]">Шпага</button>
+                  <button type="button" onclick="selectWeapon(this)" class="weapon-btn notched-btn-outline px-4 py-2 text-xs font-classical-display font-semibold uppercase tracking-[0.08em] text-light-on-surface-variant hover:text-light-primary">Рапира</button>
+                  <button type="button" onclick="selectWeapon(this)" class="weapon-btn notched-btn-outline px-4 py-2 text-xs font-classical-display font-semibold uppercase tracking-[0.08em] text-light-on-surface-variant hover:text-light-primary">Сабля</button>
+                  <button type="button" onclick="selectWeapon(this)" class="weapon-btn notched-btn-outline px-4 py-2 text-xs font-classical-display font-semibold uppercase tracking-[0.08em] text-light-on-surface-variant hover:text-light-primary">ХЕМА</button>
+                </div>
+              </div>
+
+              <div class="flex justify-end pt-2">
+                <!-- COMPONENT: button-primary -->
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="notched-btn-primary inline-flex items-center justify-center gap-2 px-6 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.12em]">
+                  <span data-design-text-token="label-lg">Сохранить изменения</span>
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <!-- Notifications & Daily Motivation -->
+          <section aria-label="Уведомления и мотивация" class="chamfer-box p-6 lg:p-7 flex flex-col gap-4">
+            <h2 data-design-text-token="title-lg" class="font-classical-display text-2xl font-semibold uppercase tracking-[0.06em] text-light-on-surface border-b border-light-outline-variant/50 pb-3">Уведомления по E-mail</h2>
+
+            <div class="flex flex-col gap-3">
+              <label class="flex items-center justify-between gap-4 p-4 chamfer-sm bg-light-surface-container-low border border-light-outline-variant/50 cursor-pointer">
+                <div>
+                  <span class="font-classical-display text-base font-semibold text-light-on-surface block">Новые темы и уроки</span>
+                  <span class="font-classical-body italic text-xs text-light-on-surface-variant">Уведомления о выходе новых курсов, видеоуроков и разборов на платформе</span>
+                </div>
+                <input type="checkbox" checked class="rounded-none border-light-outline-variant text-light-primary focus:ring-light-primary">
+              </label>
+
+              <label class="flex items-center justify-between gap-4 p-4 chamfer-sm bg-light-surface-container-low border border-light-outline-variant/50 cursor-pointer">
+                <div>
+                  <span class="font-classical-display text-base font-semibold text-light-on-surface block">Сообщения от наставника</span>
+                  <span class="font-classical-body italic text-xs text-light-on-surface-variant">Мгновенно оповещать о разборе прогресса и ответах на вопросы</span>
+                </div>
+                <input type="checkbox" checked class="rounded-none border-light-outline-variant text-light-primary focus:ring-light-primary">
+              </label>
+            </div>
+
+            <div class="pt-4 border-t border-light-outline-variant/50 flex flex-wrap items-center justify-between gap-3">
+              <a href="registration-onboarding.html" class="notched-btn-outline px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.08em] text-light-primary">Пройти онбординг заново</a>
+              <a href="auth-login.html" class="px-4 py-2 chamfer-sm bg-light-error-container text-light-on-error-container font-classical-display text-xs font-bold uppercase tracking-[0.08em]">Выйти из аккаунта</a>
+            </div>
+          </section>
+
+          <!-- Mentor Messages Block -->
+          <section aria-label="Сообщения от наставника" class="chamfer-box p-6 lg:p-7 flex flex-col gap-4">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-light-outline-variant/50 pb-3">
+              <div class="flex items-center gap-3 min-w-0">
+                <img src="img/user-profile/image_2.png" alt="Дмитрий Соколов" class="w-10 h-10 rounded-full object-cover border border-light-primary shrink-0">
+                <div class="min-w-0">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h2 data-design-text-token="title-lg" class="font-classical-display text-xl font-semibold uppercase tracking-[0.06em] text-light-on-surface">Сообщения от наставника</h2>
+                    <span class="px-2 py-0.5 chamfer-sm bg-light-primary/15 text-light-primary font-classical-display text-[11px] font-bold uppercase tracking-[0.06em] whitespace-nowrap shrink-0">2 новых</span>
+                  </div>
+                  <p class="font-classical-body italic text-xs text-light-on-surface-variant">Дмитрий Соколов · Мастер спорта</p>
+                </div>
+              </div>
+              <a href="mentor-messages.html" class="notched-btn-outline px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.08em] text-light-primary whitespace-nowrap shrink-0">
+                Все сообщения →
+              </a>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <article class="p-4 chamfer-sm bg-light-surface-container-lowest border border-light-primary/60 flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-light-primary shrink-0" aria-hidden="true"></span>
+                    <span class="px-2 py-0.5 chamfer-sm bg-light-primary/15 text-light-primary font-classical-display text-[11px] font-bold uppercase tracking-[0.06em]">Непрочитано</span>
+                    <span class="font-classical-display text-sm font-semibold text-light-on-surface">Разбор прогресса</span>
+                  </div>
+                  <span class="font-mono text-xs text-light-on-surface-variant">Сегодня, 11:20</span>
+                </div>
+                <p class="font-classical-body text-sm text-light-on-surface leading-relaxed">Артём, отличная стойка на прошлом задании! Сейчас сосредоточьтесь на глубине выпада — не заваливайте корпус вперёд раньше руки.</p>
+              </article>
+
+              <article class="p-4 chamfer-sm bg-light-surface-container-low/70 border border-light-outline-variant/50 flex flex-col gap-1.5 opacity-90">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="px-2 py-0.5 chamfer-sm bg-light-surface-container text-light-on-surface-variant font-classical-display text-[11px] font-bold uppercase tracking-[0.06em]">Прочитано</span>
+                    <span class="font-classical-display text-sm font-semibold text-light-on-surface">Совет к тесту</span>
+                  </div>
+                  <span class="font-mono text-xs text-light-on-surface-variant">Вчера</span>
+                </div>
+                <p class="font-classical-body text-sm text-light-on-surface-variant leading-relaxed">Перед тестом по выпаду пересмотрите фрагмент на 06:15 — там разобран правильный угол колена.</p>
+              </article>
+            </div>
+          </section>
+
+          <!-- Account Deletion Section -->
+          <section aria-label="Удаление аккаунта" class="chamfer-box p-6 lg:p-7 flex flex-col gap-4">
+            <h2 data-design-text-token="title-lg" class="font-classical-display text-2xl font-semibold uppercase tracking-[0.06em] text-light-error border-b border-light-outline-variant/50 pb-3">Удаление аккаунта</h2>
+            <p class="font-classical-body text-sm text-light-on-surface-variant leading-relaxed">
+              Безвозвратное удаление профиля, прогресса обучения, накопленного опыта и истории переписки с наставником. Восстановить данные после подтверждения будет невозможно.
+            </p>
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+              <label class="inline-flex items-center gap-2.5 cursor-pointer">
+                <input id="confirm-delete-checkbox" type="checkbox" class="rounded-none border-light-outline-variant text-light-error focus:ring-light-error">
+                <span class="font-classical-body italic text-xs text-light-on-surface-variant">Я понимаю, что все данные будут удалены</span>
+              </label>
+              <button type="button" onclick="requestAccountDeletion()" class="px-5 py-2.5 chamfer-sm bg-light-error-container text-light-on-error-container hover:bg-light-error hover:text-light-on-error font-classical-display text-xs font-bold uppercase tracking-[0.08em] transition-colors whitespace-nowrap shrink-0">
+                Удалить аккаунт
+              </button>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Right Column (5 cols): Fencing Stats & Badges -->
+        <aside class="xl:col-span-5 flex flex-col gap-6">
+
+          <!-- Stats Summary Card -->
+          <section aria-label="Статистика ученика" class="chamfer-box p-6 lg:p-7 flex flex-col gap-4">
+            <h2 data-design-text-token="title-lg" class="font-classical-display text-2xl font-semibold uppercase tracking-[0.06em] text-light-on-surface border-b border-light-outline-variant/50 pb-3">Ваш прогресс в зале</h2>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div class="p-4 chamfer-sm bg-light-surface-container-low border border-light-outline-variant/50 flex flex-col gap-1">
+                <span class="font-classical-body italic text-xs text-light-on-surface-variant">Текущий уровень</span>
+                <span class="font-mono text-xl font-semibold text-light-primary tabular-nums">Ур. 3</span>
+              </div>
+              <div class="p-4 chamfer-sm bg-light-surface-container-low border border-light-outline-variant/50 flex flex-col gap-1">
+                <span class="font-classical-body italic text-xs text-light-on-surface-variant">Накоплено опыта</span>
+                <span class="font-mono text-xl font-semibold text-light-on-surface tabular-nums">1 240 XP</span>
+              </div>
+              <div class="p-4 chamfer-sm bg-light-surface-container-low border border-light-outline-variant/50 flex flex-col gap-1">
+                <span class="font-classical-body italic text-xs text-light-on-surface-variant">Серия посещений</span>
+                <span class="font-mono text-xl font-semibold text-light-secondary tabular-nums">5 дней</span>
+              </div>
+              <div class="p-4 chamfer-sm bg-light-surface-container-low border border-light-outline-variant/50 flex flex-col gap-1">
+                <span class="font-classical-body italic text-xs text-light-on-surface-variant">Средний балл тестов</span>
+                <span class="font-mono text-xl font-semibold text-success tabular-nums">5 / 5</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Earned Badges -->
+          <section aria-label="Достижения" class="chamfer-box p-6 lg:p-7 flex flex-col gap-4">
+            <h2 data-design-text-token="title-lg" class="font-classical-display text-2xl font-semibold uppercase tracking-[0.06em] text-light-on-surface border-b border-light-outline-variant/50 pb-3">Полученные награды</h2>
+
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-3 p-3.5 chamfer-sm bg-light-surface-container-low border border-light-outline-variant/50">
+                <span class="w-10 h-10 chamfer-sm bg-light-secondary text-light-on-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-xl" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">military_tech</span>
+                </span>
+                <div>
+                  <p class="font-classical-display text-base font-semibold text-light-on-surface">Первая стойка</p>
+                  <p class="font-classical-body italic text-xs text-light-on-surface-variant">Завершён первый видеоурок и задание</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3 p-3.5 chamfer-sm bg-light-surface-container-low border border-light-outline-variant/50">
+                <span class="w-10 h-10 chamfer-sm bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-xl" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">workspace_premium</span>
+                </span>
+                <div>
+                  <p class="font-classical-display text-base font-semibold text-light-on-surface">Теоретик 5/5</p>
+                  <p class="font-classical-body italic text-xs text-light-on-surface-variant">Безошибочное прохождение теоретического теста</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </aside>
+      </main>
+
+      <!-- Minimal Classical Footer -->
+      <footer class="w-full px-6 lg:px-10 py-5 border-t border-light-outline-variant/40 text-center">
+        <p class="font-classical-body italic text-xs text-light-on-surface-variant">
+          Академия исторического фехтования · Фехтбук HEMA
+        </p>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" hidden role="status" class="fixed bottom-6 right-6 z-50 px-5 py-3 chamfer-sm bg-light-inverse-surface text-light-inverse-on-surface font-classical-display text-xs font-bold uppercase tracking-[0.08em] shadow-lg">
+    Изменения сохранены
+  </div>
+
+  <script>
+    function setAvatar(src) {
+      document.getElementById('main-avatar-preview').src = src;
+      document.getElementById('sidebar-avatar-img').src = src;
+    }
+
+    function handleAvatarUpload(e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        setAvatar(ev.target.result);
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function selectWeapon(btn) {
+      document.querySelectorAll('.weapon-btn').forEach((el) => {
+        el.className = 'weapon-btn notched-btn-outline px-4 py-2 text-xs font-classical-display font-semibold uppercase tracking-[0.08em] text-light-on-surface-variant hover:text-light-primary';
+      });
+      btn.className = 'weapon-btn notched-btn-primary px-4 py-2 text-xs font-classical-display font-bold uppercase tracking-[0.08em]';
+    }
+
+    function saveProfileSettings(e) {
+      e.preventDefault();
+      const name = document.getElementById('user-fullname').value.trim() || 'Артём Волков';
+      document.getElementById('sidebar-user-name').textContent = name;
+      const toast = document.getElementById('toast');
+      toast.textContent = 'Изменения сохранены';
+      toast.removeAttribute('hidden');
+      setTimeout(() => toast.setAttribute('hidden', ''), 3000);
+    }
+
+    function requestAccountDeletion() {
+      const cb = document.getElementById('confirm-delete-checkbox');
+      const toast = document.getElementById('toast');
+      toast.textContent = cb && cb.checked
+        ? 'Запрос на удаление аккаунта отправлен на почту'
+        : 'Подтвердите удаление аккаунта флажком';
+      toast.removeAttribute('hidden');
+      setTimeout(() => toast.setAttribute('hidden', ''), 3000);
+    }
+  </script>
+
+
+</body></html>

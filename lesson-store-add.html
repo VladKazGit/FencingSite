@@ -1,0 +1,357 @@
+<!DOCTYPE html><html lang="ru"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Докупка модулей к «Базовому старту» — Кристина Коршунова</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B5122B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#8C001C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B5122B',
+        'light-on-primary-container': '#FFC5C3',
+        'light-secondary': '#88512E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB68C',
+        'light-on-secondary-container': '#7A4523',
+        'light-tertiary': '#004A5D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00637C',
+        'light-on-tertiary-container': '#95DDFA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EE',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF9EE',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF9EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE0',
+        'light-surface-container-high': '#EEE7DB',
+        'light-surface-container-highest': '#E8E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#FFDAD8',
+        'light-on-surface-variant': '#5B403F',
+        'light-outline': '#8F6F6E',
+        'light-outline-variant': '#E3BEBC',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#FFB3B1',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680012',
+        'dark-primary-container': '#B5122B',
+        'dark-on-primary-container': '#FFC5C3',
+        'dark-secondary': '#FFB68C',
+        'dark-on-secondary': '#502405',
+        'dark-secondary-container': '#6C3A19',
+        'dark-on-secondary-container': '#ECA57C',
+        'dark-tertiary': '#89D0ED',
+        'dark-on-tertiary': '#003544',
+        'dark-tertiary-container': '#00637C',
+        'dark-on-tertiary-container': '#95DDFA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130C',
+        'dark-on-background': '#E8E2D5',
+        'dark-surface': '#15130C',
+        'dark-surface-dim': '#15130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A21',
+        'dark-surface-container-highest': '#38352C',
+        'dark-on-surface': '#E8E2D5',
+        'dark-surface-variant': '#5B403F',
+        'dark-on-surface-variant': '#E3BEBC',
+        'dark-outline': '#AA8987',
+        'dark-outline-variant': '#5B403F',
+        'dark-inverse-surface': '#E8E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#BA172E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Serif"', 'sans-serif'],
+        'body': ['"PT Serif"', 'sans-serif'],
+        'label': ['"PT Serif"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400&amp;family=PT+Serif:wght@400;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .font-classical-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-classical-body { font-family: 'Spectral', Georgia, serif; }
+    .notched-btn-primary {
+      isolation: isolate; color: #FFF8EB;
+      filter: drop-shadow(0 2px 4px rgba(30, 27, 20, 0.14));
+      transition: color 0.2s ease, filter 0.2s ease;
+    }
+    .notched-btn-primary:not(.absolute) { position: relative; }
+    .notched-btn-primary::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #C59B5F;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-primary::after {
+      content: ''; position: absolute; inset: 1.5px; z-index: -1;
+      background: linear-gradient(180deg, #8A0F24 0%, #610817 100%);
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+      box-shadow: inset 0 1px 0 rgba(245, 222, 175, 0.25);
+      transition: background 0.2s ease;
+    }
+    .notched-btn-primary:hover::before { background-color: #DFB97A; }
+    .notched-btn-primary:hover::after { background: linear-gradient(180deg, #A3142C 0%, #750B1D 100%); }
+    .notched-btn-outline { position: relative; isolation: isolate; color: #1E1B14; transition: color 0.2s ease; }
+    .notched-btn-outline::before {
+      content: ''; position: absolute; inset: 0; z-index: -2; background-color: #E3BEBC;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+    }
+    .notched-btn-outline::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1; background-color: #FFFFFF;
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+    }
+    .chamfer-box { position: relative; isolation: isolate; }
+    .chamfer-box::before {
+      content: ''; position: absolute; inset: 0; z-index: -2; background-color: rgba(227, 190, 188, 0.85);
+      clip-path: polygon(11px 0%, calc(100% - 11px) 0%, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0% calc(100% - 11px), 0% 11px);
+    }
+    .chamfer-box::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1; background-color: #FFFFFF;
+      clip-path: polygon(10.5px 0%, calc(100% - 10.5px) 0%, 100% 10.5px, 100% calc(100% - 10.5px), calc(100% - 10.5px) 100%, 10.5px 100%, 0% calc(100% - 10.5px), 0% 10.5px);
+    }
+    .chamfer-sm {
+      clip-path: polygon(7px 0%, calc(100% - 7px) 0%, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0% calc(100% - 7px), 0% 7px);
+    }
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-classical-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Task Flow Header -->
+    <header class="bg-light-surface-container-lowest/95 border-b border-light-outline-variant/60 px-gutter-lg lg:px-gutter-xl py-gutter-md">
+      <div class="max-w-6xl w-full mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <a href="video-catalog.html" class="notched-btn-outline inline-flex items-center gap-1.5 px-4 py-2 font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span>К урокам</span>
+          </a>
+          <div class="flex flex-col">
+            <span class="font-mono text-mono-sm text-light-primary uppercase tracking-wider">Шаг 1 из 3 · Докупка к «Базовому старту»</span>
+            <h1 class="font-classical-display text-headline-md text-light-on-surface">Докупка оставшихся модулей курса</h1>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 font-mono text-mono-sm text-light-on-surface-variant">
+          <span class="px-3 py-1 chamfer-sm bg-light-primary text-light-on-primary">1. Выбор</span>
+          <span>→</span>
+          <span class="px-3 py-1 chamfer-sm bg-light-surface-container-low">2. Оплата</span>
+          <span>→</span>
+          <span class="px-3 py-1 chamfer-sm bg-light-surface-container-low">3. Доступ</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main 2-Column Store Layout -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-lg lg:px-gutter-xl py-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- Left Column (8 cols): Already Unlocked + Upgrade Package + Individual Modules 3-5 -->
+      <section class="lg:col-span-8 flex flex-col gap-gutter-lg">
+
+        <!-- Already Unlocked Modules (Basic Start 1-2) -->
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="font-classical-display text-title-lg text-light-on-surface">Уже открыто в «Базовом старте»</h2>
+            <span class="px-2.5 py-0.5 chamfer-sm bg-light-surface-container-low border border-light-outline-variant/60 font-mono text-mono-sm text-success tabular-nums">Открыто: 2 / 5 модулей</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <div class="p-gutter-md chamfer-sm bg-light-surface-container-low border border-light-outline-variant/60 flex items-start justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <span class="inline-flex items-center gap-1 font-label text-label-sm text-success">
+                  <span class="material-symbols-outlined text-title-sm" aria-hidden="true">check_circle</span>
+                  <span>Уже открыт</span>
+                </span>
+                <h3 class="font-classical-display text-title-md text-light-on-surface">1. Хват, баланс и безопасность</h3>
+                <p class="font-classical-body text-body-sm text-light-on-surface-variant">3 урока · Включено в «Базовый старт»</p>
+              </div>
+              <span class="font-mono text-label-sm text-light-on-surface-variant shrink-0">Оплачено</span>
+            </div>
+
+            <div class="p-gutter-md chamfer-sm bg-light-surface-container-low border border-light-outline-variant/60 flex items-start justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <span class="inline-flex items-center gap-1 font-label text-label-sm text-success">
+                  <span class="material-symbols-outlined text-title-sm" aria-hidden="true">check_circle</span>
+                  <span>Уже открыт</span>
+                </span>
+                <h3 class="font-classical-display text-title-md text-light-on-surface">2. Стойки: Vom Tag, Pflug, Ochs</h3>
+                <p class="font-classical-body text-body-sm text-light-on-surface-variant">3 урока · Включено в «Базовый старт»</p>
+              </div>
+              <span class="font-mono text-label-sm text-light-on-surface-variant shrink-0">Оплачено</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Upgrade Bundle -->
+        <div class="flex flex-col gap-gutter-md">
+          <h2 class="font-classical-display text-title-lg text-light-on-surface">Докупить остальные модули со скидкой</h2>
+
+          <label class="chamfer-box p-gutter-lg flex flex-col justify-between gap-gutter-sm cursor-pointer">
+            <div class="flex flex-col gap-2">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 chamfer-sm bg-light-surface-variant text-light-primary font-label text-label-sm">Выгодная доплата</span>
+                  <span class="font-mono text-label-sm text-light-on-surface-variant">Учтён «Базовый старт» (1 790 ₽)</span>
+                </div>
+                <input type="radio" name="plan" value="upgrade" checked onchange="selectPlan(&#39;Докупка до полного курса (Модули 3–5)&#39;, 3110, &#39;9 уроков · +550 XP · Наставник и зачёт&#39;)" class="w-4 h-4 text-light-primary focus:ring-light-primary">
+              </div>
+              <h3 class="font-classical-display text-title-lg text-light-on-surface">Все оставшиеся модули (Модули 3–5)</h3>
+              <p class="font-classical-body text-body-sm text-light-on-surface-variant">Откройте недостающую часть курса «Федершверт»: удары (Hiebe), связывания клинков, свободный спарринг, проверка наставником и итоговый зачёт.</p>
+            </div>
+            <div class="pt-3 border-t border-light-outline-variant/40 flex items-baseline justify-between">
+              <div class="flex items-baseline gap-2.5">
+                <span class="font-mono text-title-lg text-light-primary tabular-nums">3 110 ₽</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant line-through tabular-nums">3 570 ₽</span>
+              </div>
+              <span class="font-mono text-label-sm text-success tabular-nums">Экономия 460 ₽</span>
+            </div>
+          </label>
+        </div>
+
+        <!-- Individual Remaining Modules (3-5) -->
+        
+
+      </section>
+
+      <!-- Right Column (4 cols): Order Summary -->
+      <aside class="lg:col-span-4 chamfer-box p-gutter-lg lg:sticky lg:top-8 flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between border-b border-light-outline-variant/50 pb-3">
+          <h2 class="font-classical-display text-title-lg text-light-on-surface">Ваш выбор</h2>
+          <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">receipt_long</span>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <p id="summary-title" class="font-classical-display text-title-md text-light-on-surface">Докупка до полного курса (Модули 3–5)</p>
+          <p id="summary-meta" class="font-classical-body text-body-sm text-light-on-surface-variant">9 уроков · +550 XP · Наставник и зачёт</p>
+        </div>
+
+        <div class="p-3 chamfer-sm bg-light-surface-container-low border border-light-outline-variant/50 flex flex-col gap-1.5 text-body-sm text-light-on-surface-variant">
+          <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-title-sm text-success" aria-hidden="true">check_circle</span>Уже открыты: Модули 1–2 («Базовый старт»)</span>
+          <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-title-sm text-success" aria-hidden="true">check_circle</span>Доплата без повторной оплаты базы</span>
+          <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-title-sm text-success" aria-hidden="true">check_circle</span>Мгновенный доступ после оплаты</span>
+        </div>
+
+        <div class="pt-3 border-t border-light-outline-variant/50 flex items-baseline justify-between">
+          <span class="font-label text-label-lg text-light-on-surface">Итого к оплате</span>
+          <span id="summary-price" class="font-mono text-headline-sm text-light-primary tabular-nums">3 110 ₽</span>
+        </div>
+
+        <a href="lesson-checkout.html" class="notched-btn-primary w-full py-3 px-5 inline-flex items-center justify-center gap-2 font-label text-label-lg">
+          <span>Перейти к оплате</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </aside>
+
+    </main>
+  </div>
+
+  <script>
+    function selectPlan(title, price, meta) {
+      document.querySelectorAll('.mod-check').forEach(cb => cb.checked = false);
+      document.getElementById('summary-title').textContent = title;
+      document.getElementById('summary-meta').textContent = meta;
+      document.getElementById('summary-price').textContent = price.toLocaleString('ru-RU') + ' ₽';
+    }
+
+    function recalcModules() {
+      const checked = Array.from(document.querySelectorAll('.mod-check:checked'));
+      if (checked.length === 0) {
+        const upgradeRadio = document.querySelector('input[name="plan"][value="upgrade"]');
+        upgradeRadio.checked = true;
+        selectPlan('Докупка до полного курса (Модули 3–5)', 3110, '9 уроков · +550 XP · Наставник и зачёт');
+        return;
+      }
+      document.querySelectorAll('input[name="plan"]').forEach(r => r.checked = false);
+      const total = checked.reduce((sum, el) => sum + Number(el.dataset.price), 0);
+      document.getElementById('summary-title').textContent = 'Докупка модулей: ' + checked.length;
+      document.getElementById('summary-meta').textContent = checked.map(c => c.dataset.name.split('.')[0]).join(', ');
+      document.getElementById('summary-price').textContent = total.toLocaleString('ru-RU') + ' ₽';
+    }
+  </script>
+
+
+</body></html>
