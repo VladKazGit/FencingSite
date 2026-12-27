@@ -230,7 +230,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     .gallery-scroll::-webkit-scrollbar-thumb { background: #806653; }
     [hidden] { display: none !important; }
   </style>
-<style id="centered-layout">body > div { max-width: 1440px; margin-left: auto; margin-right: auto; }</style></head>
+<style id="centered-layout">body > div:not(.fixed) { max-width: 1440px; margin-left: auto; margin-right: auto; }</style></head>
 <body class="bg-[#FFF9EE] text-[#29221F] font-classical-body antialiased">
   <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
 

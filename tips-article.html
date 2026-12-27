@@ -215,7 +215,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     .chamfer-chip-active { color: #7D1E32; font-weight: 600; }
     .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; overflow: hidden; white-space: nowrap; vertical-align: middle; }
   </style>
-<style id="centered-layout">body > div { max-width: 1440px; margin-left: auto; margin-right: auto; }</style></head>
+<style id="centered-layout">body > div:not(.fixed) { max-width: 1440px; margin-left: auto; margin-right: auto; }</style></head>
 <body class="parchment-bg text-[#241E1A] font-classical-body antialiased min-h-[1024px] px-4 sm:px-8" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
   <!-- Separate Article Window Container -->
