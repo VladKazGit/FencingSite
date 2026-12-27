@@ -782,4 +782,27 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </script>
 
 
-<iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe></body></html>
+<iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><script>
+(function () {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var sec = document.querySelector('section[aria-label="Галерея курсов"]');
+  if (!sec) return;
+  var el = sec.querySelector('[class*="overflow-x"]');
+  if (!el) return;
+  var paused = false, pos = el.scrollLeft, speed = 0.35;
+  el.addEventListener('mouseenter', function () { paused = true; });
+  el.addEventListener('mouseleave', function () { paused = false; pos = el.scrollLeft; });
+  el.addEventListener('touchstart', function () { paused = true; pos = el.scrollLeft; }, { passive: true });
+  el.addEventListener('touchend', function () { setTimeout(function () { paused = false; pos = el.scrollLeft; }, 3000); });
+  function step() {
+    if (!paused) {
+      pos += speed;
+      if (pos + el.clientWidth >= el.scrollWidth - 1) pos = 0;
+      el.scrollLeft = pos;
+    }
+    requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+})();
+</script>
+</body></html>
