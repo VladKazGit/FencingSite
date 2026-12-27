@@ -190,15 +190,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     .notched-btn-outline:hover { color: #8C001C; }
     .notched-btn-outline:hover::before { background-color: #8C001C; }
 
-    .chamfer-box {
+    .rounded-lg border border-[#806653]/30 shadow-sm {
       position: relative; isolation: isolate;
     }
-    .chamfer-box::before {
+    .rounded-lg border border-[#806653]/30 shadow-sm::before {
       content: ''; position: absolute; inset: 0; z-index: -2;
       background-color: rgba(227, 190, 188, 0.85);
       clip-path: polygon(11px 0%, calc(100% - 11px) 0%, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0% calc(100% - 11px), 0% 11px);
     }
-    .chamfer-box::after {
+    .rounded-lg border border-[#806653]/30 shadow-sm::after {
       content: ''; position: absolute; inset: 1px; z-index: -1;
       background-color: #FFFFFF;
       clip-path: polygon(10.5px 0%, calc(100% - 10.5px) 0%, 100% 10.5px, 100% calc(100% - 10.5px), calc(100% - 10.5px) 100%, 10.5px 100%, 0% calc(100% - 10.5px), 0% 10.5px);
@@ -224,7 +224,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 <body class="bg-light-surface text-light-on-surface font-classical-body antialiased">
   <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
     <!-- Top Horizontal Navigation Bar -->
-    <header data-site-header class="sticky top-0 z-40 bg-[#FFFCF6]/95 backdrop-blur-sm border-b border-[#806653]/50"><div class="max-w-7xl mx-auto px-6 lg:px-10 py-3 flex flex-wrap items-center justify-between gap-4"><a href="home-landing.html" class="flex items-center gap-3 no-underline shrink-0"><span class="w-10 h-10 bg-[#8F293C] text-[#FFFCF6] flex items-center justify-center rounded-md"><span class="material-symbols-outlined text-xl" aria-hidden="true">swords</span></span><span class="flex flex-col"><span class="text-lg font-bold uppercase tracking-[0.1em] text-[#29221F] leading-tight" style="font-family:'Cormorant Garamond',serif">Кристина Коршунова</span><span class="text-xs italic text-[#5E493A]" style="font-family:'PT Serif',serif">Онлайн-школа фехтования</span></span></a><nav aria-label="Навигация по сервису" class="hidden md:flex items-center gap-6 text-xs font-semibold uppercase tracking-[0.1em]" style="font-family:'Cormorant Garamond',serif"><a href="home-landing.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Главная</a> <a href="topics-hub.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Курсы</a><a href="video-catalog.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Мои уроки</a><a href="tips-hub.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Советы</a><a href="mentor-messages.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Наставник<span class="inline-flex items-center gap-0.5 ml-1 align-middle text-[#8F293C]"><span class="material-symbols-outlined text-base" aria-hidden="true">chat_bubble</span><span class="material-symbols-outlined text-base" aria-hidden="true">chat_bubble</span></span></a></nav><div class="flex items-center gap-3 shrink-0"><a href="student-dashboard.html" class="px-4 py-2 border border-[#8F293C] text-[#8F293C] text-xs font-bold uppercase tracking-[0.1em] no-underline">Личный кабинет</a><a href="user-profile.html" aria-label="Профиль" class="w-9 h-9 rounded-full bg-[#F4EDE0] border border-[#806653]/50 flex items-center justify-center text-[#29221F] no-underline"><span class="material-symbols-outlined text-xl" aria-hidden="true">person</span></a></div></div></header>
+    <header data-site-header class="sticky top-0 z-40 bg-[#FFF9EE]/95 backdrop-blur-sm px-4 pt-3 pb-2"><div class="max-w-7xl mx-auto px-6 lg:px-10 py-3 flex flex-wrap items-center justify-between gap-4 chamfer-sm border border-[#806653]/50 bg-[#FFFCF6]"><a href="home-landing.html" class="flex items-center gap-3 no-underline shrink-0"><span class="w-10 h-10 bg-[#8F293C] text-[#FFFCF6] flex items-center justify-center rounded-md"><span class="material-symbols-outlined text-xl" aria-hidden="true">swords</span></span><span class="flex flex-col"><span class="text-lg font-bold uppercase tracking-[0.1em] text-[#29221F] leading-tight" style="font-family:'Cormorant Garamond',serif">Кристина Коршунова</span><span class="text-xs italic text-[#5E493A]" style="font-family:'PT Serif',serif">Онлайн-школа фехтования</span></span></a><nav aria-label="Навигация по сервису" class="hidden md:flex items-center gap-6 text-xs font-semibold uppercase tracking-[0.1em]" style="font-family:'Cormorant Garamond',serif"><a href="home-landing.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Главная</a> <a href="topics-hub.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Курсы</a><a href="video-catalog.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Мои уроки</a><a href="tips-hub.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Советы</a><a href="mentor-messages.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Наставник<span class="inline-flex items-center gap-0.5 ml-1 align-middle text-[#8F293C]"><span class="material-symbols-outlined text-base" aria-hidden="true">chat_bubble</span><span class="material-symbols-outlined text-base" aria-hidden="true">chat_bubble</span></span></a></nav><div class="flex items-center gap-3 shrink-0"><a href="student-dashboard.html" class="notched-btn-outline inline-flex items-center px-5 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.1em] text-[#8F293C] no-underline">Личный кабинет</a><a href="user-profile.html" aria-label="Профиль" class="w-9 h-9 rounded-full bg-[#F4EDE0] border border-[#806653]/50 flex items-center justify-center text-[#29221F] no-underline"><span class="material-symbols-outlined text-xl" aria-hidden="true">person</span></a></div></div></header>
 
     <!-- Main Content Column -->
     <div class="flex-1 min-w-0 flex flex-col">
@@ -241,11 +241,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <span class="material-symbols-outlined text-base text-light-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_stories</span>
             <span data-design-text-token="mono-sm" class="font-mono text-xs text-light-on-surface tabular-nums">4 руководства</span>
           </div>
-          <a href="tips-article.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="notched-btn-primary inline-flex items-center justify-center gap-2 px-5 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.1em]">
-            <span class="material-symbols-outlined text-base" aria-hidden="true">menu_book</span>
-            <span data-design-text-token="label-lg">Статья о клинке</span>
-          </a>
-        </div>
+          </div>
         </div>
       </header>
 
@@ -267,7 +263,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
           <!-- Article 1: Blade Care -->
-          <a href="tips-article.html" data-category="blade" class="tip-card chamfer-box p-4 flex flex-col sm:flex-row gap-4 items-stretch group">
+          <a href="tips-article.html" data-category="blade" class="tip-card rounded-lg border border-[#806653]/30 shadow-sm p-4 flex flex-col sm:flex-row gap-4 items-stretch group">
             <div class="w-full sm:w-44 h-44 sm:h-auto shrink-0 chamfer-sm overflow-hidden bg-light-surface-container-low border border-light-outline-variant/40">
               <img src="img/tips-hub/image_2.png" alt="Уход за стальным клинком" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
             </div>
@@ -288,7 +284,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </a>
 
           <!-- Article 2: Warm-up -->
-          <a href="tips-article.html" data-category="warmup" class="tip-card chamfer-box p-4 flex flex-col sm:flex-row gap-4 items-stretch group">
+          <a href="tips-article.html" data-category="warmup" class="tip-card rounded-lg border border-[#806653]/30 shadow-sm p-4 flex flex-col sm:flex-row gap-4 items-stretch group">
             <div class="w-full sm:w-44 h-44 sm:h-auto shrink-0 chamfer-sm overflow-hidden bg-light-surface-container-low border border-light-outline-variant/40">
               <img src="img/tips-hub/image_3.png" alt="Разминка перед фехтованием" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
             </div>
@@ -309,7 +305,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </a>
 
           <!-- Article 3: Joint & Lunge Prep -->
-          <a href="tips-article.html" data-category="warmup" class="tip-card chamfer-box p-4 flex flex-col sm:flex-row gap-4 items-stretch group">
+          <a href="tips-article.html" data-category="warmup" class="tip-card rounded-lg border border-[#806653]/30 shadow-sm p-4 flex flex-col sm:flex-row gap-4 items-stretch group">
             <div class="w-full sm:w-44 h-44 sm:h-auto shrink-0 chamfer-sm overflow-hidden bg-light-surface-container-low border border-light-outline-variant/40">
               <img src="img/tips-hub/image_4.png" alt="Подготовка коленей к выпадам" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
             </div>
@@ -330,7 +326,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </a>
 
           <!-- Article 4: Gear & Safety -->
-          <a href="tips-article.html" data-category="gear" class="tip-card chamfer-box p-4 flex flex-col sm:flex-row gap-4 items-stretch group">
+          <a href="tips-article.html" data-category="gear" class="tip-card rounded-lg border border-[#806653]/30 shadow-sm p-4 flex flex-col sm:flex-row gap-4 items-stretch group">
             <div class="w-full sm:w-44 h-44 sm:h-auto shrink-0 chamfer-sm overflow-hidden bg-light-surface-container-low border border-light-outline-variant/40">
               <img src="img/tips-hub/image_5.png" alt="Проверка экипировки перед спаррингом" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
             </div>

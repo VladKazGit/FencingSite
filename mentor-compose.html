@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="ru"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Написать сообщение наставнику — Кристина Коршунова</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B5122B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#8C001C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B5122B',
+        'light-on-primary-container': '#FFC5C3',
+        'light-secondary': '#88512E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB68C',
+        'light-on-secondary-container': '#7A4523',
+        'light-tertiary': '#004A5D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00637C',
+        'light-on-tertiary-container': '#95DDFA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EE',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF9EE',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF9EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE0',
+        'light-surface-container-high': '#EEE7DB',
+        'light-surface-container-highest': '#E8E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#FFDAD8',
+        'light-on-surface-variant': '#5B403F',
+        'light-outline': '#8F6F6E',
+        'light-outline-variant': '#E3BEBC',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#FFB3B1',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680012',
+        'dark-primary-container': '#B5122B',
+        'dark-on-primary-container': '#FFC5C3',
+        'dark-secondary': '#FFB68C',
+        'dark-on-secondary': '#502405',
+        'dark-secondary-container': '#6C3A19',
+        'dark-on-secondary-container': '#ECA57C',
+        'dark-tertiary': '#89D0ED',
+        'dark-on-tertiary': '#003544',
+        'dark-tertiary-container': '#00637C',
+        'dark-on-tertiary-container': '#95DDFA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130C',
+        'dark-on-background': '#E8E2D5',
+        'dark-surface': '#15130C',
+        'dark-surface-dim': '#15130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A21',
+        'dark-surface-container-highest': '#38352C',
+        'dark-on-surface': '#E8E2D5',
+        'dark-surface-variant': '#5B403F',
+        'dark-on-surface-variant': '#E3BEBC',
+        'dark-outline': '#AA8987',
+        'dark-outline-variant': '#5B403F',
+        'dark-inverse-surface': '#E8E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#BA172E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Serif"', 'sans-serif'],
+        'body': ['"PT Serif"', 'sans-serif'],
+        'label': ['"PT Serif"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .font-classical-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-classical-body { font-family: 'Spectral', Georgia, serif; }
+    .notched-btn-primary {
+      isolation: isolate; color: #FFF8EB;
+      filter: drop-shadow(0 2px 4px rgba(30, 27, 20, 0.14));
+      transition: color 0.2s ease, filter 0.2s ease;
+    }
+    .notched-btn-primary:not(.absolute) { position: relative; }
+    .notched-btn-primary::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #C59B5F;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-primary::after {
+      content: ''; position: absolute; inset: 1.5px; z-index: -1;
+      background: linear-gradient(180deg, #8A0F24 0%, #610817 100%);
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+      box-shadow: inset 0 1px 0 rgba(245, 222, 175, 0.25);
+      transition: background 0.2s ease;
+    }
+    .notched-btn-primary:hover::before { background-color: #DFB97A; }
+    .notched-btn-primary:hover::after { background: linear-gradient(180deg, #A3142C 0%, #750B1D 100%); }
+    .notched-btn-outline {
+      position: relative; isolation: isolate; color: #1E1B14;
+      transition: color 0.2s ease;
+    }
+    .notched-btn-outline::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: #E3BEBC;
+      clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
+      transition: background-color 0.2s ease;
+    }
+    .notched-btn-outline::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #FFFFFF;
+      clip-path: polygon(8.5px 0%, calc(100% - 8.5px) 0%, 100% 8.5px, 100% calc(100% - 8.5px), calc(100% - 8.5px) 100%, 8.5px 100%, 0% calc(100% - 8.5px), 0% 8.5px);
+    }
+    .notched-btn-outline:hover { color: #8C001C; }
+    .notched-btn-outline:hover::before { background-color: #8C001C; }
+
+    .chamfer-box {
+      position: relative; isolation: isolate;
+    }
+    .chamfer-box::before {
+      content: ''; position: absolute; inset: 0; z-index: -2;
+      background-color: rgba(227, 190, 188, 0.85);
+      clip-path: polygon(11px 0%, calc(100% - 11px) 0%, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0% calc(100% - 11px), 0% 11px);
+    }
+    .chamfer-box::after {
+      content: ''; position: absolute; inset: 1px; z-index: -1;
+      background-color: #FFFFFF;
+      clip-path: polygon(10.5px 0%, calc(100% - 10.5px) 0%, 100% 10.5px, 100% calc(100% - 10.5px), calc(100% - 10.5px) 100%, 10.5px 100%, 0% calc(100% - 10.5px), 0% 10.5px);
+    }
+    .chamfer-sm {
+      clip-path: polygon(7px 0%, calc(100% - 7px) 0%, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0% calc(100% - 7px), 0% 7px);
+    }
+
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<style id="centered-layout">body > div { max-width: 1440px; margin-left: auto; margin-right: auto; }</style></head>
+<body class="bg-light-surface text-light-on-surface font-classical-body antialiased">
+<header data-site-header class="sticky top-0 z-40 bg-[#FFF9EE]/95 backdrop-blur-sm px-4 pt-3 pb-2"><div class="max-w-7xl mx-auto px-6 lg:px-10 py-3 flex flex-wrap items-center justify-between gap-4 chamfer-sm border border-[#806653]/50 bg-[#FFFCF6]"><a href="home-landing.html" class="flex items-center gap-3 no-underline shrink-0"><span class="w-10 h-10 bg-[#8F293C] text-[#FFFCF6] flex items-center justify-center rounded-md"><span class="material-symbols-outlined text-xl" aria-hidden="true">swords</span></span><span class="flex flex-col"><span class="text-lg font-bold uppercase tracking-[0.1em] text-[#29221F] leading-tight" style="font-family:'Cormorant Garamond',serif">Кристина Коршунова</span><span class="text-xs italic text-[#5E493A]" style="font-family:'PT Serif',serif">Онлайн-школа фехтования</span></span></a><nav aria-label="Навигация по сервису" class="hidden md:flex items-center gap-6 text-xs font-semibold uppercase tracking-[0.1em]" style="font-family:'Cormorant Garamond',serif"><a href="home-landing.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Главная</a> <a href="topics-hub.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Курсы</a><a href="video-catalog.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Мои уроки</a><a href="tips-hub.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Советы</a><a href="mentor-messages.html" class="no-underline text-[#5E493A] hover:text-[#8F293C]">Наставник<span class="inline-flex items-center gap-0.5 ml-1 align-middle text-[#8F293C]"><span class="material-symbols-outlined text-base" aria-hidden="true">chat_bubble</span><span class="material-symbols-outlined text-base" aria-hidden="true">chat_bubble</span></span></a></nav><div class="flex items-center gap-3 shrink-0"><a href="student-dashboard.html" class="notched-btn-outline inline-flex items-center px-5 py-2.5 text-xs font-classical-display font-bold uppercase tracking-[0.1em] text-[#8F293C] no-underline">Личный кабинет</a><a href="user-profile.html" aria-label="Профиль" class="w-9 h-9 rounded-full bg-[#F4EDE0] border border-[#806653]/50 flex items-center justify-center text-[#29221F] no-underline"><span class="material-symbols-outlined text-xl" aria-hidden="true">person</span></a></div></div></header>
+<main class="max-w-3xl mx-auto px-6 lg:px-10 py-12">
+  <p class="text-xs tracking-[0.2em] uppercase text-[#8F293C]" style="font-family:'Cormorant Garamond',serif">Новое сообщение</p>
+  <h1 class="mt-2 text-4xl font-bold uppercase" style="font-family:'Cormorant Garamond',serif">Написать сообщение наставнику</h1>
+  <p class="mt-2 italic text-[#5E493A]" style="font-family:'PT Serif',serif">Вопрос можно привязать к уроку или отправить без привязки.</p>
+  <form class="mt-8 space-y-6 bg-white border border-[#806653]/30 rounded-lg p-8 shadow-sm" action="mentor-sent.html" method="get">
+    <div>
+      <label class="block text-xs uppercase tracking-[0.15em] text-[#5E493A] mb-2">Привязка к уроку</label>
+      <select class="w-full border border-[#806653]/40 bg-[#FFF9EE] px-4 py-3 rounded-sm">
+        <option>Без привязки к уроку</option>
+        <option>Модуль 2 · Урок 4 · Прямой выпад: техника и возврат</option>
+        <option>Модуль 3 · Урок 5 · Удары Oberhau и Zornhau</option>
+      </select>
+    </div>
+    <div>
+      <label class="block text-xs uppercase tracking-[0.15em] text-[#5E493A] mb-2">Тема</label>
+      <input class="w-full border border-[#806653]/40 bg-[#FFF9EE] px-4 py-3 rounded-sm" placeholder="Например: возврат из выпада">
+    </div>
+    <div>
+      <label class="block text-xs uppercase tracking-[0.15em] text-[#5E493A] mb-2">Сообщение</label>
+      <textarea rows="6" class="w-full border border-[#806653]/40 bg-[#FFF9EE] px-4 py-3 rounded-sm" placeholder="Опишите, что получается и что нет"></textarea>
+    </div>
+    <div>
+      <label class="block text-xs uppercase tracking-[0.15em] text-[#5E493A] mb-2">Видео (необязательно)</label>
+      <div class="border border-dashed border-[#806653]/60 bg-[#FFF9EE] px-4 py-6 text-center text-sm text-[#5E493A]">Перетащите файл или выберите на компьютере (до 200 МБ)</div>
+    </div>
+    <div class="flex flex-wrap gap-4 justify-end">
+      <a href="mentor-messages.html" class="px-6 py-3 border border-[#8F293C] text-[#8F293C] text-xs font-bold uppercase tracking-[0.15em] no-underline rounded-sm">Отмена</a>
+      <button type="submit" class="px-6 py-3 bg-gradient-to-b from-[#B5122B] to-[#8C001C] text-white text-xs font-bold uppercase tracking-[0.15em] border border-[#B98B3E]/70 rounded-sm">Отправить →</button>
+    </div>
+  </form>
+</main>
+<footer class="max-w-7xl mx-auto px-6 lg:px-10 py-8 text-sm italic text-[#5E493A]" style="font-family:'PT Serif',serif">Онлайн-школа фехтования Кристина Коршунова</footer>
+</body></html>
