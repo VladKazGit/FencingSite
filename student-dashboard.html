@@ -282,7 +282,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </header>
 
       <!-- Main Full-Width Content -->
-      <main class="relative z-10 flex-1 w-full p-6 lg:p-10 flex flex-col gap-6">
+      <main class="relative flex-1 w-full p-6 lg:p-10 flex flex-col gap-6">
         <div class="w-full flex flex-col gap-6 min-w-0">
 
           <!-- Gamification Level Card (Golden Laurel Petals + Progress Bar) -->
@@ -629,7 +629,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <!-- MODAL 1: Profile & Avatar/Name Editing (Registration Account) -->
-  <div id="profile-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="profile-modal-title">
+  <div id="profile-modal" hidden class="fixed inset-0 z-50 backdrop-blur-sm bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="profile-modal-title">
     <div class="bg-light-surface-container-lowest rounded-lg max-w-md w-full p-gutter-lg shadow-xl border border-light-outline-variant/60 flex flex-col gap-gutter-md">
       <div class="flex items-center justify-between">
         <h2 id="profile-modal-title" class="font-headline text-headline-sm text-light-on-surface">Профиль и регистрация</h2>
@@ -660,7 +660,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <!-- MODAL 2: Ask Question Service -->
-  <div id="question-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="question-modal-title">
+  <div id="question-modal" hidden class="fixed inset-0 z-50 backdrop-blur-sm bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="question-modal-title">
     <div class="bg-light-surface-container-lowest rounded-lg max-w-md w-full p-gutter-lg shadow-xl border border-light-outline-variant/60 flex flex-col gap-gutter-md">
       <div class="flex items-center justify-between">
         <h2 id="question-modal-title" class="font-headline text-headline-sm text-light-on-surface">Написать сообщение наставнику</h2>
@@ -692,7 +692,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <!-- MODAL 3: Interactive Theory Quiz -->
-  <div id="quiz-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="quiz-modal-title">
+  <div id="quiz-modal" hidden class="fixed inset-0 z-50 backdrop-blur-sm bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="quiz-modal-title">
     <div class="bg-light-surface-container-lowest rounded-lg max-w-lg w-full p-gutter-lg shadow-xl border border-light-outline-variant/60 flex flex-col gap-gutter-md">
       <div class="flex items-center justify-between">
         <span class="px-2.5 py-1 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm">Вопрос 1 из 5 · +80 XP</span>
@@ -720,7 +720,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <!-- MODAL 4: Video Player Preview -->
-  <div id="video-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+  <div id="video-modal" hidden class="fixed inset-0 z-50 backdrop-blur-sm bg-light-on-surface/50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
     <div class="bg-light-surface-container-lowest rounded-lg max-w-2xl w-full overflow-hidden shadow-xl border border-light-outline-variant/60 flex flex-col">
       <div class="relative h-72 bg-light-inverse-surface flex items-center justify-center">
         <img src="img/student-dashboard/image_4.png" alt="Видеоурок" class="w-full h-full object-cover opacity-80">
@@ -742,7 +742,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <!-- MODAL 5: Mentor Chat & Onboarding Info / Assignment (shared lightweight modal) -->
-  <div id="mentor-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="mentor-modal-title">
+  <div id="mentor-modal" hidden class="fixed inset-0 z-50 backdrop-blur-sm bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="mentor-modal-title">
     <div class="bg-light-surface-container-lowest rounded-lg max-w-md w-full p-gutter-lg shadow-xl border border-light-outline-variant/60 flex flex-col gap-gutter-md">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-gutter-sm">
@@ -765,7 +765,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </div>
   </div>
 
-  <div id="onboarding-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="onboarding-modal-title">
+  <div id="onboarding-modal" hidden class="fixed inset-0 z-50 backdrop-blur-sm bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="onboarding-modal-title">
     <div class="bg-light-surface-container-lowest rounded-lg max-w-md w-full p-gutter-lg shadow-xl border border-light-outline-variant/60 flex flex-col gap-gutter-md">
       <div class="flex items-center justify-between">
         <h2 id="onboarding-modal-title" class="font-headline text-headline-sm text-light-on-surface">Гид по платформе</h2>
@@ -784,7 +784,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </div>
   </div>
 
-  <div id="assignment-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="assignment-modal-title">
+  <div id="assignment-modal" hidden class="fixed inset-0 z-50 backdrop-blur-sm bg-light-on-surface/40 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="assignment-modal-title">
     <div class="bg-light-surface-container-lowest rounded-lg max-w-md w-full p-gutter-lg shadow-xl border border-light-outline-variant/60 flex flex-col gap-gutter-md">
       <div class="flex items-center justify-between">
         <h2 id="assignment-modal-title" class="font-headline text-headline-sm text-light-on-surface">Задание: 3 серии у зеркала</h2>
