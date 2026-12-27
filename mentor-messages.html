@@ -337,7 +337,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <!-- Chat Composer -->
           <form onsubmit="sendChatMessage(event)" class="pt-gutter-md border-t border-light-outline-variant/50 flex flex-wrap sm:flex-nowrap items-center gap-gutter-sm">
-            <div class="flex-1 min-w-[200px] chamfer-box chamfer-cream"><input id="chat-input" type="text" placeholder="Ответить в диалоге по уроку..." aria-label="Сообщение в диалоге по уроку" class="w-full h-full bg-transparent border-0 px-4 py-2.5 outline-none text-light-on-surface font-classical-body text-body-md focus:border-light-primary focus:ring-light-primary"></div>
+            <div class="flex-1 min-w-[200px] chamfer-box chamfer-cream w-full">><input id="chat-input" type="text" placeholder="Ответить в диалоге по уроку..." aria-label="Сообщение в диалоге по уроку" class="w-full h-full bg-transparent border-0 px-4 py-2.5 outline-none text-light-on-surface font-classical-body text-body-md focus:border-light-primary focus:ring-light-primary"></div>
             <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-2.5 notched-btn-primary hover:-container font-label text-label-lg transition-colors duration-state-change shrink-0">
               <span data-design-text-token="label-lg">Отправить</span>
               <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
