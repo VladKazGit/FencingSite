@@ -252,7 +252,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
         </a>
 
-        <nav aria-label="Навигация по сервису" class="hidden md:flex items-center gap-6 font-classical-display text-xs font-semibold uppercase tracking-[0.1em]">
+        <nav aria-label="Навигация по сервису" class="relative pt-7 hidden md:flex items-center gap-6 font-classical-display text-xs font-semibold uppercase tracking-[0.1em]"><img src="img/decor/crown.webp" alt="" aria-hidden="true" class="pointer-events-none select-none absolute left-1/2 -translate-x-1/2 top-0 w-20 h-auto">
           <a href="home-landing.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Главная</a> <a href="topics-hub.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Курсы</a>
           <a href="video-catalog.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Мои курсы</a>
           <a href="tips-hub.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Советы</a>
@@ -273,8 +273,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <main id="top" class="flex-1">
       <!-- Hero Section -->
-      <section class="max-w-7xl mx-auto px-6 lg:px-10 py-7 lg:py-9 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-2 items-center">
-        <div class="lg:col-span-6 flex flex-col gap-4">
+      <section class="relative max-w-7xl mx-auto px-6 lg:px-10 py-7 lg:py-9 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-2 items-center">
+        <div class="lg:col-span-6 flex flex-col gap-4 relative z-10">
           <div class="inline-flex items-center gap-3 self-start text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
             <span class="w-8 h-px bg-[#806653]/70" aria-hidden="true"></span>
             <span>Онлайн-школа фехтования Кристина Коршунова</span>
@@ -327,7 +327,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
           </div>
         </div>
-      </section>
+      
+  <img src="img/decor/flower.webp" alt="" aria-hidden="true" class="hidden xl:block pointer-events-none select-none absolute left-[-9rem] top-1/2 -translate-y-1/2 h-[95%] w-auto max-w-none opacity-90 z-0">
+  <img src="img/decor/birds.webp" alt="" aria-hidden="true" class="hidden md:block pointer-events-none select-none absolute right-[-1rem] bottom-[-2.5rem] w-44 lg:w-56 h-auto z-0">
+</section>
 
       <!-- Section 0.5: Resume Last Lesson -->
       <section aria-label="Вы остановились на этом уроке" class="max-w-7xl mx-auto px-6 lg:px-10 pb-4 flex flex-col gap-5">
@@ -830,4 +833,5 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   requestAnimationFrame(step);
 })();
 </script>
-</body></html>
+</body>
+</html>
