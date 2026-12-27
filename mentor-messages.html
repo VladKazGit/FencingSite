@@ -206,6 +206,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     }
     .chamfer-cream::after { background-color: #FFFCF6; }
     .chamfer-sand::after { background-color: #F4EDE0; }
+    .chamfer-red::before, .chamfer-red::after { background-color: #8C001C; }
+    .chamfer-bubble::after { background-color: #FAF3E6; }
     .chamfer-sm {
       clip-path: polygon(7px 0%, calc(100% - 7px) 0%, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0% calc(100% - 7px), 0% 7px);
     }
@@ -232,17 +234,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <!-- Main Content Column -->
     <div class="flex-1 min-w-0 flex flex-col">
       <!-- Top Contextual Bar -->
-      <header class="bg-light-surface-container-lowest/90 border-b border-light-outline-variant/50 px-gutter-lg lg:px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+      <header class="max-w-7xl mx-auto w-full px-6 lg:px-10 py-6 flex flex-wrap items-center justify-between gap-4">
         <div class="flex flex-col">
           <h1 data-design-text-token="headline-md" class="font-classical-display text-headline-md text-light-on-surface">Наставник и вопросы</h1>
           <p data-design-text-token="body-md" class="font-classical-body text-body-md text-light-on-surface-variant">Разбор прогресса, советы к тестам и быстрые вопросы тренеру</p>
         </div>
 
         <div class="flex items-center gap-gutter-sm">
-          <div class="hidden sm:flex items-center gap-gutter-xs px-gutter-md py-2 chamfer-sm bg-light-surface-container-low border border-light-outline-variant/60">
-            <span class="material-symbols-outlined text-title-md text-light-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
-            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums">5 дней подряд</span>
-          </div>
+          
           <a href="mentor-compose.html" class="inline-flex items-center gap-2 no-underline">
             <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
             <span data-design-text-token="label-lg" class="font-label text-label-lg">Написать сообщение</span>
@@ -296,7 +295,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
 
           <div id="chat-part"><!-- 2) Bound Lesson Banner inside Active Dialog -->
-          <div class="flex flex-wrap items-center justify-between gap-gutter-sm p-gutter-sm chamfer-sm bg-light-surface-container-low border border-light-outline-variant/50">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm p-gutter-sm chamfer-box chamfer-bubble">
             <div class="flex items-center gap-gutter-sm min-w-0">
               
               <div class="min-w-0">
@@ -314,7 +313,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div id="chat-feed" class="flex flex-col gap-gutter-md">
             <!-- Student Message -->
             <div class="flex items-start justify-end gap-gutter-sm">
-              <div class="max-w-md chamfer-sm bg-light-primary text-light-on-primary p-gutter-md flex flex-col gap-1">
+              <div class="max-w-md chamfer-box chamfer-red text-light-on-primary p-gutter-md flex flex-col gap-1">
                 <p data-design-text-token="body-md" class="font-classical-body text-body-md">Кристина, попробовал серии у зеркала из 4-го урока — стало заметно легче держать равновесие при возврате в стойку.</p>
                 <span class="font-mono text-mono-sm text-light-on-primary/80 text-right tabular-nums">Сегодня, 12:05</span>
               </div>
@@ -324,7 +323,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <!-- Mentor Reply -->
             <div class="flex items-start gap-gutter-sm">
               <img src="img/mentor/trainer.webp" alt="Кристина Коршунова" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant shrink-0 mt-1">
-              <div class="max-w-lg chamfer-sm bg-light-surface-container-low border border-light-outline-variant/50 p-gutter-md flex flex-col gap-1.5">
+              <div class="max-w-lg chamfer-box chamfer-bubble p-gutter-md flex flex-col gap-1.5">
                 <div class="flex items-center justify-between gap-2">
                   <span class="font-classical-display text-title-sm text-light-primary">Ответ по уроку 4</span>
                   <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Сегодня, 12:40</span>
@@ -338,7 +337,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <!-- Chat Composer -->
           <form onsubmit="sendChatMessage(event)" class="pt-gutter-md border-t border-light-outline-variant/50 flex flex-wrap sm:flex-nowrap items-center gap-gutter-sm">
-            <input id="chat-input" type="text" placeholder="Ответить в диалоге по уроку..." aria-label="Сообщение в диалоге по уроку" class="flex-1 min-w-[200px] chamfer-sm border border-light-outline-variant bg-light-surface text-light-on-surface font-classical-body text-body-md focus:border-light-primary focus:ring-light-primary">
+            <div class="flex-1 min-w-[200px] chamfer-box chamfer-cream"><input id="chat-input" type="text" placeholder="Ответить в диалоге по уроку..." aria-label="Сообщение в диалоге по уроку" class="w-full h-full bg-transparent border-0 px-4 py-2.5 outline-none text-light-on-surface font-classical-body text-body-md focus:border-light-primary focus:ring-light-primary"></div>
             <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-2.5 notched-btn-primary hover:-container font-label text-label-lg transition-colors duration-state-change shrink-0">
               <span data-design-text-token="label-lg">Отправить</span>
               <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
@@ -433,7 +432,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         if (m.from === 'student') {
           row.className = 'flex items-start justify-end gap-gutter-sm';
           row.innerHTML = `
-            <div class="max-w-md chamfer-sm bg-light-primary text-light-on-primary p-gutter-md flex flex-col gap-1">
+            <div class="max-w-md chamfer-box chamfer-red text-light-on-primary p-gutter-md flex flex-col gap-1">
               <p class="font-classical-body text-body-md"></p>
               <span class="font-mono text-mono-sm text-light-on-primary/80 text-right tabular-nums">${m.time}</span>
             </div>
@@ -443,7 +442,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           row.className = 'flex items-start gap-gutter-sm';
           row.innerHTML = `
             <img src="img/mentor/trainer.webp" alt="Кристина Коршунова" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant shrink-0 mt-1" />
-            <div class="max-w-lg chamfer-sm bg-light-surface-container-low border border-light-outline-variant/50 p-gutter-md flex flex-col gap-1.5">
+            <div class="max-w-lg chamfer-box chamfer-bubble p-gutter-md flex flex-col gap-1.5">
               <div class="flex items-center justify-between gap-2">
                 <span class="font-classical-display text-title-sm text-light-primary">${m.label}</span>
                 <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${m.time}</span>
@@ -467,7 +466,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const wrapper = document.createElement('div');
       wrapper.className = 'flex items-start justify-end gap-gutter-sm';
       wrapper.innerHTML = `
-        <div class="max-w-md chamfer-sm bg-light-primary text-light-on-primary p-gutter-md flex flex-col gap-1">
+        <div class="max-w-md chamfer-box chamfer-red text-light-on-primary p-gutter-md flex flex-col gap-1">
           <p class="font-classical-body text-body-md"></p>
           <span class="font-mono text-mono-sm text-light-on-primary/80 text-right tabular-nums">Сейчас</span>
         </div>
@@ -495,7 +494,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const wrapper = document.createElement('div');
       wrapper.className = 'flex items-start justify-end gap-gutter-sm';
       wrapper.innerHTML = `
-        <div class="max-w-md chamfer-sm bg-light-primary text-light-on-primary p-gutter-md flex flex-col gap-1">
+        <div class="max-w-md chamfer-box chamfer-red text-light-on-primary p-gutter-md flex flex-col gap-1">
           <p class="font-classical-body text-body-md"></p>
           <span class="font-mono text-mono-sm text-light-on-primary/80 text-right tabular-nums">Сейчас</span>
         </div>
