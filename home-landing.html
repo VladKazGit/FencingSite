@@ -234,7 +234,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- Top Classical Navigation -->
     <header class="sticky top-0 z-30 bg-[#FFFCF6]/95 border-b border-[#806653]/50">
-      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-3.5 flex flex-wrap items-center justify-between gap-4">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-3.5 flex flex-wrap items-center justify-between gap-4 chamfer-sm border border-[#806653]/50 bg-[#FFFCF6]">
         <a href="#top" class="flex items-center gap-3 shrink-0">
           <span class="w-10 h-10 chamfer-sm bg-[#8F293C] text-[#FFFCF6] flex items-center justify-center shrink-0">
             <span class="material-symbols-outlined text-xl" aria-hidden="true">swords</span>
@@ -249,7 +249,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <a href="home-landing.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Главная</a> <a href="topics-hub.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Курсы</a>
           <a href="video-catalog.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Мои уроки</a>
           <a href="tips-hub.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Советы</a>
-          <a href="mentor-messages.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Наставник<span class="inline-flex items-center gap-0.5 ml-1 align-middle text-[#8F293C]"><span class="material-symbols-outlined text-base" aria-hidden="true">chat_bubble</span><span class="material-symbols-outlined text-base" aria-hidden="true">chat_bubble</span></span></a>
+          <a href="mentor-messages.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Наставник<span class="relative inline-flex items-center ml-1 align-middle text-[#8F293C]" title="Новые сообщения от наставника: 2"><span class="material-symbols-outlined text-base" aria-hidden="true">chat_bubble</span><span class="absolute -top-1.5 -right-2 min-w-[16px] h-4 px-1 rounded-full bg-[#8F293C] text-[#FFFCF6] text-[10px] leading-4 text-center font-bold">2</span></span></a>
         </nav>
 
         <div class="flex items-center gap-2.5 shrink-0">
@@ -266,7 +266,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <main id="top" class="flex-1">
       <!-- Hero Section -->
-      <section class="max-w-7xl mx-auto px-6 lg:px-10 py-7 lg:py-9 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <section class="max-w-7xl mx-auto px-6 lg:px-10 py-7 lg:py-9 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-2 items-center">
         <div class="lg:col-span-6 flex flex-col gap-4">
           <div class="inline-flex items-center gap-3 self-start text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
             <span class="w-8 h-px bg-[#806653]/70" aria-hidden="true"></span>
@@ -309,7 +309,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
         </div>
 
-        <div class="lg:col-span-6 relative">
+        <div class="lg:col-span-6 relative lg:-ml-10">
           <div class="rounded-t-[200px] rounded-b-2xl border border-[#B98B3E]/60 p-2.5 shadow-md">
             <div class="w-full h-72 lg:h-[340px] rounded-t-[190px] rounded-b-xl overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
               <img src="img/home-landing/image_2.png" alt="Учебный поединок на длинных мечах" class="w-full h-full object-cover">
@@ -323,7 +323,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- Section 0.5: Resume Last Lesson -->
-      <section aria-label="Вы остановились на этом уроке" class="max-w-7xl mx-auto px-6 lg:px-10 pb-12 flex flex-col gap-5">
+      <section aria-label="Вы остановились на этом уроке" class="max-w-7xl mx-auto px-6 lg:px-10 pb-4 flex flex-col gap-5">
         <div class="flex items-center gap-3 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
           <span class="w-10 h-px bg-[#806653]/60" aria-hidden="true"></span>
           <span class="text-[#806653]" aria-hidden="true">✦</span>
@@ -374,7 +374,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- Section 1: Courses Gallery (Horizontally Scrollable) -->
-      <section aria-label="Галерея курсов" class="bg-[#F4EDE0] border border-[#806653]/60 chamfer-sm mx-6 lg:mx-10 my-8">
+      <section aria-label="Галерея курсов" class="bg-[#F4EDE0] border border-[#806653]/60 mx-6 lg:mx-10 mt-2 mb-6">
         <div class="max-w-7xl mx-auto px-6 lg:px-10 py-12 flex flex-col gap-6">
           <div class="flex flex-col gap-3">
             <div class="flex items-center gap-3 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
@@ -600,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- Section 2: Platform Modules -->
-      <section class="max-w-7xl mx-auto px-6 lg:px-10 py-12 flex flex-col gap-6">
+      <section class="max-w-7xl mx-auto px-6 lg:px-10 pt-12 pb-6 flex flex-col gap-6">
         <div class="flex flex-col gap-3">
           <div class="flex items-center gap-3 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
             <span class="w-10 h-px bg-[#806653]/60" aria-hidden="true"></span>
@@ -617,36 +617,36 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
-          <a href="video-catalog.html" class="h-full chamfer-box p-6 flex flex-col gap-2.5 group transition duration-300 hover:-translate-y-1.5 hover:shadow-lg">
+          <a href="video-catalog.html" class="h-full chamfer-box p-6 pb-5 flex flex-col gap-2.5 group transition duration-300 hover:-translate-y-1.5 hover:shadow-lg">
             <span class="w-14 h-14 rounded-full ring-2 ring-[#B98B3E] bg-[#F4EDE0] text-[#8F293C] flex items-center justify-center shrink-0 transition duration-300 group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] group-hover:ring-[#D4AF6A]">
               <span class="material-symbols-outlined text-xl" aria-hidden="true">play_circle</span>
             </span>
             <h3 class="font-classical-display text-lg font-semibold uppercase tracking-[0.04em] text-[#29221F] group-hover:text-[#8F293C] transition-colors mt-1">Видеоуроки</h3>
-            <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Удобный плеер с таймкодами, разбором ошибок и конспектом.</p>
+            <p class="font-classical-body text-base text-[#5E493A] leading-relaxed flex-1">Удобный плеер с таймкодами, разбором ошибок и конспектом.</p>
           </a>
 
-          <a href="topic-quiz-exercises.html" class="h-full chamfer-box p-6 flex flex-col gap-2.5 group transition duration-300 hover:-translate-y-1.5 hover:shadow-lg">
+          <a href="topic-quiz-exercises.html" class="h-full chamfer-box p-6 pb-5 flex flex-col gap-2.5 group transition duration-300 hover:-translate-y-1.5 hover:shadow-lg">
             <span class="w-14 h-14 rounded-full ring-2 ring-[#B98B3E] bg-[#F4EDE0] text-[#8F293C] flex items-center justify-center shrink-0 transition duration-300 group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] group-hover:ring-[#D4AF6A]">
               <span class="material-symbols-outlined text-xl" aria-hidden="true">assignment_turned_in</span>
             </span>
             <h3 class="font-classical-display text-lg font-semibold uppercase tracking-[0.04em] text-[#29221F] group-hover:text-[#8F293C] transition-colors mt-1">Задания</h3>
-            <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Визуальные задания по позициям и накопление опыта по ступеням.</p>
+            <p class="font-classical-body text-base text-[#5E493A] leading-relaxed flex-1">Визуальные задания по позициям и накопление опыта по ступеням.</p>
           </a>
 
-          <a href="mentor-messages.html" class="h-full chamfer-box p-6 flex flex-col gap-2.5 group transition duration-300 hover:-translate-y-1.5 hover:shadow-lg">
+          <a href="mentor-messages.html" class="h-full chamfer-box p-6 pb-5 flex flex-col gap-2.5 group transition duration-300 hover:-translate-y-1.5 hover:shadow-lg">
             <span class="w-14 h-14 rounded-full ring-2 ring-[#B98B3E] bg-[#F4EDE0] text-[#8F293C] flex items-center justify-center shrink-0 transition duration-300 group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] group-hover:ring-[#D4AF6A]">
               <span class="material-symbols-outlined text-xl" aria-hidden="true">chat</span>
             </span>
             <h3 class="font-classical-display text-lg font-semibold uppercase tracking-[0.04em] text-[#29221F] group-hover:text-[#8F293C] transition-colors mt-1">Наставник</h3>
-            <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Прямые вопросы тренеру и комментарии к вашей технике.</p>
+            <p class="font-classical-body text-base text-[#5E493A] leading-relaxed flex-1">Прямые вопросы тренеру и комментарии к вашей технике.</p>
           </a>
 
-          <a href="tips-hub.html" class="h-full chamfer-box p-6 flex flex-col gap-2.5 group transition duration-300 hover:-translate-y-1.5 hover:shadow-lg">
+          <a href="tips-hub.html" class="h-full chamfer-box p-6 pb-5 flex flex-col gap-2.5 group transition duration-300 hover:-translate-y-1.5 hover:shadow-lg">
             <span class="w-14 h-14 rounded-full ring-2 ring-[#B98B3E] bg-[#F4EDE0] text-[#8F293C] flex items-center justify-center shrink-0 transition duration-300 group-hover:bg-[#8F293C] group-hover:text-[#FFFCF6] group-hover:ring-[#D4AF6A]">
               <span class="material-symbols-outlined text-xl" aria-hidden="true">menu_book</span>
             </span>
             <h3 class="font-classical-display text-lg font-semibold uppercase tracking-[0.04em] text-[#29221F] group-hover:text-[#8F293C] transition-colors mt-1">Советы</h3>
-            <p class="font-classical-body text-sm text-[#5E493A] leading-relaxed flex-1">Иллюстрированные памятки по разминке и уходу за стальным клинком.</p>
+            <p class="font-classical-body text-base text-[#5E493A] leading-relaxed flex-1">Иллюстрированные памятки по разминке и уходу за стальным клинком.</p>
           </a>
         </div>
       </section>
@@ -783,18 +783,17 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   var sec = document.querySelector('section[aria-label="Галерея курсов"]');
   if (!sec) return;
   var el = sec.querySelector('[class*="overflow-x"]');
-  if (!el) return;
-  var paused = false, pos = el.scrollLeft, speed = 0.35;
-  el.addEventListener('mouseenter', function () { paused = true; });
-  el.addEventListener('mouseleave', function () { paused = false; pos = el.scrollLeft; });
-  el.addEventListener('touchstart', function () { paused = true; pos = el.scrollLeft; }, { passive: true });
-  el.addEventListener('touchend', function () { setTimeout(function () { paused = false; pos = el.scrollLeft; }, 3000); });
+  if (!el || !el.firstElementChild) return;
+  var track = el.firstElementChild;
+  Array.prototype.slice.call(track.children).forEach(function (c) { track.appendChild(c.cloneNode(true)); });
+  var loopW = track.scrollWidth / 2;
+  var pos = el.scrollLeft, speed = 0.5;
+  el.addEventListener('touchstart', function () { pos = el.scrollLeft; }, { passive: true });
+  el.addEventListener('touchend', function () { pos = el.scrollLeft; });
   function step() {
-    if (!paused) {
-      pos += speed;
-      if (pos + el.clientWidth >= el.scrollWidth - 1) pos = 0;
-      el.scrollLeft = pos;
-    }
+    pos += speed;
+    if (pos >= loopW) pos -= loopW;
+    el.scrollLeft = pos;
     requestAnimationFrame(step);
   }
   requestAnimationFrame(step);
