@@ -223,9 +223,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       direction: ltr;
       vertical-align: middle;
     }
-    .gallery-scroll::-webkit-scrollbar { height: 6px; }
-    .gallery-scroll::-webkit-scrollbar-track { background: #E8E2D5; }
-    .gallery-scroll::-webkit-scrollbar-thumb { background: #806653; }
+    .gallery-scroll::-webkit-scrollbar { display: none; }
     [hidden] { display: none !important; }
   </style>
 <style id="centered-layout">body > div { max-width: 1440px; margin-left: auto; margin-right: auto; }</style></head>
@@ -234,7 +232,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- Top Classical Navigation -->
     <header class="sticky top-0 z-30 bg-[#FFF9EE]/95 backdrop-blur-sm px-4 pt-3 pb-2">
-      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-3.5 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#806653]/50 bg-[#FFFCF6]">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-3.5 flex flex-wrap items-center justify-between gap-4 chamfer-box bg-[#FFFCF6]">
         <a href="#top" class="flex items-center gap-3 shrink-0">
           <span class="w-10 h-10 chamfer-sm bg-[#8F293C] text-[#FFFCF6] flex items-center justify-center shrink-0">
             <span class="material-symbols-outlined text-xl" aria-hidden="true">swords</span>
@@ -400,9 +398,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
           </div>
 
-          <div id="courses-gallery-track" class="flex gap-5 overflow-x-auto pb-3 gallery-scroll">
-            <a href="video-catalog.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start rounded-xl border border-[#806653]/50 bg-white shadow-sm p-4 flex flex-col gap-3 group">
-              <div class="w-full h-44 rounded-lg overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+          <div id="courses-gallery-track" class="flex gap-5 overflow-x-auto pb-3 gallery-scroll" style="scrollbar-width:none">
+            <a href="video-catalog.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
                 <img src="img/home-landing/image_3.png" alt="Федершверт: от базы до спарринга" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
               </div>
               <div class="flex items-center justify-between gap-2 pt-1">
@@ -420,8 +418,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </a>
 
-            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start rounded-xl border border-[#806653]/50 bg-white shadow-sm p-4 flex flex-col gap-3 group">
-              <div class="w-full h-44 rounded-lg overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
                 <img src="img/home-landing/image_4.png" alt="Монтанте: двуручный меч" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
               </div>
               <div class="flex items-center justify-between gap-2 pt-1">
@@ -439,8 +437,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </a>
 
-            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start rounded-xl border border-[#806653]/50 bg-white shadow-sm p-4 flex flex-col gap-3 group">
-              <div class="w-full h-44 rounded-lg overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
                 <img src="img/home-landing/image_5.png" alt="Биомеханика и работа ног" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
               </div>
               <div class="flex items-center justify-between gap-2 pt-1">
@@ -458,8 +456,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </a>
 
-            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start rounded-xl border border-[#806653]/50 bg-white shadow-sm p-4 flex flex-col gap-3 group">
-              <div class="w-full h-44 rounded-lg overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
                 <img src="img/home-landing/image_6.png" alt="Защита, паринги и привязка" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
               </div>
               <div class="flex items-center justify-between gap-2 pt-1">
@@ -477,8 +475,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </a>
 
-            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start rounded-xl border border-[#806653]/50 bg-white shadow-sm p-4 flex flex-col gap-3 group">
-              <div class="w-full h-44 rounded-lg overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
                 <img src="img/home-landing/image_2.png" alt="Свободный спарринг и тактика" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
               </div>
               <div class="flex items-center justify-between gap-2 pt-1">
@@ -496,8 +494,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </a>
 
-            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start rounded-xl border border-[#806653]/50 bg-white shadow-sm p-4 flex flex-col gap-3 group">
-              <div class="w-full h-44 rounded-lg overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
+            <a href="topics-hub.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
+              <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
                 <img src="img/home-landing/image_7.png" alt="Выпады, шаги и скорость" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
               </div>
               <div class="flex items-center justify-between gap-2 pt-1">
@@ -515,7 +513,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </a>
           </div>
-        </div>
+        <div class="relative h-2 bg-[#E8E2D5] chamfer-sm mt-1"><div id="gallery-thumb" class="absolute top-0 left-0 h-full bg-[#806653] chamfer-sm" style="width:30%"></div></div>
+  </div>
       </section>
 
       <!-- Section 1.5: Recommended Topics -->
@@ -808,6 +807,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     }
     requestAnimationFrame(step);
   }
+  var thumb = document.getElementById('gallery-thumb');
+  function syncThumb() {
+    if (!thumb || !track.scrollWidth) return;
+    thumb.style.width = (track.clientWidth / track.scrollWidth * 100) + '%';
+    thumb.style.left = (track.scrollLeft / track.scrollWidth * 100) + '%';
+  }
+  var baseStep = step;
+  step = function () { baseStep(); syncThumb(); };
   requestAnimationFrame(step);
 })();
 </script>
