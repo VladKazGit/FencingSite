@@ -226,6 +226,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       vertical-align: middle;
     }
     .gallery-scroll::-webkit-scrollbar { display: none; }
+    .gallery-pad { padding-inline: max(1.5rem, calc((100% - 80rem) / 2 + 1.5rem)); }
+    .gallery-pad-m { margin-inline: max(1.5rem, calc((100% - 80rem) / 2 + 1.5rem)); }
+    @media (min-width: 1024px) {
+      .gallery-pad { padding-inline: max(2.5rem, calc((100% - 80rem) / 2 + 2.5rem)); }
+      .gallery-pad-m { margin-inline: max(2.5rem, calc((100% - 80rem) / 2 + 2.5rem)); }
+    }
+
     [hidden] { display: none !important; }
   </style>
 <style id="centered-layout">body > div { max-width: 1440px; margin-left: auto; margin-right: auto; }</style></head>
@@ -247,7 +254,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         <nav aria-label="Навигация по сервису" class="hidden md:flex items-center gap-6 font-classical-display text-xs font-semibold uppercase tracking-[0.1em]">
           <a href="home-landing.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Главная</a> <a href="topics-hub.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Курсы</a>
-          <a href="video-catalog.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Мои уроки</a>
+          <a href="video-catalog.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Мои курсы</a>
           <a href="tips-hub.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Советы</a>
           <a href="mentor-messages.html" class="text-[#5E493A] hover:text-[#8F293C] transition-colors">Наставник<span class="relative inline-flex items-center ml-1 align-middle text-[#8F293C]" title="Новые сообщения от наставника: 2"><span class="material-symbols-outlined text-base" aria-hidden="true">chat_bubble</span><span class="absolute -top-1.5 -right-2 min-w-[16px] h-4 px-1 rounded-full bg-[#8F293C] text-[#FFFCF6] text-[10px] leading-4 text-center font-bold">2</span></span></a>
         </nav>
@@ -375,7 +382,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- Section 1: Courses Gallery (Horizontally Scrollable) -->
       <section aria-label="Галерея курсов" class="chamfer-box chamfer-sand mx-6 lg:mx-10 mt-2 mb-6">
-        <div class="max-w-7xl mx-auto px-6 lg:px-10 py-12 flex flex-col gap-6">
+        <div class="py-12 flex flex-col gap-6">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 w-full flex flex-col gap-6">
           <div class="flex flex-col gap-3">
             <div class="flex items-center gap-3 text-[#8F293C] font-classical-display text-xs font-bold uppercase tracking-[0.14em]">
               <span class="w-10 h-px bg-[#806653]/60" aria-hidden="true"></span>
@@ -400,7 +408,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
           </div>
 
-          <div id="courses-gallery-track" class="flex gap-5 overflow-x-auto pb-3 gallery-scroll" style="scrollbar-width:none">
+          </div>
+<div id="courses-gallery-track" class="flex gap-5 overflow-x-auto pb-3 gallery-scroll gallery-pad" style="scrollbar-width:none">
             <a href="video-catalog.html" class="w-[340px] sm:w-[360px] shrink-0 snap-start chamfer-box p-4 flex flex-col gap-3 group">
               <div class="w-full h-44 chamfer-sm overflow-hidden bg-[#F4EDE0] border border-[#806653]/40">
                 <img src="img/home-landing/image_3.png" alt="Федершверт: от базы до спарринга" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
@@ -515,7 +524,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </a>
           </div>
-        <div class="relative h-2 bg-[#E8E2D5] chamfer-sm mt-1"><div id="gallery-thumb" class="absolute top-0 left-0 h-full bg-[#806653] chamfer-sm" style="width:30%"></div></div>
+        <div class="relative h-2 bg-[#E8E2D5] chamfer-sm mt-1 gallery-pad-m"><div id="gallery-thumb" class="absolute top-0 left-0 h-full bg-[#806653] chamfer-sm" style="width:30%"></div></div>
   </div>
       </section>
 
@@ -703,7 +712,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
         <div class="flex items-center gap-5 font-classical-display text-xs font-semibold uppercase tracking-[0.1em] text-[#5E493A]">
           <a href="topics-hub.html" class="hover:text-[#8F293C] transition-colors">Курсы</a>
-          <a href="video-catalog.html" class="hover:text-[#8F293C] transition-colors">Мои уроки</a>
+          <a href="video-catalog.html" class="hover:text-[#8F293C] transition-colors">Мои курсы</a>
           <a href="tips-hub.html" class="hover:text-[#8F293C] transition-colors">Советы</a>
         </div>
       </div>
@@ -785,7 +794,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   // duplicate the cards once so the loop has no visible jump
   Array.prototype.slice.call(track.children).forEach(function (c) { track.appendChild(c.cloneNode(true)); });
-  var half = track.scrollWidth / 2;
+  var n0 = track.children.length / 2;
+  var half = track.children[n0].offsetLeft - track.children[0].offsetLeft;
   var speed = 0.4, paused = false, resumeTimer = null, pos = track.scrollLeft;
   function pause() {
     paused = true;
